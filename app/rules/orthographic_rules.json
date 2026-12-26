@@ -1,0 +1,202 @@
+{
+  "group": "orthographic",
+  "primary_source": "docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md",
+  "rules": [
+    {
+      "id": "core_lowercase_message_openings",
+      "feature": "msg_initial_lowercase",
+      "group": "orthographic",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.738,
+        "comparison_rate": 0.127,
+        "rate_ratio": 5.83,
+        "cohens_h": 1.339,
+        "univariate_auc": 0.8057284459789262,
+        "p_value": 0.0,
+        "era_result": "era-dependent: 0.800 (2002-08) -> 0.500 (2013-19), q_BH<1e-30; persists in both eras; DiD -0.313 (EP-specific decline beyond the correspondents' change)",
+        "thread_aware_validation": "grouped CV holds; stable under all six robustness variants",
+        "methodological_caveats": "must be era-matched for use; the BB-era rate is still 4x the contemporaries'",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.7998866213151927,
+        "era_blackberry": 0.5
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "calt",
+      "enabled_by_default": true,
+      "intensity": "light",
+      "exceptions": [
+        "proper_nouns",
+        "acronyms",
+        "urls",
+        "email_addresses",
+        "numeric_identifiers",
+        "code",
+        "quoted_text"
+      ],
+      "description": "Render an eligible message opening in lowercase; guard proper nouns, acronyms, URLs, emails, numbers and code.",
+      "validated_finding": "confirmed: 73.8% vs 12.7%; RR 5.83; Wilson CIs [0.719,0.756]/[0.117,0.137]; thread-bootstrap CI [0.201,0.235] for the EP rate"
+    },
+    {
+      "id": "core_lowercase_sentence_openings",
+      "feature": "sent_initial_lowercase",
+      "group": "orthographic",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.513,
+        "comparison_rate": 0.095,
+        "rate_ratio": 5.41,
+        "cohens_h": 1.094,
+        "univariate_auc": 0.7570828351491865,
+        "p_value": 0.0,
+        "era_result": "era-dependent: 0.881 -> 0.590 (presence); DiD -0.135",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "era-matched use",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss01",
+      "enabled_by_default": true,
+      "intensity": "medium",
+      "exceptions": [
+        "proper_nouns",
+        "acronyms",
+        "urls",
+        "email_addresses",
+        "code"
+      ],
+      "description": "Render eligible sentence-initial capitals in lowercase; never global-case a proper name or acronym.",
+      "validated_finding": "confirmed: per-sentence 51.3% vs 9.5% (RR 5.41); message-presence version 82.1% vs 30.7% (RR 2.68, h 1.09, AUC 0.757)"
+    },
+    {
+      "id": "bb_apostropheless_contractions",
+      "feature": "contraction_no_apostrophe",
+      "group": "orthographic",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "era": "blackberry_2013_2019",
+      "evidence": {
+        "epstein_rate": 0.117,
+        "comparison_rate": 0.055,
+        "rate_ratio": 2.13,
+        "cohens_h": 0.22449939059689344,
+        "univariate_auc": 0.5469643948816324,
+        "p_value": 1.0812095008832368e-07,
+        "era_result": "ERA-SPECIFIC (rises): 6.7% -> 32.6% corrected (era RR 4.9); OC unchanged (0.023->0.026); DiD +0.058 EP-specific",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "within the BlackBerry era the contrast vs contemporaries is large; within the Yahoo era it is small (6.7% vs 2.3%)",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss03",
+      "enabled_by_default": false,
+      "intensity": "medium",
+      "exceptions": [
+        "its_homograph",
+        "were_homograph",
+        "ambiguous_forms_id_ill_wont_cant",
+        "possessives",
+        "urls",
+        "code"
+      ],
+      "description": "BlackBerry-era apostrophe-less contractions, restricted to individually supported forms; protect homographs 'its' and 'were'.",
+      "validated_finding": "measurement error found and corrected: 12 ambiguous plain occurrences were manually classified (8 of 12 EP false positives incl. noun 'ID'; 31 of 138 OC false positives incl. quoted 'Message ID' header remnants); corrected: 11.7% vs 5.5%, RR 2.13 -- the correction STRENGTHENS the contrast because the OC baseline was more contaminated"
+    },
+    {
+      "id": "restraint_allcaps_reduction",
+      "feature": "allcaps_reduction",
+      "group": "orthographic",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.064,
+        "comparison_rate": 0.351,
+        "rate_ratio": 0.18,
+        "cohens_h": -0.76,
+        "univariate_auc": 0.6436449615110765,
+        "p_value": 1.4237445562174817e-162,
+        "era_result": "EP stable across eras (0.058 vs 0.083); OC early-era rate inflated by quoted header/proper-noun remnants",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "the original's caveat about OC inflation is confirmed and extended to the message-presence level",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "transformer_only",
+      "opentype_feature": null,
+      "enabled_by_default": true,
+      "intensity": "light",
+      "exceptions": [
+        "acronyms",
+        "codes",
+        "proper_nouns",
+        "urls",
+        "code"
+      ],
+      "description": "Downcase emphatic ALL-CAPS words while preserving acronyms, codes, abbreviations and proper names.",
+      "validated_finding": "confirmed: presence 6.4% vs 35.1% (RR 0.18, h -0.76, AUC 0.64)"
+    },
+    {
+      "id": "excluded_lowercase_standalone_i",
+      "feature": "i_lowercase",
+      "group": "orthographic",
+      "tier": 4,
+      "tier_label": "insufficiently_supported",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.088,
+        "comparison_rate": 0.075,
+        "rate_ratio": 1.17,
+        "cohens_h": 0.048,
+        "univariate_auc": 0.5065422213863178,
+        "p_value": 0.07108843737627478,
+        "era_result": "era-STABLE: 0.089 vs 0.085",
+        "thread_aware_validation": "",
+        "methodological_caveats": "downgraded from the original 'moderate'; token-level significance does not survive message-level analysis",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "documentation_only",
+      "opentype_feature": null,
+      "enabled_by_default": false,
+      "intensity": "none",
+      "exceptions": [
+        "all"
+      ],
+      "description": "Fails message-level FDR (q=0.071; AUC 0.507). Excluded from default transformations.",
+      "validated_finding": "fails at the message level: message-presence 8.8% vs 7.5%, RR 1.17, q_BH 0.071 (not significant after FDR); per-token RR 1.42 rests on pooled token counts; AUC 0.507"
+    },
+    {
+      "id": "ss04_verified_spelling_deviations",
+      "feature": "recurring_spelling_deviations",
+      "group": "orthographic",
+      "tier": 1,
+      "tier_label": "supplementary_verified_inventory",
+      "era": "stable",
+      "evidence": {
+        "verified_deviations": 73,
+        "error_families": 66,
+        "total_candidates": 378,
+        "source": "docs/research/validation/datasets/spelling_deviations.csv",
+        "note": "73 verified recurring deviations across ~50 intended-word families; era-persistent; typed errors, not OCR/export artifacts. Individual tokens are weak evidence; the inventory as a distribution is the signal."
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss04",
+      "enabled_by_default": false,
+      "intensity": "medium",
+      "exceptions": [
+        "category_2_insufficient",
+        "category_3_legitimate",
+        "category_4_false_positives",
+        "category_5_uncertain",
+        "proper_nouns",
+        "urls",
+        "code"
+      ],
+      "description": "Imported verbatim from spelling_deviations.csv category 1 only; canonical words display as verified deviations.",
+      "validated_finding": "19 of original 20 re-verified (geneve reclassified), plus 54 newly verified = 73 total."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "primary_source": "docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md",
+  "tier_3_4_5_rules_never_default": [
+    {
+      "id": "experimental_double_period",
+      "feature": "double_period",
+      "tier": 3,
+      "reason": "Optional Yahoo-era mid-sentence double period; weak discriminator (AUC 0.54), explicitly not a default rule."
+    },
+    {
+      "id": "excluded_comma_frequency",
+      "feature": "comma_rate",
+      "tier": 3,
+      "reason": "Aggregation paradox: typical message has zero commas (median 0 vs 2; AUC 0.523). Deliberately NOT implemented as a global insertion rule."
+    },
+    {
+      "id": "excluded_four_plus_dots",
+      "feature": "ellipsis_4plus",
+      "tier": 3,
+      "reason": "AUC 0.512; period-inflated. Excluded from defaults and from OpenType rules."
+    },
+    {
+      "id": "experimental_imperative_openings",
+      "feature": "imperative_start",
+      "tier": 3,
+      "reason": "Low-priority experimental option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%)."
+    },
+    {
+      "id": "excluded_lowercase_standalone_i",
+      "feature": "i_lowercase",
+      "tier": 4,
+      "reason": "Fails message-level FDR (q=0.071; AUC 0.507). Excluded from default transformations."
+    },
+    {
+      "id": "excluded_per_sentence_question_rate",
+      "feature": "question_sentence_rate",
+      "tier": 4,
+      "reason": "Era-confounded and tagline-contaminated; late-era EP 0.255 vs OC 0.264. Not an era-independent rule."
+    },
+    {
+      "id": "excluded_three_dot_ellipsis",
+      "feature": "ellipsis_3",
+      "tier": 5,
+      "reason": "Not distinctive (14.2% vs 16.3%; AUC 0.511)."
+    },
+    {
+      "id": "excluded_missing_terminal_punct",
+      "feature": "no_terminal_punct",
+      "tier": 5,
+      "reason": "Not distinctive (75.0% vs 71.2%; corrected RR 1.13). Shared convention of the correspondence circle."
+    },
+    {
+      "id": "excluded_signoffs",
+      "feature": "signoff_end",
+      "tier": 5,
+      "reason": "Not distinctive (0.9% vs 0.9%). Never altered automatically."
+    },
+    {
+      "id": "excluded_sentence_length",
+      "feature": "sentence_length",
+      "tier": 5,
+      "reason": "Not distinctive (mean 14.6 vs 14.8 tokens; within multi-sentence messages EP is marginally longer). Brevity comes from fewer sentences, not shorter ones."
+    },
+    {
+      "id": "excluded_first_person_manipulation",
+      "feature": "first_person_rate",
+      "tier": 5,
+      "reason": "Not distinctive (RR 1.05). First-person pronouns are never manipulated."
+    }
+  ],
+  "spelling_categories_never_implemented": {
+    "2_possible_but_insufficient": 40,
+    "3_legitimate_or_context_dependent": 11,
+    "4_false_positive": 249,
+    "5_uncertain": 5,
+    "note": "249 frequency-based false positives and 40 possible-but-insufficient entries are never treated as verified errors."
+  },
+  "protected_spans": [
+    "urls",
+    "email_addresses",
+    "fenced_code_blocks",
+    "inline_code",
+    "numeric_identifiers",
+    "money_amounts",
+    "dates",
+    "proper_nouns",
+    "acronyms",
+    "file_paths",
+    "quoted_replies"
+  ],
+  "protected_homographs": [
+    "its",
+    "were",
+    "cant",
+    "id",
+    "ill",
+    "wont"
+  ],
+  "explicit_non_goals": [
+    "Do not globally increase comma frequency (median 0 commas per message).",
+    "Do not shorten individual sentences to imitate the corpus (mean 14.6 tokens is normal).",
+    "Do not lower case standalone 'i' by default (fails message-level FDR).",
+    "Do not manipulate first-person pronoun density or sign-offs.",
+    "Do not change ellipsis use or terminal punctuation omission as distinctive markers."
+  ]
+}

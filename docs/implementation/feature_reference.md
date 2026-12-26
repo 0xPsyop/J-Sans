@@ -30,6 +30,7 @@ CSS example (browser playground uses this mechanism):
 The showcase (`app/index.html`) exposes:
 - **Font Playground:** `calt`, `ss01`–`ss05` checkboxes, four profile presets, and a *Reveal original text* toggle. Rendering is visual only; the input field always contains the exact typed text.
 - **Transformation Playground:** profile selector, Light/Medium/Heavy intensity slider, reproducible seed, individual rule toggles for all implemented rules, highlighted diff, copy and reset. Output is actual rewritten text.
+- **Downloads:** a manifest-driven catalogue of every shipped font binary (four static weights in TTF/OTF/WOFF2 plus the variable TTF), with file sizes, direct download links, and a generated ZIP bundle containing the fonts, licence and install notes.
 
 ## Application notes
 

@@ -27,4 +27,4 @@
 
 ## Data privacy in the browser
 
-The showcase loads only local files (`rules/*.json`, `app/data/research_charts.json`, `font/binaries/*.woff2`) from the same origin served by `scripts/serve_app.py`. No analytics, external fonts, APIs or model calls are made; user text never leaves the browser.
+The showcase loads only same-origin files bundled inside `app/` (`app/rules/*.json`, `app/data/*.json`, `app/fonts/*.woff2`, `app/assets/*`). In development these are served from the repository root by `scripts/serve_app.py`; in production they are served from the `app/` Vercel project root. No analytics, external fonts, APIs or model calls are made; user text never leaves the browser.

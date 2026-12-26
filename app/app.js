@@ -1,9 +1,33 @@
-import { loadRules, transform, INTENSITY_LEVEL } from "./engine.js";
+import { loadRules, transform, fetchJson, INTENSITY_LEVEL } from "./engine.js";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const pct = v => v === null || v === undefined ? "—" : `${(v * 100).toFixed(1)}%`;
 const num = v => v === null || v === undefined ? "—" : Number(v).toFixed(2);
+
+function showBanner(message) {
+  let banner = $("#app-error");
+  if (!banner) {
+    banner = document.createElement("div");
+    banner.id = "app-error";
+    banner.className = "note error-banner";
+    banner.setAttribute("role", "alert");
+    document.querySelector("main").prepend(banner);
+  }
+  banner.innerHTML = `<strong>Some interactive features could not start.</strong> ${esc(message)}`;
+}
+
+function showSectionError(selector, message) {
+  const el = $(selector);
+  if (el) el.innerHTML = `<div class="note error-banner" role="alert"><strong>Could not load this section.</strong> ${esc(message)}</div>`;
+}
+
+function sizeLabel(bytes) {
+  if (bytes === null || bytes === undefined) return "";
+  if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+  if (bytes >= 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${bytes} B`;
+}
 
 const FEATURE_UI = [
   { tag: "calt", label: "core lowercase message openings", rule: "core_lowercase_message_openings" },
@@ -162,7 +186,7 @@ async function initTransformer(db) {
           <span class="tier">T${r.tier}${r.opentype_feature ? " · " + r.opentype_feature : " · text"}</span>
           <div class="desc">${esc(r.description)}</div>
         </div>
-        <input type="checkbox" data-rule="${r.id}">
+        <input type="checkbox" data-rule="${r.id}" aria-label="${esc(RULE_LABELS[r.id] || r.id)}">
       </div>`).join("");
 
   const render = () => {
@@ -230,9 +254,62 @@ function barRow(label, value, max, cls = "", integer = false) {
   return `<div class="bar-row"><span>${esc(label)}</span><div class="bar-track"><div class="bar-fill ${cls}" style="width:${width.toFixed(1)}%"></div></div><span class="bar-val">${shown}</span></div>`;
 }
 
-async function initResearch() {
-  const data = await fetch("data/research_charts.json").then(r => r.json());
-  const spelling = await fetch("../rules/spelling_deviations.json").then(r => r.json());
+async function initDownloads() {
+  const manifest = await fetchJson(new URL("./data/downloads.json", import.meta.url), "download catalogue");
+  if (!manifest || !Array.isArray(manifest.variations) || manifest.variations.length === 0) {
+    throw new Error("Download catalogue is empty or malformed.");
+  }
+  const urlFor = file => new URL(file, import.meta.url).href;
+  const bundleEl = $("#download-bundle");
+  if (manifest.bundle && bundleEl) {
+    const b = manifest.bundle;
+    bundleEl.innerHTML = `
+      <div>
+        <div class="mono-label">Complete family bundle</div>
+        <h3>All ${manifest.variations.length} variations, one archive</h3>
+        <p>${esc(b.description || "")} Includes the SIL OFL licence and installation notes.</p>
+      </div>
+      <a class="btn accent download-btn" href="${esc(urlFor(b.file))}" download="${esc(b.filename || "epstein-sans-fonts.zip")}" type="${esc(b.mime || "application/zip")}">
+        Download ${esc(b.format || "ZIP")} · ${esc(b.size_label || sizeLabel(b.size_bytes))}
+      </a>`;
+  }
+  let fileCount = 0;
+  $("#download-grid").innerHTML = manifest.variations.map(v => {
+    const files = Array.isArray(v.files) ? v.files : [];
+    fileCount += files.length;
+    return `
+      <article class="download-card">
+        <div class="download-card-head">
+          <div>
+            <div class="mono-label">${esc(v.family || "Epstein Sans")} · weight ${esc(v.weight || "—")}</div>
+            <h3>${esc(v.style || "Font")}</h3>
+          </div>
+          <span class="chip accent">${esc(v.weight || "")}</span>
+        </div>
+        <p class="download-note">${esc(v.note || "")}</p>
+        <ul class="download-files">
+          ${files.map(f => `
+            <li>
+              <a class="download-link" href="${esc(urlFor(f.file))}" download="${esc(f.filename || f.file.split("/").pop())}" type="${esc(f.mime || "application/octet-stream")}">
+                <span class="download-format">${esc(f.format || "")}</span>
+                <span class="download-meta">
+                  <code>${esc(f.filename || f.file.split("/").pop())}</code>
+                  <span class="download-size">${esc(f.size_label || sizeLabel(f.size_bytes))}</span>
+                </span>
+                <span class="download-action">Download</span>
+              </a>
+            </li>`).join("")}
+        </ul>
+      </article>`;
+  }).join("");
+  const count = $("#download-count");
+  if (count) count.textContent = `${manifest.variations.length} variations · ${fileCount} binary files`;
+}
+
+async function initResearch(db) {
+  const data = await fetchJson(new URL("./data/research_charts.json", import.meta.url), "research chart data");
+  const spelling = db.spelling;
+  const styleRules = db.style;
   const d = data.discrimination;
 
   $("#research-stats").innerHTML = [
@@ -276,7 +353,6 @@ async function initResearch() {
   $("#spelling-table tbody").innerHTML = spelling.verified_entries.map(e => `
     <tr><td><code>${esc(e.token)}</code></td><td>${esc(e.canonical)}</td><td>${e.ep_occurrences}</td><td>${e.distinct_texts}</td><td>${esc(Object.keys(e.ep_years).join(", "))}</td></tr>`).join("");
 
-  const styleRules = await fetch("../rules/style_rules.json").then(r => r.json());
   const supportedForms = new Set(styleRules.contraction_forms.filter(c => c.supported_for_substitution).map(c => c.plain));
   $("#contraction-table tbody").innerHTML = data.contractions.map(c => {
     const supported = supportedForms.has(c.plain);
@@ -290,13 +366,38 @@ async function initResearch() {
 }
 
 async function main() {
-  const db = await loadRules();
+  // These panels only need the bundled webfont and work even if a data file fails.
   initHero();
   initFontPlayground();
-  await initTransformer(db);
-  await initResearch();
+  await initDownloads().catch(err => {
+    console.error(err);
+    showSectionError("#downloads-error", err.message || String(err));
+  });
+
+  let db;
+  try {
+    db = await loadRules();
+  } catch (err) {
+    console.error(err);
+    showBanner(err.message || String(err));
+    const toggles = $("#tx-rule-toggles");
+    if (toggles) {
+      toggles.innerHTML = `<div class="note error-banner" role="alert"><strong>Rule data unavailable.</strong> ${esc(err.message || String(err))}</div>`;
+    }
+    return;
+  }
+  try {
+    await initTransformer(db);
+  } catch (err) {
+    console.error(err);
+    showBanner(err.message || String(err));
+  }
+  await initResearch(db).catch(err => {
+    console.error(err);
+    showSectionError("#research-error", err.message || String(err));
+  });
 }
 main().catch(err => {
   console.error(err);
-  document.body.insertAdjacentHTML("afterbegin", `<div class="note">Could not load local rule data: ${esc(err.message)}. Serve the repository over HTTP (python scripts/serve_app.py).</div>`);
+  showBanner(err?.message || String(err));
 });

@@ -16,6 +16,7 @@
       <a href="#font">Font Playground</a>
       <a href="#transform">Transform</a>
       <a href="#specimen">Specimen</a>
+      <a href="#downloads">Downloads</a>
       <a href="#research">Research</a>
       <a href="#about">About</a>
     </nav>
@@ -25,11 +26,11 @@
 
 <main id="top">
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-copy">
         <div class="mono-label">Corpus-derived smart typeface / experimental linguistic system</div>
-        <h1>EPSTEIN<span class="thin">SANS</span></h1>
+        <h1 id="hero-title">EPSTEIN<span class="thin">SANS</span></h1>
         <p class="dek">A complete, installable sans-serif whose OpenType rules and companion transformation engine are built from an independently validated stylometric study of 2,222 attributed emails.</p>
         <div class="meta">
           <span>4 STATIC WEIGHTS + VARIABLE</span>
@@ -37,7 +38,17 @@
           <span>73 VERIFIED SPELLING DEVIATIONS</span>
           <span>100% LOCAL · NO API KEY</span>
         </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#downloads">Download the fonts</a>
+          <a class="btn" href="#font">Open the font playground</a>
+        </div>
       </div>
+      <figure class="hero-portrait">
+        <img src="assets/epstein.png" width="1400" height="1400"
+             alt="Cut-out portrait of Jeffrey Epstein in a dark zip-neck sweater against a transparent background, used as a tongue-in-cheek editorial illustration for the typeface."
+             loading="eager" fetchpriority="high" decoding="async">
+        <figcaption><strong>Fig. 1</strong> — Allegedly not a typographer. No endorsement implied; he has never heard of a stylistic set.</figcaption>
+      </figure>
       <div class="hero-live">
         <label class="mono-label" for="hero-input">Type here — the font reacts as you type</label>
         <textarea id="hero-input" spellcheck="false">The meeting is tomorrow, we should discuss it! I'm available at noon.</textarea>
@@ -192,13 +203,29 @@
     </div>
   </section>
 
+  <!-- DOWNLOADS -->
+  <section class="block alt" id="downloads" aria-labelledby="downloads-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">04 / Take the typeface with you</div><h2 id="downloads-title">Downloads</h2></div>
+        <span class="chip accent">SIL OFL 1.1</span>
+      </div>
+      <p class="lede">Every Epstein Sans binary shipped in the repository, served directly from this site: four static weights (Regular 400, Medium 500, Semibold 600, Bold 700) in TTF, OTF and WOFF2, plus the variable TTF (wght 100–900). TTF and OTF install on desktop; WOFF2 is for web embedding. <span id="download-count"></span></p>
+      <div id="downloads-error"></div>
+      <div class="download-bundle" id="download-bundle"></div>
+      <div class="download-grid" id="download-grid" aria-live="polite"></div>
+      <div class="note"><strong>Installation:</strong> on Windows, right-click the TTF/OTF and choose <em>Install</em>; on macOS, double-click and choose <em>Install Font</em> in Font Book; on Linux, copy to <code>~/.local/share/fonts</code> and run <code>fc-cache -f -v</code>. Files are licensed under the SIL Open Font License 1.1.</div>
+    </div>
+  </section>
+
   <!-- RESEARCH -->
   <section class="block" id="research">
     <div class="wrap">
       <div class="section-head">
-        <div><div class="mono-label">04 / Evidence &amp; methodology</div><h2>Research &amp; Validation</h2></div>
+        <div><div class="mono-label">05 / Evidence &amp; methodology</div><h2>Research &amp; Validation</h2></div>
         <span class="chip">Second-stage validation authoritative</span>
       </div>
+      <div id="research-error"></div>
       <p class="lede">All figures below are loaded directly from the anonymised validation datasets — no chart uses invented data. The second-stage validation reproduced the original parser byte-identically, reproduced the held-out AUC of 0.9153, and confirmed with thread-aware grouped cross-validation an AUC of 0.912 ± 0.008 (no material inflation from thread leakage).</p>
 
       <div class="stats-row" id="research-stats"></div>
@@ -244,7 +271,7 @@
   <section class="block alt" id="about">
     <div class="wrap">
       <div class="section-head">
-        <div><div class="mono-label">05 / Provenance &amp; limits</div><h2>About &amp; Disclaimer</h2></div>
+        <div><div class="mono-label">06 / Provenance &amp; limits</div><h2>About &amp; Disclaimer</h2></div>
       </div>
       <div class="disclaimer">
         <h3>An independent experimental typography project</h3>

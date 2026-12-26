@@ -151,9 +151,46 @@ export function tokenize(text) {
   return atoms;
 }
 
-export async function loadRules(base = "../rules") {
+/**
+ * Fetch a JSON resource and fail with a precise error naming the resource,
+ * URL, HTTP status and content type. This prevents an HTML fallback or 404
+ * page from being mistaken for a confusing JSON syntax error.
+ */
+export async function fetchJson(urlOrPath, label = "resource", base = import.meta.url) {
+  const url = urlOrPath instanceof URL ? urlOrPath : new URL(urlOrPath, base);
+  let response;
+  try {
+    response = await fetch(url);
+  } catch (cause) {
+    throw new Error(`${label} could not be fetched from ${url.href}: ${cause?.message || cause}`);
+  }
+  if (!response.ok) {
+    throw new Error(`${label} failed to load from ${url.href}: HTTP ${response.status} ${response.statusText || ""}`.trim());
+  }
+  const contentType = response.headers.get("content-type") || "unknown content type";
+  if (!/\bjson\b/i.test(contentType)) {
+    let preview = "";
+    try {
+      preview = (await response.text()).replace(/\s+/g, " ").trim().slice(0, 100);
+    } catch { /* preview is best-effort only */ }
+    throw new Error(
+      `${label} at ${url.href} did not return JSON (HTTP ${response.status}, content-type "${contentType}")` +
+      (preview ? `: ${preview}…` : "")
+    );
+  }
+  try {
+    return await response.json();
+  } catch (cause) {
+    throw new Error(`${label} at ${url.href} returned invalid JSON: ${cause?.message || cause}`);
+  }
+}
+
+export async function loadRules(base = "./rules") {
   const names = ["style_rules.json", "spelling_deviations.json", "exclusions.json"];
-  const parts = await Promise.all(names.map(n => fetch(`${base}/${n}`).then(r => r.json())));
+  const baseUrl = new URL(base.endsWith("/") ? base : `${base}/`, import.meta.url);
+  const parts = await Promise.all(
+    names.map(n => fetchJson(new URL(n, baseUrl), `rule data ${n}`))
+  );
   return { style: parts[0], spelling: parts[1], exclusions: parts[2] };
 }
 
