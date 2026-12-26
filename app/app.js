@@ -51,15 +51,23 @@ function featureSettings(active) {
 
 function initHero() {
   const input = $("#hero-input");
+  const output = $("#hero-output");
   const btn = $("#hero-toggle");
+  if (!input || !output || !btn) return;
   let smart = true;
   const apply = () => {
-    input.style.fontFeatureSettings = smart
+    // The textarea stays a plain input; the separate live rendering is updated
+    // on every keystroke so the J Sans GSUB output is always visible.
+    output.textContent = input.value;
+    output.classList.toggle("smart", smart);
+    output.classList.toggle("plain", !smart);
+    output.style.fontFeatureSettings = smart
       ? '"calt" 1, "ss01" 1, "liga" 1'
       : '"calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 0';
     btn.textContent = smart ? "Disable features" : "Enable features";
   };
   btn.addEventListener("click", () => { smart = !smart; apply(); });
+  input.addEventListener("input", apply);
   apply();
 }
 

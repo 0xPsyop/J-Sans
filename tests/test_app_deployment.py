@@ -50,7 +50,7 @@ def test_required_runtime_files_exist_inside_app():
         "app.js",
         "engine.js",
         "styles/main.css",
-        "assets/epstein.png",
+        "assets/j.png",
         "assets/logo.png",
         "data/research_charts.json",
         "rules/style_rules.json",

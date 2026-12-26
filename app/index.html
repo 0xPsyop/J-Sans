@@ -57,18 +57,21 @@
           <a class="btn" href="#font">Open the font playground</a>
         </div>
       </div>
-      <figure class="hero-portrait">
-        <img src="assets/epstein.png" width="1400" height="1400"
-             alt="Cut-out portrait of Jeffrey Epstein in a dark zip-neck sweater against a transparent background, used as a tongue-in-cheek editorial illustration for the typeface."
-             loading="eager" fetchpriority="high" decoding="async">
-        <figcaption><strong>Fig. 1</strong> — Allegedly not a typographer. No endorsement implied; he has never heard of a stylistic set.</figcaption>
-      </figure>
-      <div class="hero-live">
-        <label class="mono-label" for="hero-input">Type here — the font reacts as you type</label>
-        <textarea id="hero-input" spellcheck="false">The meeting is tomorrow, we should discuss it! I'm available at noon.</textarea>
-        <div class="hint">
-          <span>Visual GSUB only · underlying text unchanged</span>
-          <span><button class="btn small" id="hero-toggle">Disable features</button></span>
+      <div class="hero-live-stage">
+        <div class="hero-figure">
+          <img src="assets/j.png" width="1344" height="756"
+               alt="Playful cut-out figure leaning over the live font tester, holding its top edge."
+               loading="eager" fetchpriority="high" decoding="async">
+        </div>
+        <div class="hero-live">
+          <label class="mono-label" for="hero-input">Type here — the font reacts as you type</label>
+          <textarea id="hero-input" spellcheck="false" aria-describedby="hero-output-label">The meeting is tomorrow, we should discuss it! I'm available at noon.</textarea>
+          <div class="hero-output-label mono-label" id="hero-output-label">Live J Sans rendering</div>
+          <div class="hero-output" id="hero-output" aria-live="polite"></div>
+          <div class="hint">
+            <span>Visual GSUB only · underlying text unchanged</span>
+            <span><button class="btn small" id="hero-toggle">Disable features</button></span>
+          </div>
         </div>
       </div>
     </div>

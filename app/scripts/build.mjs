@@ -6,7 +6,7 @@
  *   - rules/*.json           runtime rule database (copied from the repo's canonical rules/)
  *   - fonts/*                generated copies of the canonical ../font/binaries
  *   - data/research_charts.json
- *   - assets/epstein.png     hero portrait
+ *   - assets/j.png           peeking figure holding the live tester
  *   - assets/logo.png        J-with-hat brand mark used by nav, hero, Downloads, favicon, and social metadata
  *
  * Fonts are synchronized by scripts/sync-fonts.mjs during the automatic
@@ -46,7 +46,7 @@ requireFile("index.html");
 requireFile("app.js");
 requireFile("engine.js");
 requireFile("styles/main.css");
-requireFile("assets/epstein.png");
+requireFile("assets/j.png");
 requireFile("assets/logo.png");
 requireFile("data/research_charts.json");
 requireFile("fonts/LICENSE.txt");
