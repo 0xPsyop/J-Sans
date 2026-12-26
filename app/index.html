@@ -39,7 +39,7 @@
 <main id="top">
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
+    <div class="wrap">
       <div class="hero-copy">
         <div class="mono-label">Corpus-derived smart typeface / experimental linguistic system</div>
         <div class="hero-brand">
@@ -57,23 +57,6 @@
           <a class="btn" href="#font">Open the font playground</a>
         </div>
       </div>
-      <div class="hero-live-stage">
-        <div class="hero-figure">
-          <img src="assets/j.png" width="1344" height="756"
-               alt="Playful cut-out figure leaning over the live font tester, holding its top edge."
-               loading="eager" fetchpriority="high" decoding="async">
-        </div>
-        <div class="hero-live">
-          <label class="mono-label" for="hero-input">Type here — the font reacts as you type</label>
-          <textarea id="hero-input" spellcheck="false" aria-describedby="hero-output-label">The meeting is tomorrow, we should discuss it! I'm available at noon.</textarea>
-          <div class="hero-output-label mono-label" id="hero-output-label">Live J Sans rendering</div>
-          <div class="hero-output" id="hero-output" aria-live="polite"></div>
-          <div class="hint">
-            <span>Visual GSUB only · underlying text unchanged</span>
-            <span><button class="btn small" id="hero-toggle">Disable features</button></span>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -89,10 +72,10 @@
       <div class="controls" style="margin-bottom:18px">
         <div class="mono-label">Profile</div>
         <div class="segmented" id="font-profiles" role="group" aria-label="Font profile">
-          <button data-profile="core" class="active">Core / era-neutral</button>
+          <button data-profile="core">Core / era-neutral</button>
           <button data-profile="yahoo">Yahoo 2002–2008</button>
           <button data-profile="blackberry">BlackBerry 2013–2019</button>
-          <button data-profile="experimental">Experimental combined</button>
+          <button data-profile="experimental" class="active">epsteinmaxx</button>
         </div>
         <button class="btn" id="font-reveal">Reveal original text</button>
       </div>
@@ -128,10 +111,10 @@
         <div class="toolbar-group">
           <label for="tx-profile">Profile</label>
           <div class="segmented" id="tx-profiles" role="group" aria-label="Transformation profile">
-            <button data-profile="core" class="active">Core</button>
+            <button data-profile="core">Core</button>
             <button data-profile="yahoo">Yahoo 2002–2008</button>
             <button data-profile="blackberry">BlackBerry 2013–2019</button>
-            <button data-profile="experimental">Experimental</button>
+            <button data-profile="experimental" class="active">epsteinmaxx</button>
           </div>
         </div>
         <div class="toolbar-group">

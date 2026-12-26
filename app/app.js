@@ -49,35 +49,13 @@ function featureSettings(active) {
   return Object.fromEntries(FEATURE_UI.map(f => [f.tag, active.has(f.tag) ? 1 : 0]));
 }
 
-function initHero() {
-  const input = $("#hero-input");
-  const output = $("#hero-output");
-  const btn = $("#hero-toggle");
-  if (!input || !output || !btn) return;
-  let smart = true;
-  const apply = () => {
-    // The textarea stays a plain input; the separate live rendering is updated
-    // on every keystroke so the J Sans GSUB output is always visible.
-    output.textContent = input.value;
-    output.classList.toggle("smart", smart);
-    output.classList.toggle("plain", !smart);
-    output.style.fontFeatureSettings = smart
-      ? '"calt" 1, "ss01" 1, "liga" 1'
-      : '"calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 0';
-    btn.textContent = smart ? "Disable features" : "Enable features";
-  };
-  btn.addEventListener("click", () => { smart = !smart; apply(); });
-  input.addEventListener("input", apply);
-  apply();
-}
-
 function initFontPlayground() {
   const input = $("#font-input");
   const output = $("#font-output");
   const status = $("#font-feature-status");
   const label = $("#font-output-label");
   const toggles = $("#font-features");
-  const active = new Set(FONT_PROFILE_FEATURES.core);
+  const active = new Set(FONT_PROFILE_FEATURES.experimental);
   let reveal = false;
 
   toggles.innerHTML = FEATURE_UI.map(f => `
@@ -181,7 +159,7 @@ async function initTransformer(db) {
   const seed = $("#tx-seed");
   const toggles = $("#tx-rule-toggles");
   const changes = $("#tx-changes");
-  let profile = "core";
+  let profile = "experimental";
   let overrides = {};
 
   toggles.innerHTML = db.style.rules
@@ -240,8 +218,8 @@ async function initTransformer(db) {
   seed.addEventListener("input", render);
   $("#tx-reset").addEventListener("click", () => {
     input.value = "Hi there, I just wanted to let you know that the meeting is tomorrow. Please call me when you have a chance, we should discuss it! I'm absolutely sure the attorney will be available. Thank you.";
-    profile = "core"; overrides = {}; seed.value = "2008"; intensity.value = "2";
-    document.querySelectorAll("#tx-profiles button").forEach(b => b.classList.toggle("active", b.dataset.profile === "core"));
+    profile = "experimental"; overrides = {}; seed.value = "2008"; intensity.value = "2";
+    document.querySelectorAll("#tx-profiles button").forEach(b => b.classList.toggle("active", b.dataset.profile === "experimental"));
     render();
   });
   $("#tx-copy").addEventListener("click", async e => {
@@ -375,7 +353,6 @@ async function initResearch(db) {
 
 async function main() {
   // These panels only need the bundled webfont and work even if a data file fails.
-  initHero();
   initFontPlayground();
   await initDownloads().catch(err => {
     console.error(err);
