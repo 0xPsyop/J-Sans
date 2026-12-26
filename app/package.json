@@ -1,6 +1,6 @@
 {
   "name": "j-sans-showcase",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "J Sans showcase. Canonical font binaries live in ../font/binaries; app/fonts is generated at build time.",
   "type": "module",

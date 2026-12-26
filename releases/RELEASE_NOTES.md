@@ -1,15 +1,16 @@
-# J Sans — Release 1.000
+# J Sans — Release 1.100
 
 **Date:** 2026-12-26 · **Licence:** SIL OFL 1.1
 
 ## Contents
 
-- **Installable font binaries:** `font/binaries/JSans-{Regular,Medium,Semibold,Bold}.{ttf,otf}`, WOFF2 for all four weights, plus `JSans[wght].ttf` variable.
+- **Installable font binaries:** `font/binaries/JSans-{Regular,Medium,Semibold,Bold}.{ttf,otf}`, WOFF2 for all four weights, plus `JSans[wght].ttf` variable — all rebuilt with version 1.100 metadata.
+- **Standalone Epsteinmaxx:** `ss05` is a genuine composite GSUB feature containing `calt` + `ss01` + `ss02` + `ss03` + `ss04` + the original epsteinmaxx punctuation lookups. Stylistic Set 5 alone is sufficient; the other stylistic sets remain independent.
 - **Editable source:** UFO3 masters + designspace + generated Adobe feature syntax (`font/source/`, `font/features/`).
 - **Shared rule database:** `rules/*.json` generated from anonymised validation CSVs.
-- **Interactive local showcase:** `app/index.html` (serve with `python scripts/serve_app.py`).
+- **Interactive local showcase:** `app/index.html` (serve with `python scripts/serve_app.py`). The Font Playground's Epsteinmaxx preset activates only `ss05`; the Transformation Playground remains an independent text-rewriting engine.
 - **Research documentation:** sanitised initial study + verbatim anonymised validation package + methodology + design + implementation guides.
-- **Validation:** `TEST_REPORT.md`, `RESEARCH_CONSISTENCY.md`, `screenshots/`.
+- **Validation:** `TEST_REPORT.md`, `RESEARCH_CONSISTENCY.md`, standalone-`ss05` regression fixtures and the Word manual-verification guide in `docs/distribution/installation.md`.
 
 ## Headline validation facts encoded
 
@@ -20,7 +21,7 @@
 
 ## Known issues / limitations
 
-See `docs/validation_report.md` and `docs/methodology/statistical_limitations.md`. In summary: OpenType cannot edit underlying text or randomise; GSUB proper-noun protection is heuristic; browser and office applications differ in stylistic-set UI; era-specific probabilities are approximated deterministically in GSUB and with a reproducible seed in the companion transformer.
+See `docs/validation_report.md` and `docs/methodology/statistical_limitations.md`. In summary: OpenType cannot edit underlying text or randomise; GSUB proper-noun protection is heuristic; browser and office applications differ in stylistic-set UI; era-specific probabilities are approximated deterministically in GSUB and with a reproducible seed in the companion transformer. `ss05` is the standalone composite Epsteinmaxx profile. Microsoft Word for Windows is present here but reports an expired licence and refuses automation; Word verification is pending and must be performed manually on a licensed installation with the guide in `docs/distribution/installation.md`.
 
 ## Installation
 

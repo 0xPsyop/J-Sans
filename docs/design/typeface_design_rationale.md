@@ -38,7 +38,7 @@ The derived family is named **J Sans** (`JSans-Regular` etc.), does not use any 
 - Reconstructed UFO anchors from upstream GPOS `mark`/`mkmk` tables so diacritic positioning survives the UFO round-trip.
 - Added directional arrows (U+2190–2193) with identical point structures across masters.
 - Added hidden (non-cmap) helper glyphs for GSUB: lowercase display glyphs `*.lc`, whole-word collectors `*.box`, and `eps.zwspace`.
-- Authored Adobe feature syntax (`font/features/JSans.fea`) implementing the six smart-font features.
-- Proper SFNT metadata: family, subfamily, full name, PostScript name, version 1.000, designer/project attribution, copyright, OFL licence reference, unique ID, `fsType=0`.
+- Authored Adobe feature syntax (`font/features/JSans.fea`) implementing the six smart-font features. `ss05` is the complete standalone Epsteinmaxx composite: it directly contains the `calt`, `ss01`, `ss02`, `ss03`, `ss04` and epsteinmaxx punctuation lookups.
+- Proper SFNT metadata: family, subfamily, full name, PostScript name, version 1.100, designer/project attribution, copyright, OFL licence reference, unique ID, `fsType=0`.
 
 All master generation and binary compilation is reproducible via `scripts/build_font.py`.

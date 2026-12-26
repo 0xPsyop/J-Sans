@@ -26,6 +26,8 @@ Both load `rules/style_rules.json`, `rules/spelling_deviations.json` and `rules/
 
 Intensity `light` / `medium` / `heavy` scales filler removal, sentence joining, spelling-deviation frequency (0.08 / 0.18 / 0.32) and fragment construction. Every feature can be independently toggled in the browser.
 
+The transformation `epsteinmaxx` profile is deliberately independent of the font's OpenType `ss05` feature. It combines the corresponding transformation rules to produce actual copyable text; it does not activate, configure, or depend on the font's composite GSUB profile.
+
 ## Meaning and reversibility guardrails
 
 - Protected spans are never edited: URLs, emails, fenced/inline code, file paths, numbers, dates, times, money, proper nouns, titles, acronyms.

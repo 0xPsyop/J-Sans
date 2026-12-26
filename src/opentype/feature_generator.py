@@ -8,7 +8,9 @@ Feature organisation (all tags documented in docs/implementation/feature_referen
   ss02  - Yahoo / 2002-2008 profile (double commas, space-before-comma).
   ss03  - BlackBerry / 2013-2019 profile (supported apostrophe-less contractions).
   ss04  - 73 verified recurring spelling deviations (imported from CSV).
-  ss05  - epsteinmaxx punctuation (double periods, comma glued to following word).
+  ss05  - Complete epsteinmaxx composite profile: calt + ss01 + ss02 + ss03 + ss04
+          plus epsteinmaxx punctuation. Standalone by design: enabling only
+          Stylistic Set 5 reproduces the full epsteinmaxx appearance.
 
 All substitutions are visual only. Underlying Unicode text is never edited by OpenType.
 A font cannot randomise, remember context beyond a shaping run, or cross line breaks.
@@ -45,6 +47,32 @@ PROTECTED_WORDS = [
     "United States", "Senate", "Congress", "Supreme Court",
     "Dr", "Mr", "Mrs", "Ms", "Prof",
 ]
+
+
+def epsteinmaxx_composite_lookups(contr: list[dict], spelling: list[dict]) -> list[str]:
+    """Return the complete standalone ss05 lookup sequence.
+
+    This is the exact union of the lookup behaviour formerly activated by
+    enabling calt + ss01 + ss02 + ss03 + ss04 + ss05 together in the Font
+    Playground. Lookups are shared with those features; they are not copied.
+    """
+    lookups = [
+        # calt + ss01: core message openings and stable sentence openings.
+        "msg_lower_ctx",
+        "sent_lower_ctx",
+        # ss02: Yahoo-era punctuation.
+        "yahoo_dc_ctx",
+        "yahoo_space_before_ctx",
+    ]
+    # ss03: BlackBerry contractions (contextual collection then expansion).
+    lookups.extend(f"{v['tag']}_ctx" for v in contr)
+    lookups.extend(f"{v['tag']}_exp" for v in contr)
+    # ss04: verified spelling deviations (contextual collection then expansion).
+    lookups.extend(f"{v['tag']}_ctx" for v in spelling)
+    lookups.extend(f"{v['tag']}_exp" for v in spelling)
+    # Existing ss05 punctuation behaviour.
+    lookups.extend(["exp_dp_ctx", "exp_glue_ctx"])
+    return lookups
 
 
 def build_feature_file(cmap: dict[int, str], all_glyphs: list[str]) -> str:
@@ -224,9 +252,20 @@ def build_feature_file(cmap: dict[int, str], all_glyphs: list[str]) -> str:
         a(f"  lookup {v['tag']}_exp;")
     a("} ss04;")
     a("")
+    a("# ss05: Complete standalone epsteinmaxx composite profile.")
+    a("#")
+    a("# ss05 deliberately references the same GSUB lookups as calt, ss01, ss02,")
+    a("# ss03 and ss04 plus the epsteinmaxx punctuation lookups. It is not a UI")
+    a("# alias: selecting Stylistic Set 5 alone runs the complete real GSUB")
+    a("# substitution sequence. Shared lookup objects are used so combining")
+    a("# features never duplicates or double-applies a substitution.")
+    a("#")
+    a("# The composite is ordered exactly like the former all-features-on")
+    a("# combination: core message/sentence openings, Yahoo punctuation, BlackBerry")
+    a("# contractions, verified spelling deviations, then epsteinmaxx punctuation.")
     a("feature ss05 {")
-    a("  lookup exp_dp_ctx;")
-    a("  lookup exp_glue_ctx;")
+    for lookup_name in epsteinmaxx_composite_lookups(contr, spelling):
+        a(f"  lookup {lookup_name};")
     a("} ss05;")
     a("")
     return "\n".join(lines)

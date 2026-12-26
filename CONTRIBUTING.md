@@ -25,7 +25,7 @@ When changing transformation behaviour: update **both** `src/transformation_engi
 ## Test suites
 
 - `tests/font/` — FontTools validity, coverage, kerning, mark positioning, naming, distinct weight outlines, Windows GDI installation.
-- `tests/opentype/` — HarfBuzz shaping on TTF/OTF/WOFF2/Bold/variable across all six features.
+- `tests/opentype/` — HarfBuzz shaping across every TTF/OTF/WOFF2 weight and the variable font for all six features, plus standalone `ss05` composite architecture, pre-change baselines, no-op/double-application checks and GSUB integrity.
 - `tests/transformations/` — 180+ synthetic fixtures, protected spans, negation, era divergence, toggles, repeated application, Python↔JS parity.
 - `tests/regression/` — aggregate research-consistency checks.
 

@@ -144,13 +144,13 @@ def test_ss04_excludes_non_verified_candidates(fmt):
 
 
 @pytest.mark.parametrize("fmt", FORMATS)
-def test_ss05_experimental_punctuation(fmt):
+def test_ss05_composite_punctuation(fmt):
+    """ss05 retains its punctuation behaviour inside the complete composite."""
     p = BIN / fmt
     assert visual(p, "call me.. when free", {"ss05": 1}) == "call me.. when free"
-    assert visual(p, "call me, when free", {"ss05": 1}) == "call me,when free"
+    # The composite also runs ss02's Yahoo double comma before the glue rule.
+    assert visual(p, "call me, when free", {"ss05": 1}) == "call me,,when free"
     assert visual(p, "3.14 is pi", {"ss05": 1}) == "3.14 is pi"
-    # Double periods are not triggered in very short messages by default in the transformer;
-    # the font's contextual rule works on any mid-sentence lowercase continuation.
 
 
 def test_unaffected_text_and_determinism():

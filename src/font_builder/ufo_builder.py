@@ -92,7 +92,7 @@ def ttf_to_ufo(ttf: TTFont, ufo_path: Path, weight: int, style_name: str, ps_nam
     font.info.capHeight = ttf["OS/2"].sCapHeight
     font.info.xHeight = ttf["OS/2"].sxHeight
     font.info.versionMajor = 1
-    font.info.versionMinor = 0
+    font.info.versionMinor = 100
     font.info.copyright = (
         "Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); "
         "Copyright 2026 J Sans contributors. Licensed under the SIL Open Font License, Version 1.1."
@@ -117,7 +117,7 @@ def ttf_to_ufo(ttf: TTFont, ufo_path: Path, weight: int, style_name: str, ps_nam
     font.info.openTypeOS2Selection = []
     font.info.openTypeVheaVertTypoAscender = ttf["hhea"].ascent
     font.info.openTypeVheaVertTypoDescender = ttf["hhea"].descent
-    font.info.openTypeNameUniqueID = f"1.000;JSNS;{ps_name}"
+    font.info.openTypeNameUniqueID = f"1.100;JSNS;{ps_name}"
     font.info.openTypeNameLicense = "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007"
     font.info.openTypeNameLicenseURL = "https://openfontlicense.org/"
 

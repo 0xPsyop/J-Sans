@@ -26,7 +26,7 @@ SOURCE = ROOT / "font" / "source"
 DESIGNSPACE = SOURCE / "JSans.designspace"
 OFL = ROOT / "font" / "LICENSE"
 
-VERSION = "1.000"
+VERSION = "1.100"
 COPYRIGHT = (
     "Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); "
     "Copyright 2026 J Sans contributors. Licensed under the SIL Open Font License, Version 1.1."

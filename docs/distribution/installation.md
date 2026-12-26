@@ -32,6 +32,28 @@ Installation was verified in this repository's test suite using `AddFontResource
 
 `calt` is applied by default in most OpenType shapers; `ss01`–`ss05` must be enabled manually in applications that expose typography controls (see `browser_compatibility.md`). To use the full corpus-derived behaviour including real text rewriting, run the local showcase (`python scripts/serve_app.py`).
 
+### Epsteinmaxx: enable only Stylistic Set 5
+
+The regenerated font's `ss05` is a **complete composite OpenType feature**. Enabling **Stylistic Set 5** alone applies the core contextual openings, stable profile, Yahoo profile, BlackBerry contractions, verified spelling deviations and epsteinmaxx punctuation. Do not enable Stylistic Sets 1–4 for this profile.
+
+Application support and access to OpenType controls vary by application and version; not every application exposes stylistic sets. The instructions below are provided for compatible desktop applications, not as a claim of universal support.
+
+#### Microsoft Word for Windows (manual verification required)
+
+A Microsoft Word for Windows installation was found, but it reports **“Unlicensed Product” / an expired licence** and its automation interface refuses document operations. No Word rendering result is claimed. Manual verification is still required on a licensed Word installation. To perform it:
+
+1. Install `font/binaries/JSans-Regular.otf` (right-click → **Install** or **Install for all users**).
+2. Open Word, select **J Sans**, and type or paste:
+   `The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.`
+3. Select the text and press `Ctrl + D` to open the **Font** dialog.
+4. Open the **Advanced** tab.
+5. Set **Stylistic Set 5** (some versions show a numbered **Stylistic sets** list).
+6. Ensure Stylistic Sets **1, 2, 3 and 4** are disabled.
+7. Compare the rendered glyphs with the website Font Playground's **epsteinmaxx** profile (which activates only `ss05`), using the same text, weight and size.
+8. Copy the text back out of Word: the underlying characters should remain the original typed text. OpenType performs visual substitutions only.
+
+Record the Word version, the result, and any discrepancy. If Word does not expose the stylistic-set control, use a version/application that does; the font's GSUB behaviour itself is covered by the FontTools/HarfBuzz validation suite.
+
 ## Browser use
 
 WOFF2 files in `font/binaries/` are intended for `@font-face` embedding (see `app/styles/main.css` for a working example). No server-side components or API keys are needed.

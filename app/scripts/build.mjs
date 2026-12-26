@@ -261,7 +261,14 @@ OPENTYPE FEATURES
   ss02   Yahoo-era double commas and comma spacing
   ss03   BlackBerry-era supported apostrophe-less contractions
   ss04   73 verified recurring spelling deviations
-  ss05   epsteinmaxx double periods / comma spacing
+  ss05   Complete epsteinmaxx composite profile (standalone)
+
+EPSTEINMAXX IN DESKTOP APPS
+---------------------------
+Enable Stylistic Set 5 (ss05) in the application's OpenType controls.
+No other stylistic set is required: ss05 contains the core, stable, Yahoo,
+BlackBerry, verified-spelling and epsteinmaxx punctuation substitutions.
+Software support and OpenType control locations vary by application/version.
 
 LICENSE
 -------

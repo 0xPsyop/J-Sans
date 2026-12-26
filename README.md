@@ -95,9 +95,26 @@ python scripts/generate_validation_report.py # full suite + reports
 | `ss02` | Yahoo 2002–2008: contextual double commas and space-before-comma | 27.0% double commas, 21.0% space-before (Tier 2, Yahoo-only) |
 | `ss03` | BlackBerry 2013–2019: supported apostrophe-less contractions (`Im`, `lets`, `thats`…); homographs `its`/`were` protected | 32.6% vs 2.6% of contraction tokens (Tier 2, BB-only) |
 | `ss04` | 73 category-1 verified recurring spelling deviations imported verbatim from CSV | 73 verified / 378 candidates; era-persistent; typed errors |
-| `ss05` | epsteinmaxx mid-sentence double periods and comma glued to following word | Tier 3 — opt-in, not a default |
+| `ss05` | **Complete standalone Epsteinmaxx composite:** core `calt` openings + `ss01` + `ss02` + `ss03` + `ss04` + epsteinmaxx punctuation | Composite GSUB profile; Stylistic Set 5 alone |
 
 OpenType substitutions are **visual only**: underlying typed text never changes, the font cannot randomise, remember previous messages, inspect wrapped lines, or restructure sentences.
+
+### `ss05` is a real composite OpenType feature
+
+`ss05` is not a website label or a shortcut that asks an application to enable other features. Its GSUB feature record directly references the complete lookup sequence for core message openings, stable sentence openings, Yahoo punctuation, BlackBerry contractions, all verified spelling deviations, and the original epsteinmaxx punctuation rules. `calt`, `ss01`, `ss02`, `ss03` and `ss04` remain independent features; shared lookups prevent double substitutions when several are enabled together.
+
+### Activate Epsteinmaxx in desktop applications
+
+Install `JSans-Regular.otf` (or another weight), select **J Sans**, and enable **Stylistic Set 5**. Do **not** enable Stylistic Sets 1–4 for Epsteinmaxx: `ss05` already contains the complete composite profile.
+
+For **Microsoft Word for Windows**:
+
+1. Select the text and press `Ctrl + D`.
+2. Open the **Advanced** tab.
+3. Under **OpenType Features → Stylistic Sets**, choose **5**.
+4. Ensure Stylistic Sets 1–4 are not selected.
+
+Software support and the location of OpenType controls vary by application and version. A Microsoft Word for Windows installation is present, but it reports an expired licence and cannot be automated; Word rendering remains unverified. See `docs/distribution/installation.md` for the manual verification guide. Do not assume that every application exposes stylistic sets.
 
 ## What the companion transformer does (real text changes)
 
@@ -108,7 +125,7 @@ The local engine (`app/engine.js` and `src/transformation_engine/engine.py`, bot
 - **Restraint:** reduced exclamation marks, ALL-CAPS and generic "please".
 - **Guardrails:** preserves URLs, emails, code, numbers, money, dates, proper names, acronyms, negation and conditions; keeps the original text in a separate field; logs every edit with rule ID and validated evidence; reproducible integer seed.
 
-The two eras are deliberately distinct; the **epsteinmaxx** profile combines both eras playfully and is not historically accurate for any single period.
+The two eras are deliberately distinct; the **epsteinmaxx** profile combines both eras playfully and is not historically accurate for any single period. This text-rewriting profile is independent of the font's OpenType `ss05` feature: the font renders visual glyph substitutions, while the transformer rewrites copyable text.
 
 ---
 

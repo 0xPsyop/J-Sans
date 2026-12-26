@@ -4,15 +4,15 @@
 
 | Environment | Status | Notes |
 |---|---|---|
-| Chromium (in-app browser, Windows) | Verified | All four WOFF2 faces load; `calt`/`ss01`–`ss05` shaping confirmed visually and via HarfBuzz; playground controls verified |
-| HarfBuzz (uharfbuzz 0.57) | Verified | TTF, OTF, WOFF2 (decompressed), Bold and variable binaries across 30 shaping tests |
+| Chromium (in-app browser, Windows) | Verified | All four WOFF2 faces load; `calt`/`ss01`–`ss05` shaping confirmed visually and via HarfBuzz; Epsteinmaxx profile uses `ss05` only |
+| HarfBuzz (uharfbuzz 0.57) | Verified | Every TTF/OTF/WOFF2 weight and the variable TTF; standalone `ss05` matches the pre-change composite baseline; individual-feature and disabled-feature regression tests |
 | Windows GDI font installation | Verified | `AddFontResourceExW` + `CreateFontW` + `GetFontData` succeeded on Regular TTF |
-| Safari, Firefox, macOS TextEdit/Pages, Word, LibreOffice Writer | Not directly executed in this Windows environment | Standard `ss01`–`ss05` OpenType features are supported by their shapers; enable via CSS or application typography panels as documented below |
+| Safari, Firefox, macOS TextEdit/Pages, Word, LibreOffice Writer | Not directly executed in this Windows environment | OpenType support and controls vary by application/version. Word for Windows has a manual verification guide in `installation.md`; do not infer universal compatibility from HarfBuzz results |
 
 ## Feature enablement by environment
 
-- **Chrome / Edge / Firefox / Safari:** `font-feature-settings: "calt" 1, "ss01" 1, "ss02" 1, ...` works with WOFF2. `calt` is on by default; stylistic sets require CSS.
-- **Microsoft Word:** Font dialog → Advanced → OpenType Features → Stylistic Sets 1–5.
+- **Chrome / Edge / Firefox / Safari:** `font-feature-settings: "calt" 1, "ss01" 1, "ss02" 1, ...` works with WOFF2. `calt` is on by default; stylistic sets require CSS. The showcase's Epsteinmaxx preview uses `"calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 1`.
+- **Microsoft Word:** Font dialog (`Ctrl + D`) → Advanced → OpenType Features → Stylistic Sets 1–5. For Epsteinmaxx choose **5** only. **Awaiting manual verification** in Word for Windows; see `installation.md`.
 - **LibreOffice Writer:** Format → Character → OpenType Features.
 - **macOS applications:** Fonts / Typography panel (support varies by app).
 - **Plain text editors / terminals:** typically do not apply GSUB; the base sans-serif remains usable, and the companion transformer produces real text instead.
@@ -21,7 +21,7 @@
 
 - Soft line wrapping starts a new shaping run: `calt` message-opening detection will trigger on the first glyph of each visual line. OpenType cannot see across line breaks.
 - Proper-noun protection in GSUB uses structural guards plus a curated generic list; an unusual proper name or email account name at the start of a run may be lowercased. Use *Reveal original text* / disable `calt` when exact casing matters, or use the companion transformer which preserves proper names and protected spans.
-- Stylistic sets are not automatically enabled by operating systems; users must opt in through their application or the browser playground.
+- Stylistic sets are not automatically enabled by operating systems; users must opt in through their application or the browser playground. `ss05` is the exception to the old "enable several sets" workflow only in the sense that it is already a composite: it must still be explicitly enabled, and no other set is needed.
 - The font cannot change the underlying text: copying from an application copies what was typed. Use **Copy transformed** in the transformation playground for actual rewritten text.
 - Variation-aware shaping (`wght` axis + GSUB) is preserved in `JSans[wght].ttf`; some older applications ignore variable GSUB features, in which case use the four static TTF/OTF files.
 

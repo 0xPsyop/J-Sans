@@ -1,0 +1,321 @@
+{
+  "description": "Pre-change per-feature output from HEAD font/binaries/JSans-Regular.ttf. Each feature was enabled alone.",
+  "source": "git HEAD before ss05 composite refactor",
+  "features": {
+    "calt": "enabled alone",
+    "ss01": "enabled alone",
+    "ss02": "enabled alone",
+    "ss03": "enabled alone",
+    "ss04": "enabled alone"
+  },
+  "corpus": [
+    {
+      "text": "The meeting is tomorrow, we should discuss it",
+      "outputs": {
+        "calt": "the meeting is tomorrow, we should discuss it",
+        "ss01": "the meeting is tomorrow, we should discuss it",
+        "ss02": "The meeting is tomorrow,, we should discuss it",
+        "ss03": "The meeting is tomorrow, we should discuss it",
+        "ss04": "The meeting is tomorw, we shouold discuss it",
+        "all_on": "the meeting is tomorw,,we shouold discuss it"
+      }
+    },
+    {
+      "text": "Please call me when you have a chance",
+      "outputs": {
+        "calt": "please call me when you have a chance",
+        "ss01": "please call me when you have a chance",
+        "ss02": "Please call me when you have a chance",
+        "ss03": "Please call me when you have a chance",
+        "ss04": "Please call me when you have a chance",
+        "all_on": "please call me when you have a chance"
+      }
+    },
+    {
+      "text": "Hello. We should go tomorrow.",
+      "outputs": {
+        "calt": "hello. We should go tomorrow.",
+        "ss01": "hello. we should go tomorrow.",
+        "ss02": "Hello. We should go tomorrow.",
+        "ss03": "Hello. We should go tomorrow.",
+        "ss04": "Hello. We shouold go tomorw.",
+        "all_on": "hello. we shouold go tomorw."
+      }
+    },
+    {
+      "text": "Are you free? Can you send it?",
+      "outputs": {
+        "calt": "are you free? Can you send it?",
+        "ss01": "are you free? can you send it?",
+        "ss02": "Are you free? Can you send it?",
+        "ss03": "Are you free? Can you send it?",
+        "ss04": "Are you free? Can you send it?",
+        "all_on": "are you free? can you send it?"
+      }
+    },
+    {
+      "text": "Monday morning. Tuesday afternoon.",
+      "outputs": {
+        "calt": "Monday morning. Tuesday afternoon.",
+        "ss01": "Monday morning. Tuesday afternoon.",
+        "ss02": "Monday morning. Tuesday afternoon.",
+        "ss03": "Monday morning. Tuesday afternoon.",
+        "ss04": "Monday morning. Tuesday afternoon.",
+        "all_on": "Monday morning. Tuesday afternoon."
+      }
+    },
+    {
+      "text": "NASA report. Google reply.",
+      "outputs": {
+        "calt": "NASA report. Google reply.",
+        "ss01": "NASA report. Google reply.",
+        "ss02": "NASA report. Google reply.",
+        "ss03": "NASA report. Google reply.",
+        "ss04": "NASA report. Google reply.",
+        "all_on": "NASA report. Google reply."
+      }
+    },
+    {
+      "text": "Dr. Smith will call. New York tomorrow.",
+      "outputs": {
+        "calt": "Dr. Smith will call. New York tomorrow.",
+        "ss01": "Dr. smith will call. New York tomorrow.",
+        "ss02": "Dr. Smith will call. New York tomorrow.",
+        "ss03": "Dr. Smith will call. New York tomorrow.",
+        "ss04": "Dr. Smith weill call. New York tomorw.",
+        "all_on": "Dr. smith weill call. New York tomorw."
+      }
+    },
+    {
+      "text": "I am here. I'll call later.",
+      "outputs": {
+        "calt": "I am here. I'll call later.",
+        "ss01": "I am here. I'll call later.",
+        "ss02": "I am here. I'll call later.",
+        "ss03": "I am here. I'll call later.",
+        "ss04": "I am here. I'll call later.",
+        "all_on": "I am here. I'll call later."
+      }
+    },
+    {
+      "text": "no, we should discuss this",
+      "outputs": {
+        "calt": "no, we should discuss this",
+        "ss01": "no, we should discuss this",
+        "ss02": "no,, we should discuss this",
+        "ss03": "no, we should discuss this",
+        "ss04": "no, we shouold discuss this",
+        "all_on": "no,,we shouold discuss this"
+      }
+    },
+    {
+      "text": "no, The meeting is tomorrow",
+      "outputs": {
+        "calt": "no, The meeting is tomorrow",
+        "ss01": "no, The meeting is tomorrow",
+        "ss02": "no , The meeting is tomorrow",
+        "ss03": "no, The meeting is tomorrow",
+        "ss04": "no, The meeting is tomorw",
+        "all_on": "no , The meeting is tomorw"
+      }
+    },
+    {
+      "text": "hello,world",
+      "outputs": {
+        "calt": "hello,world",
+        "ss01": "hello,world",
+        "ss02": "hello,world",
+        "ss03": "hello,world",
+        "ss04": "hello,world",
+        "all_on": "hello,world"
+      }
+    },
+    {
+      "text": "3.14 is pi",
+      "outputs": {
+        "calt": "3.14 is pi",
+        "ss01": "3.14 is pi",
+        "ss02": "3.14 is pi",
+        "ss03": "3.14 is pi",
+        "ss04": "3.14 is pi",
+        "all_on": "3.14 is pi"
+      }
+    },
+    {
+      "text": "I'm here. Don't worry. Let's meet.",
+      "outputs": {
+        "calt": "I'm here. Don't worry. Let's meet.",
+        "ss01": "I'm here. don't worry. let's meet.",
+        "ss02": "I'm here. Don't worry. Let's meet.",
+        "ss03": "Im here. Dont worry. Lets meet.",
+        "ss04": "I'm here. Don't worry. Let's meet.",
+        "all_on": "Im here. don't worry. let's meet."
+      }
+    },
+    {
+      "text": "couldn't talk, didn't call, doesn't work",
+      "outputs": {
+        "calt": "couldn't talk, didn't call, doesn't work",
+        "ss01": "couldn't talk, didn't call, doesn't work",
+        "ss02": "couldn't talk,, didn't call,, doesn't work",
+        "ss03": "couldnt talk, didnt call, doesnt work",
+        "ss04": "couldn't talk, didn't call, doesn't work",
+        "all_on": "couldnt talk,,didnt call,,doesnt work"
+      }
+    },
+    {
+      "text": "that's fine and you've got it",
+      "outputs": {
+        "calt": "that's fine and you've got it",
+        "ss01": "that's fine and you've got it",
+        "ss02": "that's fine and you've got it",
+        "ss03": "thats fine and youve got it",
+        "ss04": "that's fine and you've got it",
+        "all_on": "thats fine and youve got it"
+      }
+    },
+    {
+      "text": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+      "outputs": {
+        "calt": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+        "ss01": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+        "ss02": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+        "ss03": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+        "ss04": "it's fine. we're ready. can't talk. I'd prefer. I'll call. won't work. the dog's food",
+        "all_on": "it's fine.. we're ready.. can't talk. I'd prefer. I'll call.. won't work.. the dog's food"
+      }
+    },
+    {
+      "text": "I'm absolutely available tomorrow with little addition",
+      "outputs": {
+        "calt": "I'm absolutely available tomorrow with little addition",
+        "ss01": "I'm absolutely available tomorrow with little addition",
+        "ss02": "I'm absolutely available tomorrow with little addition",
+        "ss03": "Im absolutely available tomorrow with little addition",
+        "ss04": "I'm absolutly availble tomorw wiht litle addtion",
+        "all_on": "Im absolutly availble tomorw wiht litle addtion"
+      }
+    },
+    {
+      "text": "The statements are consistent and the business is good",
+      "outputs": {
+        "calt": "the statements are consistent and the business is good",
+        "ss01": "the statements are consistent and the business is good",
+        "ss02": "The statements are consistent and the business is good",
+        "ss03": "The statements are consistent and the business is good",
+        "ss04": "The statments are consistant and the businesss is good",
+        "all_on": "the statments are consistant and the businesss is good"
+      }
+    },
+    {
+      "text": "We believe the caribbean exercise is important",
+      "outputs": {
+        "calt": "we believe the caribbean exercise is important",
+        "ss01": "we believe the caribbean exercise is important",
+        "ss02": "We believe the caribbean exercise is important",
+        "ss03": "We believe the caribbean exercise is important",
+        "ss04": "We bellieve the caribean excercise is important",
+        "all_on": "we bellieve the caribean excercise is important"
+      }
+    },
+    {
+      "text": "Please confirm the schedule and send the documents",
+      "outputs": {
+        "calt": "please confirm the schedule and send the documents",
+        "ss01": "please confirm the schedule and send the documents",
+        "ss02": "Please confirm the schedule and send the documents",
+        "ss03": "Please confirm the schedule and send the documents",
+        "ss04": "Please confrim the scheudle and send the documents",
+        "all_on": "please confrim the scheudle and send the documents"
+      }
+    },
+    {
+      "text": "The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.",
+      "outputs": {
+        "calt": "the meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.",
+        "ss01": "the meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. don't worry.",
+        "ss02": "The meeting is tomorrow,, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.",
+        "ss03": "The meeting is tomorrow, we should discuss the statements! Im absolutely sure it's available. Monday would be better.. Dont worry.",
+        "ss04": "The meeting is tomorw, we shouold discuss the statments! I'm absolutly sure it's availble. Monday woud be bettter.. Don't worry.",
+        "all_on": "the meeting is tomorw,,we shouold discuss the statments! Im absolutly sure it's availble. Monday woud be bettter.. don't worry."
+      }
+    },
+    {
+      "text": "United States Senate. Supreme Court. Microsoft Windows.",
+      "outputs": {
+        "calt": "United States Senate. Supreme Court. Microsoft Windows.",
+        "ss01": "United States Senate. Supreme Court. Microsoft Windows.",
+        "ss02": "United States Senate. Supreme Court. Microsoft Windows.",
+        "ss03": "United States Senate. Supreme Court. Microsoft Windows.",
+        "ss04": "United States Senate. Supreme Court. Microsoft Windows.",
+        "all_on": "United States Senate. Supreme Court. Microsoft Windows."
+      }
+    },
+    {
+      "text": "Apple iPhone and iPad. Amazon and Facebook.",
+      "outputs": {
+        "calt": "Apple iPhone and iPad. Amazon and Facebook.",
+        "ss01": "Apple iPhone and iPad. Amazon and Facebook.",
+        "ss02": "Apple iPhone and iPad. Amazon and Facebook.",
+        "ss03": "Apple iPhone and iPad. Amazon and Facebook.",
+        "ss04": "Apple iPhone and iPad. Amazon and Facebook.",
+        "all_on": "Apple iPhone and iPad. Amazon and Facebook."
+      }
+    },
+    {
+      "text": "call me.. when free",
+      "outputs": {
+        "calt": "call me.. when free",
+        "ss01": "call me.. when free",
+        "ss02": "call me.. when free",
+        "ss03": "call me.. when free",
+        "ss04": "call me.. when free",
+        "all_on": "call me.. when free"
+      }
+    },
+    {
+      "text": "call me, when free",
+      "outputs": {
+        "calt": "call me, when free",
+        "ss01": "call me, when free",
+        "ss02": "call me,, when free",
+        "ss03": "call me, when free",
+        "ss04": "call me, when free",
+        "all_on": "call me,,when free"
+      }
+    },
+    {
+      "text": "investigating construction prostitution credibility immediately",
+      "outputs": {
+        "calt": "investigating construction prostitution credibility immediately",
+        "ss01": "investigating construction prostitution credibility immediately",
+        "ss02": "investigating construction prostitution credibility immediately",
+        "ss03": "investigating construction prostitution credibility immediately",
+        "ss04": "investigatin contruction prostituion credibilty immediatly",
+        "all_on": "investigatin contruction prostituion credibilty immediatly"
+      }
+    },
+    {
+      "text": "possessions proceedings requirement absolutely approached background",
+      "outputs": {
+        "calt": "possessions proceedings requirement absolutely approached background",
+        "ss01": "possessions proceedings requirement absolutely approached background",
+        "ss02": "possessions proceedings requirement absolutely approached background",
+        "ss03": "possessions proceedings requirement absolutely approached background",
+        "ss04": "posesions proceding requirment absolutly appraochd backround",
+        "all_on": "posesions proceding requirment absolutly appraochd backround"
+      }
+    },
+    {
+      "text": "xavailabley statement statements",
+      "outputs": {
+        "calt": "xavailabley statement statements",
+        "ss01": "xavailabley statement statements",
+        "ss02": "xavailabley statement statements",
+        "ss03": "xavailabley statement statements",
+        "ss04": "xavailabley statment statments",
+        "all_on": "xavailabley statment statments"
+      }
+    }
+  ]
+}

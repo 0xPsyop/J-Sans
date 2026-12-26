@@ -86,7 +86,7 @@ def main():
         f"| `{p.name}` | {p.stat().st_size:,} | `{sha256(p)[:16]}…` |"
         for p in binaries
     )
-    report = f"""# Validation & Test Report — J Sans v1.000
+    report = f"""# Validation & Test Report — J Sans v1.100
 
 **Date:** {datetime.now(timezone.utc).isoformat(timespec='seconds')}
 **Platform:** {sys.platform}, Python {sys.version.split()[0]}
@@ -116,6 +116,7 @@ def main():
 | `tests/font/test_font_binaries.py` | TTF/OTF/WOFF2/variable validity, character coverage (565+ codepoints), kerning GPOS, `mark`/`mkmk` diacritic positioning, vertical metrics consistency, OS/2 weights, name records, fsType 0, distinct weight outlines, editable UFO sources |
 | `tests/font/test_installation.py` | Desktop installability; Windows GDI `AddFontResourceExW` + `CreateFontW` + `GetFontData` load check |
 | `tests/opentype/test_shaping.py` | HarfBuzz shaping on TTF/OTF/WOFF2/Bold/variable for `calt`, `ss01`–`ss05`; all 66 canonical words / 73 verified deviations; all 9 supported contractions; protected homographs; proper nouns; acronyms; decimals; determinism |
+| `tests/opentype/test_ss05_composite.py` | Pre-change individual-feature baselines; standalone `ss05` glyph/position regression against the old full Epsteinmaxx combination on all 13 binaries; disabled-feature no-op checks; no double application when features are combined; complete shared lookup sequence; GSUB lookup/coverage validity; version 1.100 metadata |
 | `tests/transformations/test_transformer.py` | 180+ synthetic fixtures across profiles/intensities; protected spans; negation; proper nouns; era divergence; toggles; repeated application; structural scaling; evidence provenance |
 | `tests/regression/test_research_consistency.py` | Aggregate movement toward validated distributions, comma median, sentence-length decomposition (see `releases/RESEARCH_CONSISTENCY.md`) |
 | `tests/transformations/compare_engines.mjs` | 4,728 cross-engine parity cases between Python and browser JS transformations |
@@ -125,6 +126,7 @@ def main():
 Chromium (via OpenCode in-app browser):
 - All four WOFF2 faces loaded (`document.fonts.check('16px "J Sans"') === true`, 4 faces loaded).
 - Live `calt`/`ss01` substitutions confirmed visually in the hero and font playground (`The meeting...` → `the meeting...`, `Please call...` → `please call...`), with original-text reveal restoring plain rendering.
+- The Epsteinmaxx font profile is rendered by the real WOFF2 binary with only `ss05` enabled (`calt`, `ss01`–`ss04` all zero); the Transformation Playground remains independent.
 - Transformation playground controls (profile switch, intensity, seed, feature toggles, highlighted diff, change log) verified interactively.
 - Research charts and tables confirmed to render from `app/data/research_charts.json` and `rules/*.json`.
 
@@ -142,6 +144,7 @@ Specimen screenshots are in `releases/screenshots/`. See `docs/distribution/brow
 - GSUB proper-noun protection uses a curated generic list plus structural guards (acronyms, titles, capitalised mid-message words); an unusual proper name at the start of a shaping run can still be lowercased. The transformer uses the same conservative protection and preserves the original text separately for verification.
 - The font's deterministic contextual rules are approximations of probabilistic corpus habits (Yahoo double commas 27%, BB contractions 32.6%), not random sampling.
 - Browser and office applications differ in how stylistic sets (`ss01`–`ss05`) can be enabled; see `docs/distribution/browser_compatibility.md`.
+- Microsoft Word for Windows was located, but it reports an expired licence and refuses automation, so no Word rendering result is claimed. Stylistic Set 5 compatibility requires the manual verification in `docs/distribution/installation.md`; universal application support is not claimed.
 """
     (ROOT / "docs" / "validation_report.md").write_text(report, encoding="utf-8")
     (ROOT / "releases" / "TEST_REPORT.md").write_text(report, encoding="utf-8")

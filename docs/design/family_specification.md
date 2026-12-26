@@ -7,10 +7,10 @@
 | Typographic family | J Sans |
 | PostScript family prefix | `JSans` |
 | Designer / attribution | J Sans Project (base outlines: Public Sans / Libre Franklin lineage) |
-| Version | 1.000 (`head.fontRevision = 1.0`) |
+| Version | 1.100 (`head.fontRevision = 1.1`) |
 | Licence | SIL Open Font License 1.1 (`fsType = 0`) |
 | Vendor ID | `JSNS` |
-| Unique ID | `1.000;JSNS;<PostScriptName>` |
+| Unique ID | `1.100;JSNS;<PostScriptName>` |
 
 ## Static instances
 

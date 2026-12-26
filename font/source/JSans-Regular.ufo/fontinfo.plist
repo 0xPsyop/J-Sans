@@ -29,7 +29,7 @@
     <key>openTypeNameLicenseURL</key>
     <string>https://openfontlicense.org/</string>
     <key>openTypeNameUniqueID</key>
-    <string>1.000;JSNS;JSans-Regular</string>
+    <string>1.100;JSNS;JSans-Regular</string>
     <key>openTypeOS2Selection</key>
     <array/>
     <key>openTypeOS2Type</key>
@@ -73,7 +73,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>0</integer>
+    <integer>100</integer>
     <key>xHeight</key>
     <integer>1034</integer>
   </dict>

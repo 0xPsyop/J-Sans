@@ -1,7 +1,7 @@
 {
   "source": "docs/research/validation/datasets/spelling_deviations.csv",
   "source_assessment": "docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md",
-  "generated_utc": "2026-12-26T11:33:32+00:00",
+  "generated_utc": "2026-12-26T16:27:16+00:00",
   "category_counts": {
     "1_verified_recurring_deviation": 73,
     "2_possible_but_insufficient": 40,

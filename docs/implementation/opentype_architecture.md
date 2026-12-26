@@ -11,9 +11,26 @@ All smart substitutions are compiled into the `GSUB` table from `font/features/J
 | `ss02` | `yahoo_dc_ctx`, `yahoo_space_before_ctx` | Yahoo-era double commas and space-before-comma |
 | `ss03` | `bb_contr_{i}_{j}_ctx/exp` | BlackBerry-era supported apostrophe-less contractions |
 | `ss04` | `spell_{i}_ctx/exp` (66 canonicals / 73 verified deviations) | Verified recurring spelling deviations |
-| `ss05` | `exp_dp_ctx`, `exp_glue_ctx` | epsteinmaxx double periods and comma glued to following word |
+| `ss05` | `msg_lower_ctx`, `sent_lower_ctx`, `yahoo_*`, `bb_contr_*`, `spell_*`, `exp_dp_ctx`, `exp_glue_ctx` | **Complete standalone Epsteinmaxx composite:** `calt` + `ss01` + `ss02` + `ss03` + `ss04` + original punctuation |
 
 `ccmp`, `liga`, `locl`, `kern`, `mark`, `mkmk` and other standard features remain intact from the upstream design.
+
+## Composite `ss05` (standalone Epsteinmaxx)
+
+`ss05` is a first-class GSUB feature whose feature record directly references the same lookup objects used by `calt`, `ss01`, `ss02`, `ss03`, `ss04`, plus the epsteinmaxx punctuation lookups. It is **not** a feature alias, a CSS-only combination, or a set of new duplicate substitutions:
+
+```text
+ss05 lookup sequence
+  msg_lower_ctx                  (calt / ss01)
+  sent_lower_ctx                 (ss01)
+  yahoo_dc_ctx                   (ss02)
+  yahoo_space_before_ctx         (ss02)
+  bb_contr_*_ctx + bb_contr_*_exp (ss03)
+  spell_*_ctx + spell_*_exp       (ss04)
+  exp_dp_ctx + exp_glue_ctx       (epsteinmaxx punctuation)
+```
+
+Because these are shared lookups, enabling `ss05` together with any of `ss01`–`ss04` does not apply a substitution twice. Enabling only `ss05` reproduces the former Font Playground Epsteinmaxx combination (`calt` + `ss01` + `ss02` + `ss03` + `ss04` + `ss05`) glyph-for-glyph in the regression corpus. The individual features remain independently selectable.
 
 ## GSUB lookup types used
 

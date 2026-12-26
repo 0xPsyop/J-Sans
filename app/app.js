@@ -30,20 +30,45 @@ function sizeLabel(bytes) {
 }
 
 const FEATURE_UI = [
-  { tag: "calt", label: "core lowercase message openings", rule: "core_lowercase_message_openings" },
-  { tag: "ss01", label: "stable sentence openings", rule: "core_lowercase_sentence_openings" },
-  { tag: "ss02", label: "Yahoo double comma + comma spacing", rule: "yahoo_double_comma" },
-  { tag: "ss03", label: "BlackBerry contractions", rule: "bb_apostropheless_contractions" },
+  { tag: "calt", label: "core contextual lowercase message openings", rule: "core_lowercase_message_openings" },
+  { tag: "ss01", label: "stable corpus profile (message + sentence openings)", rule: "core_lowercase_sentence_openings" },
+  { tag: "ss02", label: "Yahoo 2002–2008 double comma + comma spacing", rule: "yahoo_double_comma" },
+  { tag: "ss03", label: "BlackBerry 2013–2019 contractions", rule: "bb_apostropheless_contractions" },
   { tag: "ss04", label: "73 verified spelling deviations", rule: "ss04_verified_spelling_deviations" },
-  { tag: "ss05", label: "epsteinmaxx", rule: "experimental_double_period" },
+  { tag: "ss05", label: "complete Epsteinmaxx composite profile", rule: "experimental_double_period" },
 ];
 
 const FONT_PROFILE_FEATURES = {
   core: ["calt", "ss01"],
   yahoo: ["calt", "ss01", "ss02"],
   blackberry: ["calt", "ss01", "ss03"],
-  experimental: ["calt", "ss01", "ss02", "ss03", "ss04", "ss05"],
+  // ss05 is a real composite OpenType feature, not a UI alias: the GSUB
+  // table itself contains calt + ss01 + ss02 + ss03 + ss04 + punctuation.
+  experimental: ["ss05"],
 };
+
+const FONT_PROFILE_STATUS = {
+  core: "calt + ss01 — Core",
+  yahoo: "calt + ss01 + ss02 — Yahoo",
+  blackberry: "calt + ss01 + ss03 — BlackBerry",
+  experimental: "ss05 — Epsteinmaxx",
+};
+
+function sameFeatureSet(a, b) {
+  return a.size === b.size && [...a].every(tag => b.has(tag));
+}
+
+function activeFontProfile(active) {
+  return Object.keys(FONT_PROFILE_FEATURES).find(
+    key => sameFeatureSet(active, new Set(FONT_PROFILE_FEATURES[key]))
+  ) || null;
+}
+
+function fontProfileStatus(active) {
+  const profile = activeFontProfile(active);
+  if (profile) return FONT_PROFILE_STATUS[profile];
+  return active.size ? `${[...active].join(" + ")} — custom` : "none";
+}
 
 function featureSettings(active) {
   return Object.fromEntries(FEATURE_UI.map(f => [f.tag, active.has(f.tag) ? 1 : 0]));
@@ -71,9 +96,15 @@ function initFontPlayground() {
     output.style.fontFeatureSettings = reveal
       ? '"calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 0'
       : Object.entries(featureSettings(active)).map(([k, v]) => `"${k}" ${v}`).join(", ") + ', "liga" 1';
-    status.textContent = reveal ? "ORIGINAL TEXT" : ([...active].join(" + ") || "none");
+    status.textContent = reveal ? "ORIGINAL TEXT" : fontProfileStatus(active);
     label.textContent = reveal ? "Original text reveal (features disabled)" : "Rendered output (visual substitutions)";
     $("#font-reveal").textContent = reveal ? "Show smart rendering" : "Reveal original text";
+    // Keep the profile selector honest: a manual toggle that no longer matches
+    // a preset clears the preset highlight rather than claiming it is active.
+    const matchedProfile = activeFontProfile(active);
+    document.querySelectorAll("#font-profiles button").forEach(b => {
+      b.classList.toggle("active", b.dataset.profile === matchedProfile);
+    });
     toggles.querySelectorAll(".toggle").forEach(el => {
       const on = active.has(el.dataset.tag);
       el.classList.toggle("on", on);

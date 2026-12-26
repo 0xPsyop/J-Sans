@@ -32,7 +32,7 @@
       <a href="#research">Research</a>
       <a href="#about">About</a>
     </nav>
-    <span class="nav-badge">OFL 1.1 · v1.000</span>
+    <span class="nav-badge">OFL 1.1 · v1.100</span>
   </div>
 </header>
 
@@ -66,7 +66,7 @@
         <div><div class="mono-label">01 / OpenType live preview</div><h2>Font Playground</h2></div>
         <span class="chip accent">Rendering layer</span>
       </div>
-      <p class="lede">The font applies contextual GSUB substitutions to glyphs while leaving the characters you typed intact. Copy the text and the original spelling returns. Toggle stylistic sets to compare eras and epsteinmaxx; select <em>Reveal original text</em> to see plain rendering at the same size.</p>
+      <p class="lede">The font applies contextual GSUB substitutions to glyphs while leaving the characters you typed intact. Copy the text and the original spelling returns. Toggle stylistic sets to compare eras. The <strong>epsteinmaxx</strong> profile uses the font's composite <code>ss05</code> feature by itself — no other stylistic set is needed. Select <em>Reveal original text</em> to compare against plain rendering at the same size.</p>
 
       <div class="controls" style="margin-bottom:18px">
         <div class="mono-label">Profile</div>
@@ -88,12 +88,12 @@
           <div class="panel-footer">Typography: <strong>J Sans Regular</strong> · 21px · OpenType features applied to the right-hand rendering only.</div>
         </div>
         <div class="panel">
-          <div class="panel-head"><span class="mono-label" id="font-output-label">Rendered output (visual substitutions)</span><span class="chip" id="font-feature-status">calt + ss01</span></div>
+          <div class="panel-head"><span class="mono-label" id="font-output-label">Rendered output (visual substitutions)</span><span class="chip" id="font-feature-status">ss05 — Epsteinmaxx</span></div>
           <div class="preview smart" id="font-output" aria-live="polite"></div>
           <div class="panel-footer">Visual substitutions are deterministic and cannot edit underlying Unicode, randomise, remember previous messages, or cross line breaks.</div>
         </div>
       </div>
-      <div class="note"><strong>Technical distinction:</strong> This panel demonstrates what the <em>installed font</em> does via OpenType GSUB. For actual rewritten, copyable text — including compression, greeting suppression and fragments — use the transformation playground below.</div>
+      <div class="note"><strong>Technical distinction:</strong> This panel demonstrates what the <em>installed font</em> does via OpenType GSUB visual glyph substitutions; it does not rewrite the text you typed. Epsteinmaxx is activated by <code>ss05</code> alone, which contains the complete composite profile. For actual rewritten, copyable text — including compression, greeting suppression and fragments — use the transformation playground below.</div>
     </div>
   </section>
 
@@ -104,7 +104,7 @@
         <div><div class="mono-label">02 / Synthetic text restructuring</div><h2>Transformation Playground</h2></div>
         <span class="chip">Actual text output</span>
       </div>
-      <p class="lede">Type an ordinary English message and see it rewritten with measured corpus characteristics. Runs locally in your browser with the shared <code>rules/*.json</code> database. Every edit is logged with its rule, confidence tier and validated evidence; your original text is always preserved.</p>
+      <p class="lede">Type an ordinary English message and see it rewritten with measured corpus characteristics. Runs locally in your browser with the shared <code>rules/*.json</code> database. Every edit is logged with its rule, confidence tier and validated evidence; your original text is always preserved. This is real, copyable text transformation: its <strong>epsteinmaxx</strong> profile combines the corresponding transformation rules and is independent of the font's OpenType <code>ss05</code> feature.</p>
 
       <div class="toolbar">
         <div class="toolbar-group">
@@ -163,7 +163,7 @@
         <div><div class="mono-label">03 / Typeface specimen</div><h2>J Sans Specimen</h2></div>
         <span class="chip">Regular · Medium · Semibold · Bold</span>
       </div>
-      <p class="lede">A restrained editorial grotesk / humanist hybrid with a moderately generous x-height, open counters and utilitarian proportions. All four static weights are genuine interpolated masters, not duplicated outlines. Stylistic sets are shown independently below.</p>
+      <p class="lede">A restrained editorial grotesk / humanist hybrid with a moderately generous x-height, open counters and utilitarian proportions. All four static weights are genuine interpolated masters, not duplicated outlines. Stylistic sets are shown independently below; <code>ss05</code> is the complete standalone Epsteinmaxx composite.</p>
 
       <div class="specimen-grid">
         <div class="specimen-card specimen-weights">
@@ -186,18 +186,18 @@
         <div class="mono-label">Normal vs. smart rendering — identical text</div>
         <div class="panel-grid" style="margin-top:12px">
           <div><div class="chip" style="margin-bottom:8px">Plain (all features off)</div><div style="font-size:20px; font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.</div></div>
-          <div><div class="chip accent" style="margin-bottom:8px">Yahoo + spelling + epsteinmaxx</div><div style="font-size:20px; font-feature-settings:'calt' 1,'ss01' 1,'ss02' 1,'ss03' 1,'ss04' 1,'ss05' 1">The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.</div></div>
+          <div><div class="chip accent" style="margin-bottom:8px">Epsteinmaxx — ss05 only</div><div style="font-size:20px; font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 1">The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.</div></div>
         </div>
       </div>
 
       <div class="mono-label" style="margin:34px 0 12px">OpenType stylistic sets</div>
       <div class="set-grid">
         <div class="set-card"><span class="mono-label">calt · core lowercase</span><div class="sample" style="font-feature-settings:'calt' 1,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow. We should talk.</div></div>
-        <div class="set-card"><span class="mono-label">ss01 · stable profile</span><div class="sample" style="font-feature-settings:'calt' 1,'ss01' 1,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow. We should talk.</div></div>
+        <div class="set-card"><span class="mono-label">ss01 · stable corpus profile</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 1,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow. We should talk.</div></div>
         <div class="set-card"><span class="mono-label">ss02 · Yahoo 2002–08</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 1,'ss03' 0,'ss04' 0,'ss05' 0">no, we should discuss this. Yes, it works.</div></div>
         <div class="set-card"><span class="mono-label">ss03 · BlackBerry 2013–19</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 1,'ss04' 0,'ss05' 0">I'm here. Don't worry. Let's meet. It's fine.</div></div>
         <div class="set-card"><span class="mono-label">ss04 · verified spellings</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 1,'ss05' 0">absolutely available tomorrow with little addition</div></div>
-        <div class="set-card"><span class="mono-label">ss05 · epsteinmaxx</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 1">call me.. when free, we should talk</div></div>
+        <div class="set-card"><span class="mono-label">ss05 · complete Epsteinmaxx (standalone)</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 1">The meeting is tomorrow, we should discuss this! I'm absolutely available.. Don't worry.</div></div>
       </div>
     </div>
   </section>
@@ -217,6 +217,7 @@
       <div class="download-bundle" id="download-bundle"></div>
       <div class="download-grid" id="download-grid" aria-live="polite"></div>
       <div class="note"><strong>Installation:</strong> on Windows, right-click the TTF/OTF and choose <em>Install</em>; on macOS, double-click and choose <em>Install Font</em> in Font Book; on Linux, copy to <code>~/.local/share/fonts</code> and run <code>fc-cache -f -v</code>. Files are licensed under the SIL Open Font License 1.1.</div>
+      <div class="note"><strong>Activate Epsteinmaxx with one stylistic set:</strong> install the OTF or TTF, select J Sans, then enable <strong>Stylistic Set 5 (<code>ss05</code>)</strong> in the application's OpenType typography controls. In Microsoft Word for Windows: select the text, press <code>Ctrl + D</code>, open <em>Advanced</em>, and set <em>Stylistic Set 5</em>. Leave Stylistic Sets 1–4 off — <code>ss05</code> is a composite OpenType feature containing the complete Epsteinmaxx profile by itself. Software support and the location of OpenType controls vary by application and version; this has not been verified in every application.</div>
     </div>
   </section>
 
@@ -284,6 +285,7 @@
           <li>The visual typeface is an <strong>original artistic direction</strong> built on Public Sans (SIL OFL 1.1). The corpus does not establish what typeface the author used.</li>
           <li>Some stylistic choices — especially the deterministic OpenType approximations of probabilistic habits, the epsteinmaxx profile and the compression lexicon — are <strong>artistic approximations</strong>, not statistically inferred facts.</li>
           <li>OpenType cannot edit underlying text, randomise substitutions, remember prior messages, inspect wrapped lines, or restructure sentences. Those behaviours live exclusively in the local companion transformer.</li>
+          <li>In compatible desktop applications, <strong>Stylistic Set 5 (<code>ss05</code>)</strong> is the complete, standalone Epsteinmaxx profile: it contains the core contextual openings, stable, Yahoo, BlackBerry, verified-spelling and epsteinmaxx punctuation lookups. Stylistic Sets 1–4 remain independent alternatives.</li>
           <li>No original raw email archive, parsed message bodies, or private intermediate datasets are distributed. Initial research files are sanitised public versions; the validation package preserves anonymised recipient labels.</li>
         </ul>
       </div>
