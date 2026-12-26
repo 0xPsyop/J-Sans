@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EBE" format="2">
+  <advance width="1241"/>
+  <unicode hex="1EBE"/>
+  <anchor x="650" y="1446" name="uni0308"/>
+  <anchor x="650" y="1446" name="uni0307"/>
+  <anchor x="650" y="1446" name="gravecomb"/>
+  <anchor x="650" y="1446" name="acutecomb"/>
+  <anchor x="650" y="1446" name="uni030B"/>
+  <anchor x="650" y="1446" name="uni0302"/>
+  <anchor x="650" y="1446" name="uni030C"/>
+  <anchor x="650" y="1446" name="uni0306"/>
+  <anchor x="650" y="1446" name="uni030A"/>
+  <anchor x="650" y="1446" name="tildecomb"/>
+  <anchor x="650" y="1446" name="uni0304"/>
+  <anchor x="650" y="1446" name="hookabovecomb"/>
+  <anchor x="650" y="1446" name="uni030F"/>
+  <anchor x="650" y="1446" name="uni0311"/>
+  <anchor x="650" y="1446" name="uni0312"/>
+  <anchor x="685" y="0" name="dotbelowcomb"/>
+  <anchor x="685" y="0" name="uni0326"/>
+  <anchor x="685" y="0" name="uni0327"/>
+  <anchor x="1114" y="20" name="uni0328"/>
+  <anchor x="650" y="1446" name="gravecomb.narrow"/>
+  <anchor x="650" y="1446" name="acutecomb.narrow"/>
+  <anchor x="650" y="1446" name="gravecomb.viet"/>
+  <anchor x="650" y="1446" name="acutecomb.viet"/>
+  <anchor x="650" y="1446" name="uni03060301"/>
+  <anchor x="650" y="1446" name="uni03060300"/>
+  <anchor x="650" y="1446" name="uni03060309"/>
+  <anchor x="650" y="1446" name="uni03060303"/>
+  <anchor x="650" y="1446" name="uni03020301"/>
+  <anchor x="650" y="1446" name="uni03020300"/>
+  <anchor x="650" y="1446" name="uni03020309"/>
+  <anchor x="650" y="1446" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="190.78125" y="0" type="line"/>
+      <point x="190.78125" y="1446" type="line"/>
+      <point x="1102.59375" y="1446" type="line"/>
+      <point x="1101.90625" y="1282.8125" type="line"/>
+      <point x="376.71875" y="1282.8125" type="line"/>
+      <point x="376.71875" y="810.5" type="line"/>
+      <point x="1029.96875" y="810.5" type="line"/>
+      <point x="1029.96875" y="648.75" type="line"/>
+      <point x="375.6875" y="648.75" type="line"/>
+      <point x="375.6875" y="166.5" type="line"/>
+      <point x="1121.65625" y="165.1875" type="line"/>
+      <point x="1121.65625" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="333.84375" y="1567.0" type="line"/>
+      <point x="584.90625" y="1791.71875" type="line"/>
+      <point x="717.65625" y="1791.71875" type="line"/>
+      <point x="963.34375" y="1567.0" type="line"/>
+      <point x="789.03125" y="1567.0" type="line"/>
+      <point x="649.28125" y="1696.96875" type="line"/>
+      <point x="498.09375" y="1567.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="833.28125" y="1787.6875" type="line"/>
+      <point x="979.125" y="2030.25" type="line"/>
+      <point x="1152.03125" y="2030.25" type="line"/>
+      <point x="951.625" y="1787.6875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

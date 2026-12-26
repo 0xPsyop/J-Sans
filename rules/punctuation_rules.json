@@ -1,0 +1,277 @@
+{
+  "group": "punctuation",
+  "primary_source": "docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md",
+  "rules": [
+    {
+      "id": "yahoo_double_comma",
+      "feature": "double_comma",
+      "group": "punctuation",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "era": "yahoo_2002_2008",
+      "evidence": {
+        "epstein_rate": 0.219,
+        "comparison_rate": 0.037,
+        "rate_ratio": 5.94,
+        "cohens_h": 0.59,
+        "univariate_auc": 0.5909529758946045,
+        "p_value": 3.003819463273825e-110,
+        "era_result": "ERA-SPECIFIC: 0.270 (2002-08) -> 0.022 (2013-19), era RR 0.08 [0.04,0.15]; per-year rates 22-30% in 2005-08 vs 0-7% in 2013-19; OC also declines (0.041->0.015)",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "era-collapse makes it unusable for 2013-19 documents; message-level AUC 0.59 is moderate",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.2698412698412698,
+        "era_blackberry": 0.021834061135371178,
+        "ep_thread_bootstrap_ci": [
+          0.20117329277556648,
+          0.23532069167983444
+        ]
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss02",
+      "enabled_by_default": false,
+      "intensity": "medium",
+      "exceptions": [
+        "urls",
+        "email_addresses",
+        "code",
+        "numeric_identifiers",
+        "sentence_final_commas",
+        "blackberry_era"
+      ],
+      "description": "Yahoo-era contextual doubled comma replacing a conventional mid-sentence comma (79% exactly two, 67% word,,word position).",
+      "validated_finding": "confirmed as a genuine Yahoo-era habit: 21.9% vs 3.7%, RR 5.94, h 0.59, thread-bootstrap CI [0.201,0.235]; 900 runs in EP vs 247 in OC; 79% are exactly-two runs attached directly to the preceding word -- a doubled delimiter replacing a conventional comma (67% sit in word,,word position); spread across recipients (top recipient holds 10% of double-comma messages while writing 4.2% of messages); rises with message length (6.7% in <=50-char to 53.6% in >300-char)"
+    },
+    {
+      "id": "yahoo_space_before_comma",
+      "feature": "space_before_comma",
+      "group": "punctuation",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "era": "yahoo_2002_2008",
+      "evidence": {
+        "epstein_rate": 0.191,
+        "comparison_rate": 0.076,
+        "rate_ratio": 2.5,
+        "cohens_h": null,
+        "univariate_auc": 0.5574504838543555,
+        "p_value": 1.25848450447982e-39,
+        "era_result": "era-dependent: 0.210 -> 0.118 (persists in the BB era, unlike double commas); per-year 11-25% (2005-08), 2-17% (2013-19)",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "pooled per-token rate overstates the per-message contrast",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "ep_thread_bootstrap_ci": [
+          null,
+          null
+        ]
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss02",
+      "enabled_by_default": false,
+      "intensity": "medium",
+      "exceptions": [
+        "urls",
+        "email_addresses",
+        "code",
+        "numeric_identifiers",
+        "lists_of_numbers"
+      ],
+      "description": "Contextual irregular comma spacing: space before a comma after a letter, or comma glued to the following word.",
+      "validated_finding": "confirmed with qualifications: message-presence 19.1% vs 7.6% (RR 2.5); 1,273 EP occurrences vs 591 OC; 81% follow a letter (not digits); 12% are part of comma runs; correlates with double commas (phi 0.42); not a URL-removal artifact (regex semantics verified)"
+    },
+    {
+      "id": "restraint_exclamation_reduction",
+      "feature": "exclamation_reduction",
+      "group": "punctuation",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.072,
+        "comparison_rate": 0.373,
+        "rate_ratio": 0.19,
+        "cohens_h": -0.77,
+        "univariate_auc": 0.6506642082118659,
+        "p_value": 1.9490899800810384e-169,
+        "era_result": "era/period effect: EP 0.084 -> 0.022; OC 0.433 -> 0.062; DiD +0.311 means the OC decline is larger -- the raw early-era contrast is inflated by the tagline contamination",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "direction of the bias is documented and corrected",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "transformer_only",
+      "opentype_feature": null,
+      "enabled_by_default": true,
+      "intensity": "light",
+      "exceptions": [
+        "question_marks",
+        "urls",
+        "code",
+        "quotations"
+      ],
+      "description": "Replace emphatic exclamation marks with restrained terminal punctuation; never remove question marks or essential punctuation.",
+      "validated_finding": "partially confirmed with a major measurement discovery: a surviving Yahoo tagline ('Tired of spam? Yahoo! Mail has the best spam protection around') contaminated 822/4020 OC and 90/2222 EP messages, adding 971 OC / 103 EP spurious exclamations; tagline-corrected density: 2.32 vs 7.78 per 1000 tokens (RR 0.30); message-presence 7.2% vs 37.3% (RR 0.19, h -0.77, AUC 0.65)"
+    },
+    {
+      "id": "experimental_double_period",
+      "feature": "double_period",
+      "group": "punctuation",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "era": "yahoo_2002_2008",
+      "evidence": {
+        "epstein_rate": 0.201,
+        "comparison_rate": 0.126,
+        "rate_ratio": 1.59,
+        "cohens_h": 0.2,
+        "univariate_auc": 0.5373003345110631,
+        "p_value": 1.2344061946401589e-14,
+        "era_result": "era-dependent: 0.231 -> 0.083",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "the aggregate difference is largely a length/opportunity effect; not a usable per-message marker",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.23129251700680273,
+        "era_blackberry": 0.08296943231441048,
+        "ep_thread_bootstrap_ci": [
+          null,
+          null
+        ]
+      },
+      "implementation": "opentype_and_transformer",
+      "opentype_feature": "ss05",
+      "enabled_by_default": false,
+      "intensity": "heavy",
+      "exceptions": [
+        "short_messages_le50",
+        "urls",
+        "email_addresses",
+        "code",
+        "numeric_decimals",
+        "ellipses"
+      ],
+      "description": "Optional Yahoo-era mid-sentence double period; weak discriminator (AUC 0.54), explicitly not a default rule.",
+      "validated_finding": "statistically supported but practically weak: RR 1.59, h 0.20, AUC 0.54; mostly a mid-sentence pause (96% mid-message, 97% before lowercase) co-occurring with double commas (phi 0.29); strong length interaction -- in <=50-char messages the rate is 3.6% vs 5.1% (no difference), in >300-char messages 73.2% vs 14%"
+    },
+    {
+      "id": "excluded_comma_frequency",
+      "feature": "comma_rate",
+      "group": "punctuation",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": null,
+        "comparison_rate": null,
+        "rate_ratio": 1.65,
+        "cohens_h": null,
+        "univariate_auc": 0.5232060332898962,
+        "p_value": 0.0014649776913470028,
+        "era_result": "era: median per-message density is 0 in both eras; MW between eras p=1.2e-6",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "the original's p-value treated 470k tokens as independent observations; the honest per-message analysis demotes this feature",
+        "source": "docs/research/validation/datasets/validated_features.csv"
+      },
+      "implementation": "documentation_only",
+      "opentype_feature": null,
+      "enabled_by_default": false,
+      "intensity": "none",
+      "exceptions": [
+        "all"
+      ],
+      "description": "Aggregation paradox: typical message has zero commas (median 0 vs 2; AUC 0.523). Deliberately NOT implemented as a global insertion rule.",
+      "validated_finding": "aggregation paradox documented: the pooled per-token test (invalid unit of analysis) hides that the TYPICAL Epstein message has ZERO commas (median 0 vs 2; 57% vs 37% comma-less) while his comma-bearing messages are denser; per-message density MW p=0.0015 but rank-biserial -0.046 and AUC 0.523 -- statistically present, practically non-distinctive"
+    },
+    {
+      "id": "excluded_four_plus_dots",
+      "feature": "ellipsis_4plus",
+      "group": "punctuation",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.048,
+        "comparison_rate": 0.073,
+        "rate_ratio": 0.66,
+        "cohens_h": -0.105,
+        "univariate_auc": 0.5124660227216752,
+        "p_value": 9.45224584028636e-05,
+        "era_result": "period effect dominates: OC 0.187 -> 0.031",
+        "thread_aware_validation": "grouped CV holds",
+        "methodological_caveats": "",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.05272108843537415,
+        "era_blackberry": 0.028384279475982533
+      },
+      "implementation": "documentation_only",
+      "opentype_feature": null,
+      "enabled_by_default": false,
+      "intensity": "none",
+      "exceptions": [
+        "all"
+      ],
+      "description": "AUC 0.512; period-inflated. Excluded from defaults and from OpenType rules.",
+      "validated_finding": "statistically supported (q_BH 1.4e-4 after FDR) but practically trivial: h -0.105, AUC 0.512; the OC rate is itself inflated by quoted-article remnants; era DiD +0.041 (OC ellipsis use collapsed more than EP's -- a period effect, not an Epstein trait)"
+    },
+    {
+      "id": "excluded_three_dot_ellipsis",
+      "feature": "ellipsis_3",
+      "group": "punctuation",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.142,
+        "comparison_rate": 0.163,
+        "rate_ratio": 0.87,
+        "cohens_h": -0.059,
+        "univariate_auc": 0.5106093071993767,
+        "p_value": 0.028754210116926117,
+        "era_result": "period effect: both corpora decline after 2008",
+        "thread_aware_validation": "",
+        "methodological_caveats": "",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.15192743764172337,
+        "era_blackberry": 0.10480349344978165
+      },
+      "implementation": "documentation_only",
+      "opentype_feature": null,
+      "enabled_by_default": false,
+      "intensity": "none",
+      "exceptions": [
+        "all"
+      ],
+      "description": "Not distinctive (14.2% vs 16.3%; AUC 0.511).",
+      "validated_finding": "confirmed not distinctive (RR 0.87, AUC 0.511)"
+    },
+    {
+      "id": "excluded_missing_terminal_punct",
+      "feature": "no_terminal_punct",
+      "group": "punctuation",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "era": "stable",
+      "evidence": {
+        "epstein_rate": 0.75,
+        "comparison_rate": 0.712,
+        "rate_ratio": 1.05,
+        "cohens_h": 0.087,
+        "univariate_auc": 0.5192667401068465,
+        "p_value": 0.001120101082171721,
+        "era_result": "both high in both eras",
+        "thread_aware_validation": "",
+        "methodological_caveats": "",
+        "source": "docs/research/validation/datasets/validated_features.csv",
+        "era_yahoo": 0.7868480725623582,
+        "era_blackberry": 0.6091703056768559
+      },
+      "implementation": "documentation_only",
+      "opentype_feature": null,
+      "enabled_by_default": false,
+      "intensity": "none",
+      "exceptions": [
+        "all"
+      ],
+      "description": "Not distinctive (75.0% vs 71.2%; corrected RR 1.13). Shared convention of the correspondence circle.",
+      "validated_finding": "confirmed: raw RR 1.05; tagline-corrected 73.5% vs 65.0% (RR 1.13) -- still a shared convention of this correspondence circle, not a separator"
+    }
+  ]
+}

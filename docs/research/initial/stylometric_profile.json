@@ -1,0 +1,1277 @@
+{
+  "profile_name": "epstein-email-stylometric-profile",
+  "version": 1.0,
+  "generated": "2026-12-26",
+  "purpose": "Diagnostic surface-consistency profile (sanitised public version). Aggregate statistics only; no corpus text or recipient identifiers.",
+  "corpus": {
+    "source": "conservatively attributed sent-mail archive (filename withheld in public version)",
+    "rows_total": 14091,
+    "rows_body_bearing": 4407,
+    "rows_used": 4386,
+    "pure_epstein_rows": 2550,
+    "mixed_thread_rows": 1836,
+    "epstein_messages": 2222,
+    "epstein_chars": 535975,
+    "epstein_words": 95248,
+    "epstein_link_only_rows": 90,
+    "comparison_messages": 4020,
+    "ambiguous_excluded": 2090,
+    "epstein_date_range": [
+      "2002-12-07",
+      "2019-07-06"
+    ],
+    "epstein_accounts": {
+      "jeeproject@yahoo.com (2002-08, Yahoo webmail era)": 1764,
+      "jeevacation@gmail.com (2013-19, BlackBerry 10 era)": 458
+    },
+    "attribution_method": "message attributed to Epstein only when (a) the row carries him as sole sender, (b) the block carries 'Sent from my BlackBerry 10 smartphone', or (c) a quote header carries one of his two addresses. Undecidable turns were excluded from all statistics."
+  },
+  "features": [
+    {
+      "id": "msg_initial_lowercase",
+      "dimension": "A_orthography",
+      "description": "Messages whose first character is lowercase",
+      "unit": "messages",
+      "epstein": {
+        "k": 1640,
+        "n": 2222,
+        "rate": 0.738073807380738,
+        "ci95": [
+          0.7193920886824634,
+          0.7559337386360663
+        ]
+      },
+      "comparison": {
+        "k": 509,
+        "n": 4020,
+        "rate": 0.12661691542288558,
+        "ci95": [
+          0.11669215749637385,
+          0.13725461814211054
+        ]
+      },
+      "p_value": 0.0,
+      "rate_ratio": 5.829188026857695,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.802,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.8,
+        "jeevacation_2013_2019": 0.5,
+        "stable_across_eras": false
+      }
+    },
+    {
+      "id": "sent_initial_lowercase",
+      "dimension": "A_orthography",
+      "description": "Rate of sentences beginning with a lowercase letter (incl. message-initial)",
+      "unit": "sentences",
+      "epstein": {
+        "k": 3271,
+        "n": 6376,
+        "rate": 0.5130175658720201,
+        "ci95": [
+          0.5007445459269586,
+          0.5252749088507274
+        ]
+      },
+      "comparison": {
+        "k": 2433,
+        "n": 25635,
+        "rate": 0.0949093036863663,
+        "ci95": [
+          0.09138185984434768,
+          0.09855814118908432
+        ]
+      },
+      "p_value": 0.0,
+      "rate_ratio": 5.405345376543047,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.83,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "i_lowercase",
+      "dimension": "A_orthography",
+      "description": "Rate of lowercase 'i' among standalone first-person 'i' tokens",
+      "unit": "standalone-i tokens",
+      "epstein": {
+        "k": 237,
+        "n": 1718,
+        "rate": 0.1379511059371362,
+        "ci95": [
+          0.1224500968993994,
+          0.15506764921615507
+        ]
+      },
+      "comparison": {
+        "k": 635,
+        "n": 6558,
+        "rate": 0.09682830131137542,
+        "ci95": [
+          0.08990511679906209,
+          0.10422355585893074
+        ]
+      },
+      "p_value": 1.7500556473607282e-06,
+      "rate_ratio": 1.4246981932846285,
+      "tier": "moderate",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.511,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.136,
+        "jeevacation_2013_2019": 0.145,
+        "stable_across_eras": true
+      }
+    },
+    {
+      "id": "contraction_no_apostrophe",
+      "dimension": "A_orthography",
+      "description": "Rate of apostrophe-less contractions (dont, im, youre...) among all contraction tokens",
+      "unit": "contraction tokens",
+      "epstein": {
+        "k": 95,
+        "n": 753,
+        "rate": 0.12616201859229748,
+        "ci95": [
+          0.10432800702725287,
+          0.15179110693265635
+        ]
+      },
+      "comparison": {
+        "k": 138,
+        "n": 1980,
+        "rate": 0.0696969696969697,
+        "ci95": [
+          0.05929403376947716,
+          0.08176642186367421
+        ]
+      },
+      "p_value": 5.281353983663079e-06,
+      "rate_ratio": 1.8101507015416594,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.502,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.073,
+        "jeevacation_2013_2019": 0.345,
+        "stable_across_eras": false
+      }
+    },
+    {
+      "id": "double_comma",
+      "dimension": "A_orthography",
+      "description": "Messages containing a double comma ',,'",
+      "unit": "messages",
+      "epstein": {
+        "k": 486,
+        "n": 2222,
+        "rate": 0.21872187218721872,
+        "ci95": [
+          0.20202700927022563,
+          0.2363876559961617
+        ]
+      },
+      "comparison": {
+        "k": 148,
+        "n": 4020,
+        "rate": 0.03681592039800995,
+        "ci95": [
+          0.03142288610365391,
+          0.043093367220035574
+        ]
+      },
+      "p_value": 3.003819463273825e-110,
+      "rate_ratio": 5.94095896076094,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.592,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.27,
+        "jeevacation_2013_2019": 0.022,
+        "stable_across_eras": false
+      }
+    },
+    {
+      "id": "double_period",
+      "dimension": "A_orthography",
+      "description": "Messages containing exactly-two dots '..' or dot-space-dot '. .'",
+      "unit": "messages",
+      "epstein": {
+        "k": 446,
+        "n": 2222,
+        "rate": 0.2007200720072007,
+        "ci95": [
+          0.18458856864711637,
+          0.21788463519631973
+        ]
+      },
+      "comparison": {
+        "k": 507,
+        "n": 4020,
+        "rate": 0.12611940298507462,
+        "ci95": [
+          0.11621237936555345,
+          0.1367403213570595
+        ]
+      },
+      "p_value": 1.2344061946401589e-14,
+      "rate_ratio": 1.5915082632523607,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.55,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.231,
+        "jeevacation_2013_2019": 0.083,
+        "stable_across_eras": false
+      }
+    },
+    {
+      "id": "ellipsis",
+      "dimension": "A_orthography",
+      "description": "Messages containing an ellipsis of 3+ dots",
+      "unit": "messages",
+      "epstein": {
+        "k": 316,
+        "n": 2222,
+        "rate": 0.1422142214221422,
+        "ci95": [
+          0.12830851105523594,
+          0.1573549431636087
+        ]
+      },
+      "comparison": {
+        "k": 657,
+        "n": 4020,
+        "rate": 0.16343283582089552,
+        "ci95": [
+          0.15232465545721174,
+          0.17518366395575913
+        ]
+      },
+      "p_value": 0.028754210116926117,
+      "rate_ratio": 0.8701692087016921,
+      "tier": "not_distinctive",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.521,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "ellipsis_4plus",
+      "dimension": "A_orthography",
+      "description": "Messages containing runs of 4+ consecutive dots",
+      "unit": "messages",
+      "epstein": {
+        "k": 106,
+        "n": 2222,
+        "rate": 0.04770477047704771,
+        "ci95": [
+          0.039596311568771164,
+          0.05737447017957967
+        ]
+      },
+      "comparison": {
+        "k": 292,
+        "n": 4020,
+        "rate": 0.07263681592039802,
+        "ci95": [
+          0.06501510493856269,
+          0.08107454232787045
+        ]
+      },
+      "p_value": 9.45224584028636e-05,
+      "rate_ratio": 0.6567574565675746,
+      "tier": "strong",
+      "direction": "epstein_lower",
+      "univariate_auc": null,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "no_terminal_punct",
+      "dimension": "A_orthography",
+      "description": "Messages ending without terminal punctuation (. ? !)",
+      "unit": "messages",
+      "epstein": {
+        "k": 1667,
+        "n": 2222,
+        "rate": 0.7502250225022502,
+        "ci95": [
+          0.7318042667173976,
+          0.7677820470616241
+        ]
+      },
+      "comparison": {
+        "k": 2861,
+        "n": 4020,
+        "rate": 0.7116915422885572,
+        "ci95": [
+          0.6974917764327667,
+          0.7254871002705309
+        ]
+      },
+      "p_value": 0.001120101082171721,
+      "rate_ratio": 1.0541435129182264,
+      "tier": "not_distinctive",
+      "direction": "epstein_higher",
+      "univariate_auc": null,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "comma_rate",
+      "dimension": "A_orthography",
+      "description": "Comma frequency",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 7241,
+        "n": 92908,
+        "rate": 77.93731433245792,
+        "ci95": [
+          0.07623093008419542,
+          0.0796786003970086
+        ]
+      },
+      "comparison": {
+        "k": 17846,
+        "n": 378590,
+        "rate": 47.13806492511688,
+        "ci95": [
+          0.04646754129194777,
+          0.04781777895822717
+        ]
+      },
+      "p_value": 1.8707648513356574e-280,
+      "rate_ratio": 1.6533838301650365,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.532,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "space_before_comma_rate",
+      "dimension": "A_orthography",
+      "description": "Space immediately before a comma",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 1273,
+        "n": 92908,
+        "rate": 13.701726439057992,
+        "ci95": [
+          0.01297406097032602,
+          0.014469605585950701
+        ]
+      },
+      "comparison": {
+        "k": 591,
+        "n": 378590,
+        "rate": 1.5610554953907922,
+        "ci95": [
+          0.0014402524611024088,
+          0.0016919738714455215
+        ]
+      },
+      "p_value": 0.0,
+      "rate_ratio": 8.777219310597234,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.57,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "question_sentence_rate",
+      "dimension": "C_structure",
+      "description": "Share of sentences that are questions",
+      "unit": "sentences",
+      "epstein": {
+        "k": 485,
+        "n": 6376,
+        "rate": 0.07606649937264742,
+        "ci95": [
+          0.06981145001325945,
+          0.08283208897366459
+        ]
+      },
+      "comparison": {
+        "k": 2893,
+        "n": 25635,
+        "rate": 0.11285352057733568,
+        "ci95": [
+          0.10903796418067925,
+          0.11678509328538035
+        ]
+      },
+      "p_value": 9.905597402514803e-19,
+      "rate_ratio": 0.6740285901893593,
+      "tier": "moderate",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.643,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "question_only_message",
+      "dimension": "C_structure",
+      "description": "Messages consisting entirely of one or more short questions",
+      "unit": "messages",
+      "epstein": {
+        "k": 136,
+        "n": 2222,
+        "rate": 0.0612061206120612,
+        "ci95": [
+          0.051976239977515326,
+          0.0719506378380489
+        ]
+      },
+      "comparison": {
+        "k": 78,
+        "n": 4020,
+        "rate": 0.019402985074626865,
+        "ci95": [
+          0.015575171778310679,
+          0.024148459489878406
+        ]
+      },
+      "p_value": 3.1858358641109414e-17,
+      "rate_ratio": 3.1544692930831544,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.519,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.037,
+        "jeevacation_2013_2019": 0.155,
+        "stable_across_eras": false
+      }
+    },
+    {
+      "id": "verbless_fragment",
+      "dimension": "C_structure",
+      "description": "Short (<=8-token) messages containing no verb",
+      "unit": "messages",
+      "epstein": {
+        "k": 545,
+        "n": 2222,
+        "rate": 0.24527452745274528,
+        "ci95": [
+          0.22783442880729846,
+          0.26359389205794187
+        ]
+      },
+      "comparison": {
+        "k": 238,
+        "n": 4020,
+        "rate": 0.059203980099502486,
+        "ci95": [
+          0.052320475086422916,
+          0.06692914945148135
+        ]
+      },
+      "p_value": 1.0101929385171666e-95,
+      "rate_ratio": 4.14287227042032,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.59,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "imperative_start",
+      "dimension": "C_structure",
+      "description": "Rate of sentences opening with a base-form imperative verb",
+      "unit": "sentences",
+      "epstein": {
+        "k": 392,
+        "n": 6376,
+        "rate": 0.06148055207026349,
+        "ci95": [
+          0.05584426599314897,
+          0.06764494414648835
+        ]
+      },
+      "comparison": {
+        "k": 974,
+        "n": 25635,
+        "rate": 0.03799492880826994,
+        "ci95": [
+          0.035722900724759865,
+          0.040405406101707675
+        ]
+      },
+      "p_value": 2.1045966492011877e-15,
+      "rate_ratio": 1.618125207721976,
+      "tier": "strong",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.509,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "greeting_start",
+      "dimension": "D_conversational",
+      "description": "Messages opening with a greeting word (hi/hello/dear...)",
+      "unit": "messages",
+      "epstein": {
+        "k": 11,
+        "n": 2222,
+        "rate": 0.0049504950495049506,
+        "ci95": [
+          0.0027665138514935583,
+          0.008843297017348142
+        ]
+      },
+      "comparison": {
+        "k": 483,
+        "n": 4020,
+        "rate": 0.12014925373134329,
+        "ci95": [
+          0.11045918404504101,
+          0.13056461768711464
+        ]
+      },
+      "p_value": 4.699176679100375e-80,
+      "rate_ratio": 0.041202878051780335,
+      "tier": "strong",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.562,
+      "examples": "[REDACTED]",
+      "era_rates": {
+        "jeeproject_2002_2008": 0.005,
+        "jeevacation_2013_2019": 0.004,
+        "stable_across_eras": true
+      }
+    },
+    {
+      "id": "signoff_end",
+      "dimension": "D_conversational",
+      "description": "Messages closing with a sign-off (thanks/regards/best...)",
+      "unit": "messages",
+      "epstein": {
+        "k": 20,
+        "n": 2222,
+        "rate": 0.009000900090009001,
+        "ci95": [
+          0.005834216218485628,
+          0.013862423470520097
+        ]
+      },
+      "comparison": {
+        "k": 35,
+        "n": 4020,
+        "rate": 0.008706467661691543,
+        "ci95": [
+          0.006266940303755249,
+          0.012084080273197881
+        ]
+      },
+      "p_value": 0.8884771815138965,
+      "rate_ratio": 1.0338176674810338,
+      "tier": "not_distinctive",
+      "direction": "epstein_higher",
+      "univariate_auc": 0.5,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "please_rate",
+      "dimension": "D_conversational",
+      "description": "'please' frequency",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 172,
+        "n": 92908,
+        "rate": 1.8512937529599172,
+        "ci95": [
+          0.001594712921358174,
+          0.0021490682157923784
+        ]
+      },
+      "comparison": {
+        "k": 1366,
+        "n": 378590,
+        "rate": 3.6081248844396314,
+        "ci95": [
+          0.003422098985376193,
+          0.003804224581953594
+        ]
+      },
+      "p_value": 3.6224117824098356e-19,
+      "rate_ratio": 0.513090264958342,
+      "tier": "strong",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.578,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "exclaim_rate",
+      "dimension": "A_orthography",
+      "description": "Exclamation mark frequency",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 319,
+        "n": 92908,
+        "rate": 3.4335041115942655,
+        "ci95": [
+          0.003077341679230668,
+          0.003830729336767792
+        ]
+      },
+      "comparison": {
+        "k": 3921,
+        "n": 378590,
+        "rate": 10.356850418658707,
+        "ci95": [
+          0.010039285957239408,
+          0.010684351719597016
+        ]
+      },
+      "p_value": 8.614021859343551e-110,
+      "rate_ratio": 0.33152010242501223,
+      "tier": "strong",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.635,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "allcaps_word_rate",
+      "dimension": "A_orthography",
+      "description": "ALL-CAPS words (>=3 letters)",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 356,
+        "n": 92908,
+        "rate": 3.831747535196108,
+        "ci95": [
+          0.0034544635283226257,
+          0.004250061402760002
+        ]
+      },
+      "comparison": {
+        "k": 8376,
+        "n": 378590,
+        "rate": 22.124197680868484,
+        "ci95": [
+          0.021660483504232046,
+          0.02259760988996331
+        ]
+      },
+      "p_value": 0.0,
+      "rate_ratio": 0.17319260976001605,
+      "tier": "strong",
+      "direction": "epstein_lower",
+      "univariate_auc": 0.65,
+      "examples": "[REDACTED]"
+    },
+    {
+      "id": "first_person_rate",
+      "dimension": "D_conversational",
+      "description": "First-person pronouns (i/me/my/mine)",
+      "unit": "per-1000-tokens",
+      "epstein": {
+        "k": 2510,
+        "n": 92908,
+        "rate": 27.015972790287165,
+        "ci95": [
+          0.02599282739348749,
+          0.028078230864386926
+        ]
+      },
+      "comparison": {
+        "k": 9738,
+        "n": 378590,
+        "rate": 25.721757045880768,
+        "ci95": [
+          0.025222278933692846,
+          0.02623086018149979
+        ]
+      },
+      "p_value": 0.02712228444308508,
+      "rate_ratio": 1.050315992880963,
+      "tier": "not_distinctive",
+      "direction": "epstein_higher",
+      "univariate_auc": null,
+      "examples": "[REDACTED]"
+    }
+  ],
+  "descriptives": {
+    "message_length": {
+      "epstein": {
+        "n": 2222,
+        "mean": 241.2,
+        "median": 49,
+        "p25": 22,
+        "p75": 118,
+        "p95": 619,
+        "max": 32612,
+        "share_le_50": 0.506,
+        "share_le_100": 0.716,
+        "share_ge_1500": 0.028
+      },
+      "comparison": {
+        "n": 4020,
+        "mean": 566.1,
+        "median": 254,
+        "p25": 110,
+        "p75": 611,
+        "p95": 2110,
+        "max": 32522,
+        "share_le_50": 0.127,
+        "share_le_100": 0.229,
+        "share_ge_1500": 0.092
+      }
+    },
+    "sentence_length_tokens": {
+      "epstein": {
+        "n": 6376,
+        "mean": 14.6,
+        "median": 9,
+        "p75": 19,
+        "p95": 44
+      },
+      "comparison": {
+        "n": 25635,
+        "mean": 14.8,
+        "median": 10,
+        "p75": 20,
+        "p95": 39
+      }
+    },
+    "sentences_per_message": {
+      "epstein": {
+        "median": 1,
+        "mean": 2.87,
+        "single_rate": 0.64
+      },
+      "other": {
+        "median": 4,
+        "mean": 6.38,
+        "single_rate": 0.176
+      }
+    }
+  },
+  "lexical": {
+    "function_word_lifts": [
+      {
+        "term": "lets",
+        "epstein_count": 25,
+        "other_count": 7,
+        "per_10k_epstein": 2.69,
+        "per_10k_other": 0.18,
+        "log_odds": 1.957
+      },
+      {
+        "term": "yes",
+        "epstein_count": 68,
+        "other_count": 95,
+        "per_10k_epstein": 7.32,
+        "per_10k_other": 2.51,
+        "log_odds": 0.699
+      },
+      {
+        "term": "im",
+        "epstein_count": 32,
+        "other_count": 47,
+        "per_10k_epstein": 3.44,
+        "per_10k_other": 1.24,
+        "log_odds": 0.659
+      },
+      {
+        "term": "tell",
+        "epstein_count": 109,
+        "other_count": 206,
+        "per_10k_epstein": 11.73,
+        "per_10k_other": 5.44,
+        "log_odds": 0.458
+      },
+      {
+        "term": "call",
+        "epstein_count": 210,
+        "other_count": 520,
+        "per_10k_epstein": 22.6,
+        "per_10k_other": 13.74,
+        "log_odds": 0.25
+      },
+      {
+        "term": "come",
+        "epstein_count": 102,
+        "other_count": 292,
+        "per_10k_epstein": 10.98,
+        "per_10k_other": 7.71,
+        "log_odds": 0.141
+      },
+      {
+        "term": "today",
+        "epstein_count": 89,
+        "other_count": 296,
+        "per_10k_epstein": 9.58,
+        "per_10k_other": 7.82,
+        "log_odds": 0.032
+      },
+      {
+        "term": "look",
+        "epstein_count": 43,
+        "other_count": 153,
+        "per_10k_epstein": 4.63,
+        "per_10k_other": 4.04,
+        "log_odds": -0.015
+      },
+      {
+        "term": "see",
+        "epstein_count": 154,
+        "other_count": 562,
+        "per_10k_epstein": 16.58,
+        "per_10k_other": 14.84,
+        "log_odds": -0.033
+      },
+      {
+        "term": "want",
+        "epstein_count": 141,
+        "other_count": 536,
+        "per_10k_epstein": 15.18,
+        "per_10k_other": 14.16,
+        "log_odds": -0.062
+      },
+      {
+        "term": "get",
+        "epstein_count": 188,
+        "other_count": 721,
+        "per_10k_epstein": 20.24,
+        "per_10k_other": 19.04,
+        "log_odds": -0.068
+      },
+      {
+        "term": "tomorrow",
+        "epstein_count": 59,
+        "other_count": 234,
+        "per_10k_epstein": 6.35,
+        "per_10k_other": 6.18,
+        "log_odds": -0.091
+      },
+      {
+        "term": "ok",
+        "epstein_count": 66,
+        "other_count": 262,
+        "per_10k_epstein": 7.1,
+        "per_10k_other": 6.92,
+        "log_odds": -0.091
+      },
+      {
+        "term": "id",
+        "epstein_count": 5,
+        "other_count": 20,
+        "per_10k_epstein": 0.54,
+        "per_10k_other": 0.53,
+        "log_odds": -0.095
+      },
+      {
+        "term": "need",
+        "epstein_count": 117,
+        "other_count": 495,
+        "per_10k_epstein": 12.59,
+        "per_10k_other": 13.07,
+        "log_odds": -0.135
+      },
+      {
+        "term": "ill",
+        "epstein_count": 4,
+        "other_count": 17,
+        "per_10k_epstein": 0.43,
+        "per_10k_other": 0.45,
+        "log_odds": -0.136
+      },
+      {
+        "term": "got",
+        "epstein_count": 32,
+        "other_count": 140,
+        "per_10k_epstein": 3.44,
+        "per_10k_other": 3.7,
+        "log_odds": -0.157
+      },
+      {
+        "term": "know",
+        "epstein_count": 151,
+        "other_count": 899,
+        "per_10k_epstein": 16.25,
+        "per_10k_other": 23.75,
+        "log_odds": -0.353
+      },
+      {
+        "term": "dont",
+        "epstein_count": 2,
+        "other_count": 18,
+        "per_10k_epstein": 0.22,
+        "per_10k_other": 0.48,
+        "log_odds": -0.58
+      },
+      {
+        "term": "let",
+        "epstein_count": 41,
+        "other_count": 474,
+        "per_10k_epstein": 4.41,
+        "per_10k_other": 12.52,
+        "log_odds": -0.702
+      }
+    ],
+    "bigram_lifts": "[REDACTED in public version — aggregate n-gram counts available in the private analysis dataset]",
+    "trigram_lifts": "[REDACTED in public version — aggregate n-gram counts available in the private analysis dataset]",
+    "note": "Function-word lifts are generic closed-class terms. Bigram/trigram and topic lists containing corpus fragments or names are redacted.",
+    "topic_unigrams_not_for_auth": "[REDACTED in public version — subject-matter vocabulary is not used by the implementation]"
+  },
+  "misspellings": {
+    "curated_recurring": [
+      {
+        "token": "wiht",
+        "intended": "with",
+        "messages": 7,
+        "occurrences": 7,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "caribean",
+        "intended": "caribbean",
+        "messages": 9,
+        "occurrences": 9,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "tomorw",
+        "intended": "tomorrow (idiosyncratic shortening)",
+        "messages": 8,
+        "occurrences": 8,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "immediatly",
+        "intended": "immediately",
+        "messages": 4,
+        "occurrences": 8,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "obvioulsy",
+        "intended": "obviously",
+        "messages": 4,
+        "occurrences": 7,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "excercise",
+        "intended": "exercise",
+        "messages": 4,
+        "occurrences": 6,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "availble",
+        "intended": "available",
+        "messages": 5,
+        "occurrences": 5,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "absolutly",
+        "intended": "absolutely",
+        "messages": 4,
+        "occurrences": 5,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "commision",
+        "intended": "commission",
+        "messages": 4,
+        "occurrences": 5,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "threee",
+        "intended": "three",
+        "messages": 4,
+        "occurrences": 4,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "addtion",
+        "intended": "addition",
+        "messages": 4,
+        "occurrences": 4,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "statments",
+        "intended": "statements",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "attorny",
+        "intended": "attorney",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "waht",
+        "intended": "what",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "litle",
+        "intended": "little",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "geneve",
+        "intended": "geneva",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "locak",
+        "intended": "local",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "tomor",
+        "intended": "tomorrow",
+        "messages": 2,
+        "occurrences": 2,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "prostituion",
+        "intended": "prostitution",
+        "messages": 3,
+        "occurrences": 3,
+        "example": "[REDACTED]"
+      },
+      {
+        "token": "persoal",
+        "intended": "personal",
+        "messages": 2,
+        "occurrences": 2,
+        "example": "[REDACTED]"
+      }
+    ],
+    "note": "recurring (>=2 message) spelling deviations, each verified in corpus context; one-off typos exist in the corpus but are not statistically supported as stable markers. Full automated candidate list is in discovered_patterns.csv."
+  },
+  "subjects": {
+    "pure_rows_with_subject_data": 2512,
+    "no_subject": 460,
+    "no_subject_rate": 0.183,
+    "reply_without_coined": 646,
+    "coined_subjects": 1406,
+    "coined_lowercase_rate": 0.218,
+    "coined_question_rate": 0.018,
+    "coined_len_median": 15,
+    "coined_examples_safe": "[REDACTED]"
+  },
+  "validation": {
+    "heldout_test_auc": 0.9153,
+    "heldout_test_auc_without_length": 0.9045,
+    "cv_auc_mean": 0.9114,
+    "cv_auc_sd": 0.0056,
+    "test_accuracy": 0.8471,
+    "split": {
+      "train": 4993,
+      "test": 1249,
+      "seed": 13
+    },
+    "era_stability": {
+      "n_jeeproject": 1764,
+      "n_jeevacation": 458,
+      "msg_lower": {
+        "jeeproject": {
+          "k": 1411,
+          "n": 1764,
+          "rate": 0.8
+        },
+        "jeevacation": {
+          "k": 229,
+          "n": 458,
+          "rate": 0.5
+        }
+      },
+      "double_comma": {
+        "jeeproject": {
+          "k": 476,
+          "n": 1764,
+          "rate": 0.27
+        },
+        "jeevacation": {
+          "k": 10,
+          "n": 458,
+          "rate": 0.022
+        }
+      },
+      "double_period": {
+        "jeeproject": {
+          "k": 408,
+          "n": 1764,
+          "rate": 0.231
+        },
+        "jeevacation": {
+          "k": 38,
+          "n": 458,
+          "rate": 0.083
+        }
+      },
+      "contraction_plain": {
+        "jeeproject": {
+          "k": 44,
+          "n": 605,
+          "rate": 0.073
+        },
+        "jeevacation": {
+          "k": 51,
+          "n": 148,
+          "rate": 0.345
+        }
+      },
+      "i_lowercase": {
+        "jeeproject": {
+          "k": 188,
+          "n": 1379,
+          "rate": 0.136
+        },
+        "jeevacation": {
+          "k": 49,
+          "n": 339,
+          "rate": 0.145
+        }
+      },
+      "greeting": {
+        "jeeproject": {
+          "k": 9,
+          "n": 1764,
+          "rate": 0.005
+        },
+        "jeevacation": {
+          "k": 2,
+          "n": 458,
+          "rate": 0.004
+        }
+      },
+      "question_only": {
+        "jeeproject": {
+          "k": 65,
+          "n": 1764,
+          "rate": 0.037
+        },
+        "jeevacation": {
+          "k": 71,
+          "n": 458,
+          "rate": 0.155
+        }
+      }
+    }
+  },
+  "scoring_model": {
+    "type": "standardized logistic regression trained on per-message features",
+    "trained_on": "4993 messages (80%), tested on 1249",
+    "coefficients_standardized": {
+      "i_lower_rate": -0.2347,
+      "sent_lower_rate": 0.8736,
+      "msg_lower": 0.259,
+      "double_comma": 0.4745,
+      "double_period": 0.179,
+      "ellipsis": 0.0995,
+      "comma_per_tok": 0.0123,
+      "space_comma_per_tok": 0.4336,
+      "question_rate": -0.474,
+      "imperative_rate": 0.0367,
+      "verbless": 0.0476,
+      "question_only": 0.3999,
+      "greeting": -0.4425,
+      "signoff": -0.0143,
+      "please_per_tok": -0.0344,
+      "exclaim_per_tok": -0.1333,
+      "allcaps_per_tok": -0.2318,
+      "contraction_plain_rate": 0.1586,
+      "log_len": -0.7868
+    },
+    "scaler": {
+      "intercept": -0.9848,
+      "mean": {
+        "i_lower_rate": 0.0586,
+        "sent_lower_rate": 0.35026,
+        "msg_lower": 0.34729,
+        "double_comma": 0.10214,
+        "double_period": 0.15241,
+        "ellipsis": 0.15261,
+        "comma_per_tok": 0.0533,
+        "space_comma_per_tok": 0.00542,
+        "question_rate": 0.12085,
+        "imperative_rate": 0.07429,
+        "verbless": 0.12638,
+        "question_only": 0.03365,
+        "greeting": 0.07831,
+        "signoff": 0.00881,
+        "please_per_tok": 0.00492,
+        "exclaim_per_tok": 0.01049,
+        "allcaps_per_tok": 0.01212,
+        "contraction_plain_rate": 0.02394,
+        "log_len": 4.99941
+      },
+      "scale": {
+        "i_lower_rate": 0.22175,
+        "sent_lower_rate": 0.43803,
+        "msg_lower": 0.47611,
+        "double_comma": 0.30284,
+        "double_period": 0.35942,
+        "ellipsis": 0.35961,
+        "comma_per_tok": 0.10984,
+        "space_comma_per_tok": 0.02664,
+        "question_rate": 0.22609,
+        "imperative_rate": 0.21907,
+        "verbless": 0.33227,
+        "question_only": 0.18032,
+        "greeting": 0.26866,
+        "signoff": 0.09346,
+        "please_per_tok": 0.02317,
+        "exclaim_per_tok": 0.03676,
+        "allcaps_per_tok": 0.05179,
+        "contraction_plain_rate": 0.14768,
+        "log_len": 1.50775
+      },
+      "feature_order": [
+        "i_lower_rate",
+        "sent_lower_rate",
+        "msg_lower",
+        "double_comma",
+        "double_period",
+        "ellipsis",
+        "comma_per_tok",
+        "space_comma_per_tok",
+        "question_rate",
+        "imperative_rate",
+        "verbless",
+        "question_only",
+        "greeting",
+        "signoff",
+        "please_per_tok",
+        "exclaim_per_tok",
+        "allcaps_per_tok",
+        "contraction_plain_rate",
+        "log_len"
+      ]
+    },
+    "usage": "score_text.py computes the same per-message features on an input document and reports per-feature consistency with corpus rates plus the logistic score. Interpretation bands: score>0.8 strong surface-similarity; 0.5-0.8 mixed; <0.5 inconsistent. Because four headline features are era-dependent, the scorer reports era-aware notes for those features."
+  },
+  "caveats": [
+    "Comparison corpus = same-archive correspondents, not general English: features marked 'not_distinctive' may still be distinctive vs formal English, but they do not separate Epstein from the people he corresponded with.",
+    "The comparison corpus contains some quoted-back Epstein text that could not be re-attributed (no signature/header evidence); this dilutes contrasts, making the reported effects conservative.",
+    "Messages within a thread are not fully independent observations; Fisher tests treat them as independent, so p-values are optimistic. Rate estimates and rate ratios are the reliable quantities.",
+    "Four headline features (message-initial lowercase, double comma, double period, apostrophe-less contractions) are strongly era-dependent: match the era of the questioned document before applying them.",
+    "ALL-CAPS rate for the comparison corpus is inflated by remnants of headers/proper nouns inside quoted chains; treat that one direction with caution.",
+    "Sign-off detection is unreliable inside quoted chains; the sign-off comparison is reported as not_distinctive.",
+    "This profile measures surface habits only; it cannot establish or exclude authorship of any specific document."
+  ]
+}

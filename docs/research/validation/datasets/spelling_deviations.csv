@@ -1,0 +1,379 @@
+token,intended,category,category_label,ep_occurrences,raw_messages,distinct_texts,oc_occurrences,oc_messages,ep_years,ep_accounts,rationale
+abigails,abigail,3,legitimate_or_context_dependent,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",possessive 'Abigail's' with dropped apostrophe; the name itself is spelled correctly
+abilty,ability,2,possible_but_insufficient,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",3 occurrences in one text duplicated twice
+absolutly,absolutely,1,verified_recurring_deviation,5,4,3,0,0,"{""2006"": 3, ""2005"": 1}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+accountung,accounting,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+acording,according,1,verified_recurring_deviation,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+adamant,,4,false_positive,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+addiction,addition,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+addresss,address,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+addtion,addition,1,verified_recurring_deviation,4,4,3,0,0,"{""2007"": 2, ""2006"": 2}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+admits,admit,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+admitting,,4,false_positive,3,3,2,0,0,"{""2007"": 1, ""2006"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+alleges,alleged,4,false_positive,4,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+allessi,,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+ally,also,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2010"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+ammerlin,amerling,2,possible_but_insufficient,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","proper-name variant of the pilot's name; 2 texts, weak evidence"
+amping,asking,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+andd,and,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+andrews,address,2,possible_but_insufficient,2,2,2,0,0,"{""2019"": 1, ""2011"": 1}","{""jeevacation"": 2}",proper-name variant ('Prince Andrews' for Prince Andrew); recurring across 2 texts but proper names are weak evidence
+appraochd,approached,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+appropriately,appropriate,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+aprt,part,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+arabia,arab,4,false_positive,3,2,2,0,0,"{""2017"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+armed,asked,4,false_positive,4,4,4,0,0,"{""2013"": 1, ""2006"": 3}","{""jeevacation"": 1, ""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+ashamed,assumed,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+assad,asked,4,false_positive,7,2,2,0,0,"{""2013"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+assited,assigned,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+attorny,attorney,1,verified_recurring_deviation,3,3,3,0,0,"{""2008"": 1, ""2006"": 1, ""2002"": 1}","{""jeeproject"": 3}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+avail,again,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+availble,available,1,verified_recurring_deviation,5,5,5,0,0,"{""2014"": 1, ""2013"": 2, ""2007"": 1, ""2005"": 1}","{""jeevacation"": 3, ""jeeproject"": 2}","verified recurring: 5 distinct texts, contexts inspected, no correspondent-side occurrence"
+bach,back,4,false_positive,5,5,2,0,0,"{""2019"": 1, ""2006"": 4}","{""jeevacation"": 1, ""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+backround,background,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2002"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+baggins,barging,4,false_positive,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+bankrupty,bankruptcy,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only 1 distinct underlying text (near-duplicate copies inflate the raw message count); insufficient support
+barnaby,barney,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+bellieve,believe,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+betsy,best,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+bettter,better,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+biden,been,4,false_positive,5,4,4,0,0,"{""2018"": 1, ""2015"": 1, ""2011"": 1, ""2010"": 1}","{""jeevacation"": 4}",legitimate English word or proper noun (default); frequency-based discovery false positive
+bilbo,bill,4,false_positive,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+blink,being,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+blurb,blue,4,false_positive,2,2,2,0,0,"{""2006"": 1, ""2005"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+boast,best,4,false_positive,2,2,2,0,0,"{""2012"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+bofc,both,3,legitimate_or_context_dependent,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}","quoted email-header address remnant, not authored prose"
+bogus,boats,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+boies,boats,4,false_positive,5,3,3,0,0,"{""2017"": 2, ""2016"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+bough,bought,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only 1 distinct underlying text (near-duplicate copies inflate the raw message count); insufficient support
+bounce,bruce,4,false_positive,3,3,3,0,0,"{""2007"": 2, ""2006"": 1}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+boyfrend,boyfriend,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+bradk,back,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+brads,brain,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+bragging,bringing,4,false_positive,3,3,2,0,0,"{""2007"": 1, ""2006"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+btween,been,2,possible_but_insufficient,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+burger,budget,4,false_positive,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+bury,busy,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+businesss,business,1,verified_recurring_deviation,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+calif,call,3,legitimate_or_context_dependent,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}",telegraphic clipping of California (used in itinerary shorthand)
+callme,call,4,false_positive,2,2,1,0,0,"{""2013"": 1, ""2007"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+cant,call,3,legitimate_or_context_dependent,3,2,2,0,0,"{""2019"": 1, ""2017"": 1}","{""jeevacation"": 2}","contraction of can't (orthographic, handled in the contraction analysis)"
+captial,capital,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+caribean,caribbean,1,verified_recurring_deviation,9,9,9,2,2,"{""2015"": 2, ""2013"": 1, ""2008"": 1, ""2006"": 3, ""2005"": 2}","{""jeevacation"": 3, ""jeeproject"": 6}","verified recurring: 9 distinct texts, contexts inspected, no correspondent-side occurrence"
+caribeean,caribbean,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 1, ""2005"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+carlyn,carry,4,false_positive,3,3,2,0,0,"{""2018"": 1, ""2016"": 1, ""2006"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+cartoon,caution,4,false_positive,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+cautious,caution,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+celebrity,,4,false_positive,4,3,3,0,0,"{""2018"": 1, ""2011"": 1, ""2006"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+centric,central,4,false_positive,4,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+centrist,contrast,4,false_positive,3,2,2,0,0,"{""2018"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+certainty,certain,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+cherish,chris,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+chet,check,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+cirumstances,circumstances,2,possible_but_insufficient,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",only one distinct underlying text after near-duplicate collapse; insufficient support
+climbed,,4,false_positive,4,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+clocks,click,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+closest,close,4,false_positive,7,6,4,0,0,"{""2013"": 1, ""2006"": 5}","{""jeevacation"": 1, ""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+coercing,coercion,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+colbert,collect,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2017"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+collective,,4,false_positive,4,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+colon,color,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+colums,columns,1,verified_recurring_deviation,2,2,2,0,0,"{""2010"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+comely,come,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2015"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+comission,commission,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2005"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+commision,commission,1,verified_recurring_deviation,5,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+comparision,comparison,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+complained,complaints,4,false_positive,2,2,2,0,0,"{""2015"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+concede,concrete,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+confiremed,confirmed,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+conflicted,conflict,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+confrim,confirm,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+consistant,consistent,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+consisted,,4,false_positive,4,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+contruction,construction,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+convincing,continuing,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+corrects,correct,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+couldn,could,3,legitimate_or_context_dependent,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","apostrophe mangling in quoted text ('couldn't' exported as 'couldn t'); artifact of the export, not authored spelling"
+covert,cover,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+credibilty,credibility,1,verified_recurring_deviation,3,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+crowded,crossed,4,false_positive,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+custody,customs,4,false_positive,3,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+damamge,damage,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+dawn,date,4,false_positive,7,3,3,0,0,"{""2018"": 1, ""2013"": 1, ""2006"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+defiantly,defintely,3,legitimate_or_context_dependent,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",'defiantly refused' is contextually correct usage of a real word
+denial,deal,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2015"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+dennet,dinner,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+denying,dining,4,false_positive,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+destroys,destroy,4,false_positive,3,3,3,0,0,"{""2014"": 1, ""2006"": 2}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+detecive,detective,2,possible_but_insufficient,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+deutsch,,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+dies,dkiesq,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+dilated,dated,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+disagree,,4,false_positive,3,3,2,0,0,"{""2006"": 2, ""2002"": 1}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+discontent,,4,false_positive,6,5,2,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+disguised,discussed,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+dismay,,4,false_positive,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+divisive,division,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+docl,?,5,uncertain,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",intended word unclear (proposal/renovation context); single distinct text only; cannot be classified
+doomed,deemed,4,false_positive,4,4,3,0,0,"{""2012"": 1, ""2006"": 3}","{""jeevacation"": 1, ""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+effecting,expecting,3,legitimate_or_context_dependent,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","'effecting' is a correctly spelled word (affect/effect usage confusion, not a spelling deviation)"
+elections,elevations,4,false_positive,4,4,4,0,0,"{""2018"": 1, ""2014"": 1, ""2013"": 1, ""2012"": 1}","{""jeevacation"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+electrrical,electrical,2,possible_but_insufficient,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",3 occurrences all in one duplicated text
+enought,enough,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+eventual,eventually,4,false_positive,4,4,3,0,0,"{""2019"": 2, ""null"": 1, ""2006"": 1}","{""jeevacation"": 3, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+examine,example,4,false_positive,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+excercise,exercise,1,verified_recurring_deviation,6,4,3,0,0,"{""2007"": 1, ""2006"": 3}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+excercises,exercises,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 1, ""2005"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+excitedly,excited,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+fake,free,4,false_positive,3,3,3,0,0,"{""2017"": 1, ""2014"": 1, ""2007"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+falsely,false,4,false_positive,3,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+familial,familiar,4,false_positive,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+families,familiar,4,false_positive,3,2,2,0,0,"{""null"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+faux,fact,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2010"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+fears,fees,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2002"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+felon,felt,4,false_positive,6,6,5,0,0,"{""2006"": 5, ""2002"": 1}","{""jeeproject"": 6}",legitimate English word or proper noun; frequency-based discovery false positive
+fewick,flick,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+financier,financial,4,false_positive,5,2,2,0,0,"{""2017"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+finesse,fitness,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+finsh,finish,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+firstly,first,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+freindship,friendship,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+frineds,friends,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+funky,fund,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+garding,regarding (split 're garding'),1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+gellman,german,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+generously,generous,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+geneve,geneva,3,legitimate_or_context_dependent,3,3,3,0,0,"{""2014"": 3}","{""jeevacation"": 3}","French spelling of Geneva (breakfast context with a French speaker); context-appropriate alternative, not a pure misspelling"
+gilrs,girls,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+girlfiedn,girlfriend,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+goin,going,3,legitimate_or_context_dependent,2,2,2,0,0,"{""2019"": 1, ""2005"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}","informal clipping of going (email register, not a typo)"
+gosman,german,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+grad,grand ('grad jury'),1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+graydon,,4,false_positive,3,3,3,0,0,"{""null"": 1, ""2007"": 1, ""2002"": 1}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+greene,green,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+gret,great,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+gtro,girl,5,uncertain,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",occurs inside a garbled list; unclear
+guermante,guermantes,4,false_positive,3,3,2,0,0,"{""2010"": 1, ""2008"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+guiding,giving,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+guilt,guest,4,false_positive,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+hackel,hawker,4,false_positive,2,2,2,0,0,"{""2006"": 1, ""2005"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+halls,hello,4,false_positive,6,3,2,0,0,"{""2007"": 1, ""2006"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+hamad,hard,4,false_positive,7,4,3,0,0,"{""2016"": 2, ""null"": 1, ""2013"": 1}","{""jeevacation"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+hans,have,4,false_positive,3,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+headline,heading,4,false_positive,3,3,3,0,0,"{""2014"": 1, ""2013"": 1, ""2006"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+hesitant,,4,false_positive,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+hint,high,4,false_positive,4,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+hostess,hotels,4,false_positive,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+howeverm,however,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+ignores,ignore,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2002"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+immediatly,immediately,1,verified_recurring_deviation,8,4,3,0,0,"{""2007"": 1, ""2006"": 3}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+improperly,improper,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+indict,,4,false_positive,7,6,3,0,0,"{""2008"": 1, ""2006"": 5}","{""jeeproject"": 6}",legitimate English word or proper noun; frequency-based discovery false positive
+indicted,indicated,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""2015"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+influx,,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2012"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+informative,information,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+inherent,interest,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+initally,install,2,possible_but_insufficient,6,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}","6 occurrences, one distinct text"
+innacurate,inaccurate,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+innocence,,4,false_positive,4,3,3,0,0,"{""2007"": 1, ""2006"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+intact,intent,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+interst,interest,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+inventions,intention,4,false_positive,2,2,2,0,0,"{""2013"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+investigatin,investigating,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+invioces,invoice,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+israelis,israel,4,false_positive,4,3,3,0,0,"{""2013"": 2, ""2012"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+itpossible,it possible (space deletion),1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+janusch,janusz,4,false_positive,2,2,1,0,0,"{""2007"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+jelnik,jelinek,4,false_positive,3,3,3,0,0,"{""2006"": 2, ""2005"": 1}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+jenny,jean,4,false_positive,2,2,2,0,0,"{""2011"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+joslin,join,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+jpost,just,4,false_positive,2,2,2,0,0,"{""2011"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+juries,julie,4,false_positive,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+jurys,july,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+justifiy,justify,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+kerry,kelly,4,false_positive,3,3,2,0,0,"{""2016"": 2, ""2015"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+kicking,kidding,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+kissing,kidding,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+knowldge,knowledge,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+leahy,leave,4,false_positive,3,3,2,0,0,"{""2019"": 1, ""2016"": 2}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+leaked,leave,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+leap,less,4,false_positive,3,3,2,0,0,"{""2019"": 2, ""2008"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+lefky,left,4,false_positive,2,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+legislatvie,legislative,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+legs,less,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+liar,like,4,false_positive,4,4,4,0,0,"{""2011"": 1, ""2006"": 3}","{""jeevacation"": 1, ""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+liberal,liberty,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""2012"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+likened,liked,4,false_positive,2,2,2,0,0,"{""2010"": 1, ""2009"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+limiting,lighting,4,false_positive,2,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+lion,like,4,false_positive,3,3,3,0,0,"{""2014"": 1, ""2007"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+lipd,like,5,uncertain,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",occurs inside a garbled name/medication list; unclear
+litle,little,1,verified_recurring_deviation,3,3,2,0,0,"{""2007"": 1, ""2006"": 2}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+locak,local,1,verified_recurring_deviation,3,3,2,0,0,"{""2019"": 2, ""2007"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+loen,love,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+loses,love,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+macguire,maguire,4,false_positive,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+mandy,monday,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+mapp,mail,4,false_positive,2,2,1,0,0,"{""2016"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+margie,marine,4,false_positive,4,4,2,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+marginal,marina,4,false_positive,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+martins,marine,4,false_positive,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+meanings,meetings,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+mininster,minister,1,verified_recurring_deviation,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+molyneaux,molyneux,4,false_positive,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+mongolia,,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+morn,more,3,legitimate_or_context_dependent,2,2,2,0,0,"{""2018"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",telegraphic clipping of morning (itinerary shorthand)
+morons,mort's,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+motivatin,motivated,2,possible_but_insufficient,2,2,1,0,0,"{""2008"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+mouse,more,4,false_positive,5,5,4,0,0,"{""2007"": 2, ""2006"": 3}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+multiplie,multiply,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+muppet,,4,false_positive,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+mystery,master,4,false_positive,4,2,2,0,0,"{""null"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+nells,needs,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+nuclear,,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+nytimes,notices,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+obliged,obligated,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+obvioulsy,obviously,1,verified_recurring_deviation,7,4,2,0,0,"{""2006"": 4}","{""jeeproject"": 4}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+obviousy,obviously,2,possible_but_insufficient,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",same family as obvioulsy; one distinct text
+oddly,only,4,false_positive,4,4,4,0,0,"{""2008"": 1, ""2006"": 3}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+offenders,offenses,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+omission,omissions,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+overpaid,,4,false_positive,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+parlor,prior,4,false_positive,6,4,3,0,0,"{""null"": 1, ""2006"": 3}","{""jeevacation"": 1, ""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+participant,participate,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+pedantic,,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+persoal,personal,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+pesner,peter,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+phain,?,5,uncertain,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}","likely a person's name ('tell john phain'); name spelling, not a common-word deviation"
+phrase,please,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+pimped,picked,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+pimping,,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+plam,plan,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+pleaded,please,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+pleae,please,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+plotz,photo,4,false_positive,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+plush,plus,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+poistion,position,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+posesions,possessions,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+posession,possession,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+practices,practical,4,false_positive,2,2,2,0,0,"{""2013"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+preparers,prepare,4,false_positive,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+previoulsy,previously,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+previouly,previously,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+prides,price,4,false_positive,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+probation,promotion,4,false_positive,3,3,3,0,0,"{""2008"": 1, ""2007"": 2}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+proceding,proceedings,1,verified_recurring_deviation,5,4,3,0,0,"{""2007"": 1, ""2006"": 3}","{""jeeproject"": 4}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+professionally,professional,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+prosecuted,protected,4,false_positive,5,4,3,0,0,"{""2006"": 4}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+prosecuting,prosecution,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+prosecutorial,,4,false_positive,6,5,4,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+prostittion,prostitution,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",variant in the prostitution family; one distinct text
+prostituion,prostitution,1,verified_recurring_deviation,3,3,3,0,0,"{""2008"": 2, ""2007"": 1}","{""jeeproject"": 3}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+proved,provide,4,false_positive,8,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+publisher,published,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+pulls,plus,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+pulty,?,5,uncertain,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",possible proper name ('pulty the developer'); unclear
+punish,push,4,false_positive,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+quietly,quickly,4,false_positive,2,2,2,0,0,"{""2009"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+rapid,radio,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2015"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+readilly,readily,1,verified_recurring_deviation,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+readily,really,4,false_positive,6,5,4,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+reallize,realize,2,possible_but_insufficient,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+rebut,result,4,false_positive,6,5,2,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+recareys,recarey,4,false_positive,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+receieved,received,2,possible_but_insufficient,2,2,1,0,0,"{""2007"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+recieving,receiving,2,possible_but_insufficient,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",only one distinct underlying text after near-duplicate collapse; insufficient support
+reciting,relating,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+reform,report,4,false_positive,3,3,3,0,0,"{""2018"": 1, ""2013"": 1, ""2010"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+rehab,real,4,false_positive,5,5,3,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+relies,review,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+rely,really,4,false_positive,3,3,2,0,0,"{""2016"": 1, ""2006"": 2}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+reminds,remind,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+rendition,,4,false_positive,4,4,3,0,0,"{""2008"": 1, ""2006"": 3}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+repsonse,response,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+requirment,requirement,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+responsiblity,responsibility,2,possible_but_insufficient,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+retunred,returned,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+ridicoulous,ridiculous,1,verified_recurring_deviation,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+rising,raving,4,false_positive,3,3,3,0,0,"{""2018"": 1, ""null"": 1, ""2008"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun (default); frequency-based discovery false positive
+roofs,room,4,false_positive,4,4,4,0,0,"{""2007"": 1, ""2006"": 3}","{""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+roots,room,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+rope,room,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+saga,said,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+saige,said,4,false_positive,9,5,5,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+scathing,seating,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+scheudle,schedule,1,verified_recurring_deviation,2,2,2,0,0,"{""2014"": 1, ""2013"": 1}","{""jeevacation"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+screwing,screening,4,false_positive,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+sequel,sexual,4,false_positive,2,2,2,0,0,"{""2015"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+settles,settle,4,false_positive,2,2,2,0,0,"{""2019"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+severe,several,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+severely,several,4,false_positive,3,3,2,0,0,"{""2014"": 1, ""2006"": 2}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+shocks,shows,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+shoudl,should,1,verified_recurring_deviation,2,2,2,0,0,"{""2015"": 1, ""2013"": 1}","{""jeevacation"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+shoulod,should,1,verified_recurring_deviation,3,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+shouold,should,1,verified_recurring_deviation,3,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+shove,some,4,false_positive,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+sifting,sitting,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+significance,significant,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+simialr,similar,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 2}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+sinks,since,4,false_positive,2,2,2,0,0,"{""2010"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+situate,state,4,false_positive,2,2,2,0,0,"{""2008"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+slavery,slave,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+slaves,shares,4,false_positive,3,3,3,0,0,"{""null"": 1, ""2015"": 1, ""2006"": 1}","{""jeevacation"": 2, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+sleaze,slave,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+sned,sent,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+solemn,solely,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+solication,solicitation,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",variant in the solicitation family; one distinct text
+solitciation,solicitation,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",variant in the solicitation family; one distinct text
+stake,state,4,false_positive,6,5,4,0,0,"{""2012"": 1, ""2007"": 1, ""2006"": 3}","{""jeevacation"": 1, ""jeeproject"": 4}",legitimate English word or proper noun; frequency-based discovery false positive
+stalking,starting,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun (default); frequency-based discovery false positive
+stark,state,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+startups,status,4,false_positive,4,3,3,0,0,"{""2017"": 1, ""2013"": 1, ""2010"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+stateements,statement,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",variant of the statement family; one distinct text
+statment,statement,1,verified_recurring_deviation,4,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+statments,statements,1,verified_recurring_deviation,3,3,2,0,0,"{""2018"": 1, ""2016"": 1, ""2015"": 1}","{""jeevacation"": 3}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+strap,start,4,false_positive,6,5,2,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+stresss,stress,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+strippers,stripper,4,false_positive,3,3,2,0,0,"{""2019"": 2, ""2015"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+succesful,successful,2,possible_but_insufficient,2,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+suggestive,,4,false_positive,6,5,4,0,0,"{""2006"": 5}","{""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+summed,summer,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+sums,some,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+suppossed,supposed,2,possible_but_insufficient,3,2,1,0,0,"{""2006"": 2}","{""jeeproject"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+supreme,,4,false_positive,9,7,6,0,0,"{""2018"": 1, ""2013"": 1, ""2008"": 1, ""2006"": 4}","{""jeevacation"": 2, ""jeeproject"": 5}",legitimate English word or proper noun; frequency-based discovery false positive
+surveilled,,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+takers,take,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+tampa,tempe,4,false_positive,2,2,2,0,0,"{""2014"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+taught,thought,4,false_positive,2,2,2,0,0,"{""2018"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+termed,tired,4,false_positive,5,5,5,0,0,"{""2015"": 2, ""2006"": 3}","{""jeevacation"": 2, ""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+thinly,think,4,false_positive,2,2,2,0,0,"{""2006"": 2}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+thnaks,thanks,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+thnks,thanks,1,verified_recurring_deviation,2,2,2,0,0,"{""2007"": 1, ""2006"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+threaten,theater,4,false_positive,3,2,2,0,0,"{""2008"": 1, ""2006"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+threee,three,1,verified_recurring_deviation,4,4,2,0,0,"{""2010"": 1, ""2006"": 3}","{""jeeproject"": 4}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+ties,this,4,false_positive,5,4,4,0,0,"{""null"": 1, ""2013"": 1, ""2007"": 2}","{""jeevacation"": 2, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+tomor,tomorrow,1,verified_recurring_deviation,2,2,2,0,0,"{""2019"": 1, ""2015"": 1}","{""jeevacation"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+tomorw,tomorrow,1,verified_recurring_deviation,8,8,8,1,1,"{""2015"": 3, ""2014"": 2, ""2013"": 3}","{""jeevacation"": 8}","verified recurring: 8 distinct texts, contexts inspected, no correspondent-side occurrence"
+touts,trust,4,false_positive,3,3,2,0,0,"{""2019"": 2, ""2017"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+tumor,tomorw,4,false_positive,2,2,2,0,0,"{""2017"": 1, ""null"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+turning,trying,4,false_positive,2,2,2,0,0,"{""null"": 1, ""2013"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+unaware,,4,false_positive,3,3,3,0,0,"{""2013"": 1, ""2007"": 1, ""2006"": 1}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+unheard,,4,false_positive,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+ususally,usually,2,possible_but_insufficient,2,2,1,0,0,"{""2019"": 2}","{""jeevacation"": 2}",only one distinct underlying text after near-duplicate collapse; insufficient support
+visitor,visit,4,false_positive,6,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+vist,visit,1,verified_recurring_deviation,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+voices,voice,4,false_positive,2,2,2,0,0,"{""2018"": 1, ""2014"": 1}","{""jeevacation"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+voters,vote,4,false_positive,6,3,3,0,0,"{""2018"": 1, ""2016"": 1, ""2013"": 1}","{""jeevacation"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+waheed,wanted,4,false_positive,3,3,2,0,0,"{""2019"": 1, ""2016"": 2}","{""jeevacation"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+waht,what,1,verified_recurring_deviation,3,3,3,0,0,"{""2007"": 2, ""2005"": 1}","{""jeeproject"": 3}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+watched,watch,4,false_positive,2,2,2,0,0,"{""2014"": 1, ""2008"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+watering,,4,false_positive,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun (default); frequency-based discovery false positive
+weaker,water,4,false_positive,6,3,3,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+wedge,were,4,false_positive,2,2,2,0,0,"{""2012"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}",legitimate English word or proper noun; frequency-based discovery false positive
+weill,will,1,verified_recurring_deviation,3,3,3,0,0,"{""2008"": 1, ""2006"": 2}","{""jeeproject"": 3}","verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+wiht,with,1,verified_recurring_deviation,7,7,7,0,0,"{""2015"": 1, ""2008"": 2, ""2007"": 1, ""2006"": 2, ""2002"": 1}","{""jeevacation"": 1, ""jeeproject"": 6}","verified recurring: 7 distinct texts, contexts inspected, no correspondent-side occurrence"
+windbag,,4,false_positive,3,3,2,0,0,"{""2006"": 3}","{""jeeproject"": 3}",legitimate English word or proper noun; frequency-based discovery false positive
+wnat,want,1,verified_recurring_deviation,2,2,2,0,0,"{""2013"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+woth,worth,2,possible_but_insufficient,3,3,1,0,0,"{""2006"": 3}","{""jeeproject"": 3}","3 occurrences, all one text"
+woud,would,1,verified_recurring_deviation,2,2,2,0,0,"{""2015"": 1, ""2007"": 1}","{""jeevacation"": 1, ""jeeproject"": 1}","verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+yoga,your,4,false_positive,2,2,2,0,0,"{""2008"": 1, ""2007"": 1}","{""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+youngest,,4,false_positive,3,3,2,0,0,"{""2013"": 1, ""2006"": 2}","{""jeevacation"": 1, ""jeeproject"": 2}",legitimate English word or proper noun; frequency-based discovery false positive
+youve,your,3,legitimate_or_context_dependent,2,2,1,0,0,"{""2018"": 1, ""2016"": 1}","{""jeevacation"": 2}",contraction you've without apostrophe

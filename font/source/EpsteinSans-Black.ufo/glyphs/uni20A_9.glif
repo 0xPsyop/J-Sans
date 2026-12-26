@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20A9" format="2">
+  <advance width="2400"/>
+  <unicode hex="20A9"/>
+  <anchor x="1180" y="1446" name="uni0308"/>
+  <anchor x="1180" y="1446" name="uni0307"/>
+  <anchor x="1180" y="1446" name="gravecomb"/>
+  <anchor x="1180" y="1446" name="acutecomb"/>
+  <anchor x="1180" y="1446" name="uni030B"/>
+  <anchor x="1180" y="1446" name="uni0302"/>
+  <anchor x="1180" y="1446" name="uni030C"/>
+  <anchor x="1180" y="1446" name="uni0306"/>
+  <anchor x="1180" y="1446" name="uni030A"/>
+  <anchor x="1180" y="1446" name="tildecomb"/>
+  <anchor x="1180" y="1446" name="uni0304"/>
+  <anchor x="1180" y="1446" name="hookabovecomb"/>
+  <anchor x="1180" y="1446" name="uni030F"/>
+  <anchor x="1180" y="1446" name="uni0311"/>
+  <anchor x="1180" y="1446" name="uni0312"/>
+  <anchor x="1180" y="1446" name="gravecomb.narrow"/>
+  <anchor x="1180" y="1446" name="acutecomb.narrow"/>
+  <anchor x="1180" y="1446" name="gravecomb.viet"/>
+  <anchor x="1180" y="1446" name="acutecomb.viet"/>
+  <anchor x="1180" y="1446" name="uni03060301"/>
+  <anchor x="1180" y="1446" name="uni03060300"/>
+  <anchor x="1180" y="1446" name="uni03060309"/>
+  <anchor x="1180" y="1446" name="uni03060303"/>
+  <anchor x="1180" y="1446" name="uni03020301"/>
+  <anchor x="1180" y="1446" name="uni03020300"/>
+  <anchor x="1180" y="1446" name="uni03020309"/>
+  <anchor x="1180" y="1446" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="664" y="0" type="line"/>
+      <point x="228" y="1446" type="line"/>
+      <point x="604" y="1446" type="line"/>
+      <point x="828" y="670" type="line"/>
+      <point x="1044" y="1446" type="line"/>
+      <point x="1316" y="1446" type="line"/>
+      <point x="1540" y="670" type="line"/>
+      <point x="1756" y="1446" type="line"/>
+      <point x="2132" y="1446" type="line"/>
+      <point x="1700" y="0" type="line"/>
+      <point x="1410" y="0" type="line"/>
+      <point x="1180" y="786" type="line"/>
+      <point x="950" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="20" y="810" type="line"/>
+      <point x="20" y="1006" type="line"/>
+      <point x="2360" y="1006" type="line"/>
+      <point x="2360" y="810" type="line"/>
+    </contour>
+    <contour>
+      <point x="20" y="1122" type="line"/>
+      <point x="20" y="1318" type="line"/>
+      <point x="2360" y="1318" type="line"/>
+      <point x="2360" y="1122" type="line"/>
+    </contour>
+  </outline>
+</glyph>

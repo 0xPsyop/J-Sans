@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400">
+      <map input="100" output="100"/>
+      <map input="400" output="400"/>
+      <map input="500" output="500"/>
+      <map input="600" output="600"/>
+      <map input="700" output="700"/>
+      <map input="900" output="900"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="EpsteinSans-Thin.ufo" name="EpsteinSans-Thin" familyname="Epstein Sans" stylename="Thin">
+      <location><dimension name="Weight" xvalue="100"/></location>
+    </source>
+    <source filename="EpsteinSans-Regular.ufo" name="EpsteinSans-Regular" familyname="Epstein Sans" stylename="Regular">
+      <location><dimension name="Weight" xvalue="400"/></location>
+    </source>
+    <source filename="EpsteinSans-Black.ufo" name="EpsteinSans-Black" familyname="Epstein Sans" stylename="Black">
+      <location><dimension name="Weight" xvalue="900"/></location>
+    </source>
+  </sources>
+  <instances>
+    <instance filename="EpsteinSans-Regular.ufo" name="Epstein Sans Regular" familyname="Epstein Sans" stylename="Regular" postScriptFontName="EpsteinSans-Regular" styleMapStyleName="regular">
+      <location><dimension name="Weight" xvalue="400"/></location>
+      <kerning/>
+      <info/>
+    </instance>
+    <instance filename="EpsteinSans-Medium.ufo" name="Epstein Sans Medium" familyname="Epstein Sans" stylename="Medium" postScriptFontName="EpsteinSans-Medium" styleMapStyleName="regular">
+      <location><dimension name="Weight" xvalue="500"/></location>
+      <kerning/>
+      <info/>
+    </instance>
+    <instance filename="EpsteinSans-Semibold.ufo" name="Epstein Sans Semibold" familyname="Epstein Sans" stylename="Semibold" postScriptFontName="EpsteinSans-Semibold" styleMapStyleName="regular">
+      <location><dimension name="Weight" xvalue="600"/></location>
+      <kerning/>
+      <info/>
+    </instance>
+    <instance filename="EpsteinSans-Bold.ufo" name="Epstein Sans Bold" familyname="Epstein Sans" stylename="Bold" postScriptFontName="EpsteinSans-Bold" styleMapStyleName="bold">
+      <location><dimension name="Weight" xvalue="700"/></location>
+      <kerning/>
+      <info/>
+    </instance>
+  </instances>
+</designspace>

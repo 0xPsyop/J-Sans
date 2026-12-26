@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="820"/>
+  <unicode hex="012B"/>
+  <anchor x="410" y="1034" name="uni0308"/>
+  <anchor x="410" y="1034" name="uni0307"/>
+  <anchor x="410" y="1034" name="gravecomb"/>
+  <anchor x="410" y="1034" name="acutecomb"/>
+  <anchor x="410" y="1034" name="uni030B"/>
+  <anchor x="410" y="1034" name="uni0302"/>
+  <anchor x="410" y="1034" name="uni030C"/>
+  <anchor x="410" y="1034" name="uni0306"/>
+  <anchor x="410" y="1034" name="uni030A"/>
+  <anchor x="410" y="1034" name="tildecomb"/>
+  <anchor x="410" y="1034" name="uni0304"/>
+  <anchor x="410" y="1034" name="hookabovecomb"/>
+  <anchor x="410" y="1034" name="uni030F"/>
+  <anchor x="410" y="1034" name="uni0311"/>
+  <anchor x="410" y="1034" name="uni0312"/>
+  <anchor x="552" y="18" name="uni0328"/>
+  <anchor x="410" y="1034" name="gravecomb.narrow"/>
+  <anchor x="410" y="1034" name="acutecomb.narrow"/>
+  <anchor x="410" y="1034" name="gravecomb.viet"/>
+  <anchor x="410" y="1034" name="acutecomb.viet"/>
+  <anchor x="410" y="1034" name="uni03060301"/>
+  <anchor x="410" y="1034" name="uni03060300"/>
+  <anchor x="410" y="1034" name="uni03060309"/>
+  <anchor x="410" y="1034" name="uni03060303"/>
+  <anchor x="410" y="1034" name="uni03020301"/>
+  <anchor x="410" y="1034" name="uni03020300"/>
+  <anchor x="410" y="1034" name="uni03020309"/>
+  <anchor x="410" y="1034" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="218" y="0" type="line"/>
+      <point x="218" y="1034" type="line"/>
+      <point x="589" y="1034" type="line"/>
+      <point x="589" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="10" y="1178" type="line"/>
+      <point x="10" y="1416" type="line"/>
+      <point x="810" y="1416" type="line"/>
+      <point x="810" y="1178" type="line"/>
+    </contour>
+  </outline>
+</glyph>

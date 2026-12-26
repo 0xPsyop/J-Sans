@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="z" format="2">
+  <advance width="930"/>
+  <unicode hex="007A"/>
+  <anchor x="479" y="1034" name="uni0308"/>
+  <anchor x="479" y="1034" name="uni0307"/>
+  <anchor x="479" y="1034" name="gravecomb"/>
+  <anchor x="479" y="1034" name="acutecomb"/>
+  <anchor x="479" y="1034" name="uni030B"/>
+  <anchor x="479" y="1034" name="uni0302"/>
+  <anchor x="479" y="1034" name="uni030C"/>
+  <anchor x="479" y="1034" name="uni0306"/>
+  <anchor x="479" y="1034" name="uni030A"/>
+  <anchor x="479" y="1034" name="tildecomb"/>
+  <anchor x="479" y="1034" name="uni0304"/>
+  <anchor x="479" y="1034" name="hookabovecomb"/>
+  <anchor x="479" y="1034" name="uni030F"/>
+  <anchor x="479" y="1034" name="uni0311"/>
+  <anchor x="479" y="1034" name="uni0312"/>
+  <anchor x="479" y="0" name="dotbelowcomb"/>
+  <anchor x="479" y="0" name="uni0326"/>
+  <anchor x="479" y="0" name="uni0327"/>
+  <anchor x="479" y="1034" name="gravecomb.narrow"/>
+  <anchor x="479" y="1034" name="acutecomb.narrow"/>
+  <anchor x="479" y="1034" name="gravecomb.viet"/>
+  <anchor x="479" y="1034" name="acutecomb.viet"/>
+  <anchor x="479" y="1034" name="uni03060301"/>
+  <anchor x="479" y="1034" name="uni03060300"/>
+  <anchor x="479" y="1034" name="uni03060309"/>
+  <anchor x="479" y="1034" name="uni03060303"/>
+  <anchor x="479" y="1034" name="uni03020301"/>
+  <anchor x="479" y="1034" name="uni03020300"/>
+  <anchor x="479" y="1034" name="uni03020309"/>
+  <anchor x="479" y="1034" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="90" y="0" type="line"/>
+      <point x="90" y="68" type="line"/>
+      <point x="747" y="966" type="line"/>
+      <point x="114" y="966" type="line"/>
+      <point x="114" y="1034" type="line"/>
+      <point x="833" y="1034" type="line"/>
+      <point x="833" y="966" type="line"/>
+      <point x="178" y="68" type="line"/>
+      <point x="840" y="68" type="line"/>
+      <point x="840" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

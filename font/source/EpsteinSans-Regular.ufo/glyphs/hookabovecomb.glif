@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="0" y="0" name="_hookabovecomb"/>
+  <outline>
+    <contour>
+      <point x="664.0625" y="1168.78125" type="curve"/>
+      <point x="609.625" y="1252.84375" type="line"/>
+      <point x="638.4375" y="1271.2395833333333"/>
+      <point x="658.640625" y="1292.5729166666667"/>
+      <point x="670.234375" y="1316.84375" type="curve" smooth="yes"/>
+      <point x="681.828125" y="1341.1145833333333"/>
+      <point x="680.625" y="1364.3645833333333"/>
+      <point x="666.625" y="1386.59375" type="curve" smooth="yes"/>
+      <point x="653.3333333333334" y="1408.53125"/>
+      <point x="632.609375" y="1419.3020833333333"/>
+      <point x="604.453125" y="1418.90625" type="curve" smooth="yes"/>
+      <point x="576.296875" y="1418.5104166666667"/>
+      <point x="548.7083333333334" y="1409.34375"/>
+      <point x="521.6875" y="1391.40625" type="curve"/>
+      <point x="467.25" y="1475.40625" type="line"/>
+      <point x="523.8333333333334" y="1511.71875"/>
+      <point x="578.9375" y="1526.3385416666667"/>
+      <point x="632.5625" y="1519.265625" type="curve" smooth="yes"/>
+      <point x="686.1875" y="1512.1927083333333"/>
+      <point x="726.7083333333334" y="1487.46875"/>
+      <point x="754.125" y="1445.09375" type="curve" smooth="yes"/>
+      <point x="787.3333333333334" y="1394.6770833333333"/>
+      <point x="795.5208333333334" y="1345.0520833333333"/>
+      <point x="778.6875" y="1296.21875" type="curve" smooth="yes"/>
+      <point x="761.8541666666666" y="1247.3854166666667"/>
+      <point x="723.6458333333334" y="1204.90625"/>
+    </contour>
+  </outline>
+</glyph>

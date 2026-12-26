@@ -1,0 +1,560 @@
+{
+ "package": "stylometric-validation",
+ "generated": "2026-12-26",
+ "corpus": {
+  "ep_messages": 2222,
+  "ep_chars": 535975,
+  "ep_tokens": 92908,
+  "oc_messages": 4020,
+  "ambiguous_excluded": 2090,
+  "threads": {
+   "n_threads": 2727,
+   "n_threads_with_messages": 2727,
+   "thread_size_median": 2.0,
+   "thread_size_p90": 4.0,
+   "ep_messages_in_multimessage_threads": 1610,
+   "ep_share_in_multimessage_threads": 0.725,
+   "single_message_threads": 1146,
+   "grouping_method": "rows merged across exports by (normalised subject stem, receiver-email stem) when the subject stem is non-trivial; same-row blocks are always grouped",
+   "limitations": "subject-based merging can conflate distinct conversations that reused a subject with the same correspondent, and cannot link conversations with empty subjects; the grouping is therefore an approximation that only ever under-groups, never over-splits"
+  }
+ },
+ "reproduction": {
+  "parser_byte_identical": true,
+  "measurement_layer_matches_original": true
+ },
+ "heldout_discrimination": {
+  "ablations": {
+   "all_features": {
+    "tag": "all_features",
+    "features": [
+     "i_lower_rate",
+     "sent_lower_rate",
+     "msg_lower",
+     "double_comma",
+     "double_period",
+     "ellipsis",
+     "comma_per_tok",
+     "space_comma_per_tok",
+     "question_rate",
+     "imperative_rate",
+     "verbless",
+     "question_only",
+     "greeting",
+     "signoff",
+     "please_per_tok",
+     "exclaim_per_tok",
+     "allcaps_per_tok",
+     "contraction_plain_rate",
+     "log_len"
+    ],
+    "cv_auc_mean": 0.9123071545903135,
+    "cv_auc_sd": 0.008378653637255746,
+    "pooled_accuracy": 0.8522909323934637,
+    "pooled_precision": 0.8170731707317073,
+    "pooled_recall": 0.7538253825382538,
+    "pooled_f1": 0.7841760299625468,
+    "pooled_brier": 0.1107593577905052,
+    "calibration_slope_oof": 0.9846765669963157,
+    "n": 6242
+   },
+   "no_length": {
+    "tag": "no_length",
+    "features": [
+     "i_lower_rate",
+     "sent_lower_rate",
+     "msg_lower",
+     "double_comma",
+     "double_period",
+     "ellipsis",
+     "comma_per_tok",
+     "space_comma_per_tok",
+     "question_rate",
+     "imperative_rate",
+     "verbless",
+     "question_only",
+     "greeting",
+     "signoff",
+     "please_per_tok",
+     "exclaim_per_tok",
+     "allcaps_per_tok",
+     "contraction_plain_rate"
+    ],
+    "cv_auc_mean": 0.9023041012791426,
+    "cv_auc_sd": 0.010074225717526163,
+    "pooled_accuracy": 0.8530919577058635,
+    "pooled_precision": 0.8215869886643666,
+    "pooled_recall": 0.7502250225022502,
+    "pooled_f1": 0.7842860503410962,
+    "pooled_brier": 0.11494480525754368,
+    "calibration_slope_oof": 0.9841080532377158,
+    "n": 6242
+   },
+   "no_punctuation": {
+    "tag": "no_punctuation",
+    "features": [
+     "i_lower_rate",
+     "sent_lower_rate",
+     "msg_lower",
+     "question_rate",
+     "imperative_rate",
+     "verbless",
+     "question_only",
+     "greeting",
+     "signoff",
+     "please_per_tok",
+     "exclaim_per_tok",
+     "allcaps_per_tok",
+     "contraction_plain_rate",
+     "log_len"
+    ],
+    "cv_auc_mean": 0.8957677844770553,
+    "cv_auc_sd": 0.011362964701696116,
+    "pooled_accuracy": 0.8420378083947453,
+    "pooled_precision": 0.8273305084745762,
+    "pooled_recall": 0.7029702970297029,
+    "pooled_f1": 0.7600973236009733,
+    "pooled_brier": 0.12034947064289082,
+    "calibration_slope_oof": 0.9862394358599683,
+    "n": 6242
+   },
+   "no_orthographic": {
+    "tag": "no_orthographic",
+    "features": [
+     "double_comma",
+     "double_period",
+     "ellipsis",
+     "comma_per_tok",
+     "space_comma_per_tok",
+     "question_rate",
+     "imperative_rate",
+     "verbless",
+     "question_only",
+     "greeting",
+     "signoff",
+     "please_per_tok",
+     "exclaim_per_tok",
+     "log_len"
+    ],
+    "cv_auc_mean": 0.8739175484505017,
+    "cv_auc_sd": 0.01022907728909039,
+    "pooled_accuracy": 0.8018263377122717,
+    "pooled_precision": 0.7289632728963273,
+    "pooled_recall": 0.7056705670567057,
+    "pooled_f1": 0.7171278298650812,
+    "pooled_brier": 0.13718006058562734,
+    "calibration_slope_oof": 0.98409633517368,
+    "n": 6242
+   },
+   "structure_only": {
+    "tag": "structure_only",
+    "features": [
+     "log_len",
+     "verbless",
+     "question_only",
+     "greeting",
+     "signoff",
+     "question_rate",
+     "imperative_rate"
+    ],
+    "cv_auc_mean": 0.8181327156130305,
+    "cv_auc_sd": 0.010414550383217952,
+    "pooled_accuracy": 0.7648189682793977,
+    "pooled_precision": 0.688877755511022,
+    "pooled_recall": 0.6188118811881188,
+    "pooled_f1": 0.6519677572309152,
+    "pooled_brier": 0.16334706259086912,
+    "calibration_slope_oof": 0.9890623017767057,
+    "n": 6242
+   }
+  },
+  "random_cv_auc_mean": 0.9116388292115694,
+  "random_cv_auc_sd": 0.005623332728950154,
+  "random_holdout_auc_reproduction": 0.9153208675722512,
+  "original_study_reference": {
+   "test_auc_full": 0.9153,
+   "no_length": 0.9045
+  },
+  "leakage_inflation": {
+   "random_cv_minus_grouped_cv": -0.0006683253787441723,
+   "note": "the original study's 0.915 test AUC used a random split; thread-mates could appear in both train and test; the grouped number is the honest estimate"
+  },
+  "era_stratified": {
+   "yahoo_era_only": {
+    "tag": "yahoo_era_only",
+    "cv_auc_mean": 0.932450298641931,
+    "cv_auc_sd": 0.006385412867155384,
+    "n_ep": 1764,
+    "n_oc": 3359
+   },
+   "blackberry_era_only": {
+    "tag": "blackberry_era_only",
+    "cv_auc_mean": 0.8373137883692496,
+    "cv_auc_sd": 0.014196932412849349,
+    "n_ep": 458,
+    "n_oc": 648
+   }
+  }
+ },
+ "robustness": {
+  "baseline": 0.9123071545903135,
+  "exclude_very_short_le20": 0.9097373902129398,
+  "exclude_very_long_ge1000": 0.9108430125901167,
+  "single_message_threads_only": 0.9053928457047385,
+  "exclude_incomplete_metadata": 0.9110717823018575,
+  "conservative_dedupe": 0.9067772519619532,
+  "segmentation_B": {
+   "definition": "single-sentence rate under segmentation B",
+   "ep_rate": 0.6273627362736274,
+   "oc_rate": 0.16865671641791044
+  },
+  "segmentation_C": {
+   "definition": "single-sentence rate under segmentation C",
+   "ep_rate": 0.5621062106210621,
+   "oc_rate": 0.08656716417910448
+  }
+ },
+ "era": {
+  "n_jeeproject": 1764,
+  "n_jeevacation": 458
+ },
+ "tagline_contamination": {
+  "n_messages_with_tagline": {
+   "ep": 90,
+   "oc": 822
+  },
+  "tagline_variants_removed": "tired of spam? yahoo! mail has the best spam protection around (incl. wrapped variants)",
+  "question_sentence_rate": {
+   "original": {
+    "ep": {
+     "k": 485,
+     "n": 6376,
+     "rate": 0.07606649937264742,
+     "wilson": [
+      0.06981145001325945,
+      0.08283208897366459
+     ]
+    },
+    "oc": {
+     "k": 2893,
+     "n": 25635,
+     "rate": 0.11285352057733568,
+     "wilson": [
+      0.10903796418067925,
+      0.11678509328538035
+     ]
+    },
+    "rate_ratio": 0.6740285901893593,
+    "rr_ci": [
+     0.6146769632866104,
+     0.7391110575601944
+    ],
+    "odds_ratio": 0.6471916976824572,
+    "p_fisher": 9.905597402514803e-19,
+    "cohens_h": -0.12635226239228192,
+    "note": "as first reported"
+   },
+   "corrected": {
+    "ep": {
+     "k": 379,
+     "n": 6131,
+     "rate": 0.06181699559615071,
+     "wilson": [
+      0.056058820618685085,
+      0.0681239455671607
+     ]
+    },
+    "oc": {
+     "k": 1917,
+     "n": 23434,
+     "rate": 0.08180421609627038,
+     "wilson": [
+      0.07836333872531262,
+      0.08538218296129185
+     ]
+    },
+    "rate_ratio": 0.7556700442358871,
+    "rr_ci": [
+     0.67930509823815,
+     0.8406196526958408
+    ],
+    "odds_ratio": 0.7395711128668679,
+    "p_fisher": 1.079544943109167e-07,
+    "cohens_h": -0.07759803425451417,
+    "note": "tagline questions removed from both sides"
+   }
+  },
+  "question_only": {
+   "original": {
+    "ep": {
+     "k": 136,
+     "n": 2222,
+     "rate": 0.0612061206120612,
+     "wilson": [
+      0.051976239977515326,
+      0.0719506378380489
+     ]
+    },
+    "oc": {
+     "k": 78,
+     "n": 4020,
+     "rate": 0.019402985074626865,
+     "wilson": [
+      0.015575171778310679,
+      0.024148459489878406
+     ]
+    },
+    "rate_ratio": 3.1544692930831544,
+    "rr_ci": [
+     2.399592925035936,
+     4.146818577928386
+    ],
+    "odds_ratio": 3.2949332546647985,
+    "p_fisher": 3.1858358641109414e-17,
+    "cohens_h": 0.2204910952083221,
+    "note": "as first reported"
+   },
+   "corrected": {
+    "ep": {
+     "k": 141,
+     "n": 2222,
+     "rate": 0.06345634563456345,
+     "wilson": [
+      0.054054101579951115,
+      0.07436545891348202
+     ]
+    },
+    "oc": {
+     "k": 83,
+     "n": 4020,
+     "rate": 0.02064676616915423,
+     "wilson": [
+      0.016686930370846245,
+      0.02552188818702144
+     ]
+    },
+    "rate_ratio": 3.0734278247101816,
+    "rr_ci": [
+     2.3552004812497866,
+     4.010681327939548
+    ],
+    "odds_ratio": 3.213914765259983,
+    "p_fisher": 2.673749597864876e-17,
+    "cohens_h": 0.22091948730181205,
+    "note": "recomputed"
+   }
+  },
+  "exclaim": {
+   "original_totals": {
+    "ep": 319,
+    "oc": 3921
+   },
+   "corrected_totals": {
+    "ep": 216,
+    "oc": 2946
+   },
+   "original_per1000tok": {
+    "ep": 3.4335041115942655,
+    "oc": 10.356850418658707
+   },
+   "corrected_per1000tok": {
+    "ep": 2.3248805269729194,
+    "oc": 7.781505058242426
+   }
+  },
+  "single_sentence": {
+   "original": {
+    "ep": {
+     "k": 1422,
+     "n": 2222,
+     "rate": 0.63996399639964,
+     "wilson": [
+      0.6197793828990333,
+      0.6596654796644122
+     ]
+    },
+    "oc": {
+     "k": 707,
+     "n": 4020,
+     "rate": 0.17587064676616915,
+     "wilson": [
+      0.16441270409019595,
+      0.18794748821956095
+     ]
+    },
+    "rate_ratio": 3.638833473163441,
+    "rr_ci": [
+     3.3798601362545617,
+     3.917649994856896
+    ],
+    "odds_ratio": 8.329359971711456,
+    "p_fisher": 2.4821810323564297e-299,
+    "cohens_h": 0.9890144042340407,
+    "note": "as first reported"
+   },
+   "corrected": {
+    "ep": {
+     "k": 1446,
+     "n": 2222,
+     "rate": 0.6507650765076508,
+     "wilson": [
+      0.6306979301672421,
+      0.6703118092499744
+     ]
+    },
+    "oc": {
+     "k": 820,
+     "n": 4020,
+     "rate": 0.20398009950248755,
+     "wilson": [
+      0.19180887064477314,
+      0.2167165544117201
+     ]
+    },
+    "rate_ratio": 3.19033610678141,
+    "rr_ci": [
+     2.979881500669656,
+     3.4156541030057244
+    ],
+    "odds_ratio": 7.27181292431481,
+    "p_fisher": 1.1446264962980333e-270,
+    "cohens_h": 0.9398846475205174,
+    "note": "tagline sentences removed"
+   }
+  },
+  "sentence_len_tokens": {
+   "original": {
+    "ep_median": 9,
+    "oc_median": 10,
+    "ep_mean": 14.57,
+    "oc_mean": 14.77
+   },
+   "corrected": {
+    "ep_median": 9.0,
+    "oc_median": 11.0,
+    "ep_mean": 14.969009949437286,
+    "oc_mean": 15.697917555688315,
+    "mw": {
+     "U": 67776262.5,
+     "p": 8.482648104069347e-12,
+     "rank_biserial": -0.05652614427674507,
+     "median_ep": 9.0,
+     "median_oc": 11.0
+    }
+   }
+  },
+  "message_length": {
+   "original": {
+    "ep_median": 49.0,
+    "oc_median": 254.0,
+    "ep_le50": 0.506,
+    "oc_le50": 0.127
+   },
+   "corrected": {
+    "ep_median": 49.0,
+    "oc_median": 234.0,
+    "ep_le50": 0.5117011701170117,
+    "oc_le50": 0.13855721393034826
+   },
+   "chars_removed": {
+    "ep": 6518,
+    "oc": 61890
+   }
+  },
+  "no_terminal_punct": {
+   "original": {
+    "ep": {
+     "k": 1667,
+     "n": 2222,
+     "rate": 0.7502250225022502,
+     "wilson": [
+      0.7318042667173976,
+      0.7677820470616241
+     ]
+    },
+    "oc": {
+     "k": 2861,
+     "n": 4020,
+     "rate": 0.7116915422885572,
+     "wilson": [
+      0.6974917764327667,
+      0.7254871002705309
+     ]
+    },
+    "rate_ratio": 1.0541435129182264,
+    "rr_ci": [
+     1.0219378568133635,
+     1.0873641077282457
+    ],
+    "odds_ratio": 1.2167691634311697,
+    "p_fisher": 0.001120101082171721,
+    "cohens_h": 0.0869421529781107,
+    "note": "as first reported"
+   },
+   "corrected": {
+    "ep": {
+     "k": 1632,
+     "n": 2222,
+     "rate": 0.7344734473447345,
+     "wilson": [
+      0.7157179000753837,
+      0.7524196349585559
+     ]
+    },
+    "oc": {
+     "k": 2613,
+     "n": 4020,
+     "rate": 0.65,
+     "wilson": [
+      0.6351185124424021,
+      0.6645950746928371
+     ]
+    },
+    "rate_ratio": 1.12995914976113,
+    "rr_ci": [
+     1.0924507901471048,
+     1.168755326687957
+    ],
+    "odds_ratio": 1.4894393741851368,
+    "p_fisher": 5.462631345814022e-12,
+    "cohens_h": 0.18340540697953878,
+    "note": "recomputed"
+   }
+  }
+ },
+ "strict_verbless": {
+  "ep": {
+   "k": 447,
+   "n": 2222
+  },
+  "oc": {
+   "k": 181,
+   "n": 4020
+  },
+  "definition": "ext verb lexicon + contraction tokens (all contraction tokens contain a finite verb) + audit-discovered gaps (borrow, reach)",
+  "rate_ratio": 4.4679771844587775,
+  "p": 8.442610919806409e-82,
+  "h": 0.5025850677663892
+ },
+ "spelling_categories": {
+  "n_candidates_total": 378,
+  "n_category1_verified": 73,
+  "n_category2_insufficient": 40,
+  "n_category3_legitimate": 11,
+  "n_category4_false_positive": 249,
+  "n_category5_uncertain": 5,
+  "original20_status": "all 20 re-verified from the corpus; 19 remain category 1 (geneve reclassified 3: French spelling of Geneva, context-appropriate); several original counts shrink after near-duplicate collapse (obvioulsy 4 msgs -> 2 distinct, immediatly 4 -> 3, threee 4 -> 2, commision 4 -> 3, litle 3 -> 2, statments 3 -> 2, locak 3 -> 2)",
+  "near_duplicate_note": "recurrence claims are evaluated on DISTINCT underlying texts (first-60-normalised-chars collapse); 59/2222 EP messages (2.7%) live in near-duplicate groups",
+  "oc_contamination_note": "'caribean' (2) and 'tomorw' (1) occur in the OC corpus but in quoted thread fragments with telegraphic EP-style content -- consistent with the documented quoted-back contamination, not with correspondents sharing the errors",
+  "technical_cause_check": "deviations are ASCII letter sequences (transpositions wiht/waht/woud, omissions absolutly/commision, doublings threee/businesss) -- typed errors, not OCR/mojibake/export-corruption artifacts; export corruption in this archive manifests as header-line misalignment or mojibake, both already filtered upstream",
+  "era_persistence": "verified deviations span both writing eras (e.g. wiht 2002-2015, caribean 2005-2015, locak 2007-2019), unlike punctuation habits which are era-specific",
+  "family_view": "the intended WORD recurs across distinct texts with variant misspellings (see family_table): error propensity attaches to particular words rather than to a fixed typo string"
+ },
+ "tier_counts": {
+  "1": 6,
+  "2": 7,
+  "3": 4,
+  "4": 2,
+  "5": 5
+ }
+}

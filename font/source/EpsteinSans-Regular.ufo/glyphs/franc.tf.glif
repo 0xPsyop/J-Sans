@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="franc.tf" format="2">
+  <advance width="1400"/>
+  <outline>
+    <contour>
+      <point x="318.4375" y="0" type="line"/>
+      <point x="318.4375" y="1446" type="line"/>
+      <point x="1264.375" y="1446.0" type="line"/>
+      <point x="1263.6875" y="1285.5" type="line"/>
+      <point x="529.4375" y="1285.5" type="line"/>
+      <point x="529.4375" y="786.625" type="line"/>
+      <point x="1144.5" y="786.625" type="line"/>
+      <point x="1144.5" y="628.875" type="line"/>
+      <point x="529.4375" y="628.875" type="line"/>
+      <point x="529.4375" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="133.375" y="265.8125" type="line"/>
+      <point x="133.375" y="382.4375" type="line"/>
+      <point x="855.25" y="383.75" type="line"/>
+      <point x="855.25" y="267.125" type="line"/>
+    </contour>
+  </outline>
+</glyph>

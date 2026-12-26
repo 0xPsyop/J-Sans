@@ -1,0 +1,895 @@
+{
+  "sources": {
+    "validated_features": "docs/research/validation/datasets/validated_features.csv",
+    "era_specific": "docs/research/validation/datasets/era_specific_statistics.csv",
+    "message_structure": "docs/research/validation/datasets/message_structure_statistics.csv",
+    "spelling_deviations": "docs/research/validation/datasets/spelling_deviations.csv",
+    "contraction_statistics": "docs/research/validation/datasets/contraction_statistics.csv",
+    "validation_metrics": "docs/research/validation/analysis/validation_metrics.json"
+  },
+  "corpus": {
+    "ep_messages": 2222,
+    "ep_chars": 535975,
+    "ep_tokens": 92908,
+    "oc_messages": 4020,
+    "ambiguous_excluded": 2090,
+    "threads": {
+      "n_threads": 2727,
+      "n_threads_with_messages": 2727,
+      "thread_size_median": 2.0,
+      "thread_size_p90": 4.0,
+      "ep_messages_in_multimessage_threads": 1610,
+      "ep_share_in_multimessage_threads": 0.725,
+      "single_message_threads": 1146,
+      "grouping_method": "rows merged across exports by (normalised subject stem, receiver-email stem) when the subject stem is non-trivial; same-row blocks are always grouped",
+      "limitations": "subject-based merging can conflate distinct conversations that reused a subject with the same correspondent, and cannot link conversations with empty subjects; the grouping is therefore an approximation that only ever under-groups, never over-splits"
+    }
+  },
+  "discrimination": {
+    "original_heldout_auc": 0.9153208675722512,
+    "grouped_cv_auc_mean": 0.9123071545903135,
+    "grouped_cv_auc_sd": 0.008378653637255746,
+    "leakage_inflation": -0.0006683253787441723,
+    "ablations": {
+      "all_features": {
+        "auc": 0.9123071545903135,
+        "sd": 0.008378653637255746
+      },
+      "no_length": {
+        "auc": 0.9023041012791426,
+        "sd": 0.010074225717526163
+      },
+      "no_punctuation": {
+        "auc": 0.8957677844770553,
+        "sd": 0.011362964701696116
+      },
+      "no_orthographic": {
+        "auc": 0.8739175484505017,
+        "sd": 0.01022907728909039
+      },
+      "structure_only": {
+        "auc": 0.8181327156130305,
+        "sd": 0.010414550383217952
+      }
+    }
+  },
+  "tier_counts": [
+    6,
+    7,
+    4,
+    2,
+    5
+  ],
+  "tier_bars": [
+    [
+      "Tier 1 — robust & distinctive",
+      6.0
+    ],
+    [
+      "Tier 2 — supported, context-dependent",
+      7.0
+    ],
+    [
+      "Tier 3 — descriptively interesting",
+      4.0
+    ],
+    [
+      "Tier 4 — insufficiently supported",
+      2.0
+    ],
+    [
+      "Tier 5 — not distinctive",
+      5.0
+    ]
+  ],
+  "spelling_counts": [
+    73,
+    40,
+    11,
+    249,
+    5
+  ],
+  "comparisons": [
+    [
+      "lowercase message starts",
+      0.738,
+      0.127
+    ],
+    [
+      "lowercase sentence starts",
+      0.513,
+      0.095
+    ],
+    [
+      "single-sentence messages",
+      0.6395139513951396,
+      0.17562189054726368
+    ],
+    [
+      "messages ≤50 chars",
+      0.5063006300630063,
+      0.12661691542288558
+    ],
+    [
+      "verbless fragments (strict)",
+      0.20747074707470747,
+      0.04552238805970149
+    ],
+    [
+      "double commas",
+      0.219,
+      0.037
+    ],
+    [
+      "apostrophe-less contractions",
+      0.117,
+      0.055
+    ],
+    [
+      "space before comma",
+      0.191,
+      0.076
+    ],
+    [
+      "question-only messages",
+      0.0612061206120612,
+      0.019402985074626865
+    ],
+    [
+      "please present",
+      0.069,
+      0.245
+    ],
+    [
+      "exclamation present",
+      0.072,
+      0.373
+    ],
+    [
+      "ALL-CAPS present",
+      0.064,
+      0.351
+    ],
+    [
+      "greeting present",
+      0.0049504950495049506,
+      0.12014925373134329
+    ],
+    [
+      "no terminal punctuation",
+      0.75,
+      0.712
+    ],
+    [
+      "three-dot ellipsis",
+      0.142,
+      0.163
+    ]
+  ],
+  "era_comparison": [
+    [
+      "lowercase message starts",
+      0.7998866213151927,
+      0.5
+    ],
+    [
+      "lowercase sentence starts (any)",
+      0.8809523809523809,
+      0.5895196506550219
+    ],
+    [
+      "double commas",
+      0.2698412698412698,
+      0.021834061135371178
+    ],
+    [
+      "double periods",
+      0.23129251700680273,
+      0.08296943231441048
+    ],
+    [
+      "space before comma",
+      0.21031746031746032,
+      0.11790393013100436
+    ],
+    [
+      "question-only messages",
+      0.036848072562358274,
+      0.15502183406113537
+    ],
+    [
+      "messages ≤50 chars",
+      0.5079365079365079,
+      0.5
+    ],
+    [
+      "single-sentence messages",
+      0.6405895691609977,
+      0.6353711790393013
+    ],
+    [
+      "strict verbless fragments",
+      0.20408163265306123,
+      0.2205240174672489
+    ]
+  ],
+  "length_percentiles": [
+    [
+      "p10",
+      11.0,
+      40.0
+    ],
+    [
+      "p25",
+      22.0,
+      110.0
+    ],
+    [
+      "median",
+      49.0,
+      254.0
+    ],
+    [
+      "p75",
+      118.0,
+      610.25
+    ],
+    [
+      "p90",
+      296.9000000000001,
+      1417.1999999999998
+    ]
+  ],
+  "structure_reference": {
+    "median_chars_ep": 49.0,
+    "median_chars_oc": 254.0,
+    "mean_sentence_tokens_ep": 14.571518193224593,
+    "mean_sentence_tokens_oc": 14.76848059293934,
+    "sents_per_msg_ratio_oc_over_ep": 2.222301681679432,
+    "paired_correspondent_ep_shorter": "18/19"
+  },
+  "features": [
+    {
+      "feature": "msg_initial_lowercase",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "messages whose first character is lowercase",
+      "epstein_rate": 0.738,
+      "comparison_rate": 0.127,
+      "rate_ratio": 5.83,
+      "auc": 0.8057284459789262,
+      "era_result": "era-dependent: 0.800 (2002-08) -> 0.500 (2013-19), q_BH<1e-30; persists in both eras; DiD -0.313 (EP-specific decline beyond the correspondents' change)",
+      "caveats": "must be era-matched for use; the BB-era rate is still 4x the contemporaries'"
+    },
+    {
+      "feature": "sent_initial_lowercase",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "sentences beginning with a lowercase letter (per-sentence rate; presence version for discrimination)",
+      "epstein_rate": 0.513,
+      "comparison_rate": 0.095,
+      "rate_ratio": 5.41,
+      "auc": 0.7570828351491865,
+      "era_result": "era-dependent: 0.881 -> 0.590 (presence); DiD -0.135",
+      "caveats": "era-matched use"
+    },
+    {
+      "feature": "single_sentence_messages",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "messages containing exactly one sentence (original segmentation A)",
+      "epstein_rate": 0.64,
+      "comparison_rate": 0.176,
+      "rate_ratio": 3.64,
+      "auc": null,
+      "era_result": "era-STABLE: 0.641 (jeeproject) vs 0.635 (jeevacation); the single most era-robust structural signature",
+      "caveats": "sentence counts in the OC corpus are inflated by surviving non-authored taglines; the corrected contrast is the honest one"
+    },
+    {
+      "feature": "short_message_le50",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "messages of 50 characters or fewer",
+      "epstein_rate": 0.506,
+      "comparison_rate": 0.127,
+      "rate_ratio": 4.0,
+      "auc": 0.8181327156130305,
+      "era_result": "era-STABLE: 0.508 (2002-08) vs 0.500 (2013-19); DiD -0.267 driven by the OC late-era corpus having longer messages",
+      "caveats": "the comparison corpus contains quoted chains that lengthen messages; direction of bias is documented"
+    },
+    {
+      "feature": "greeting_absence",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "messages opening with a greeting word",
+      "epstein_rate": 0.005,
+      "comparison_rate": 0.12,
+      "rate_ratio": 0.041,
+      "auc": 0.562,
+      "era_result": "era-STABLE: 0.005 vs 0.004",
+      "caveats": "the greeting measure detects greeting WORDS; personalised openings are not separately classified"
+    },
+    {
+      "feature": "verbless_fragment",
+      "tier": 1,
+      "tier_label": "robust_and_distinctive",
+      "definition": "short (<=8-token) messages containing no verb (corrected strict definition: extended verb lexicon + contraction tokens)",
+      "epstein_rate": 0.201,
+      "comparison_rate": 0.045,
+      "rate_ratio": 4.47,
+      "auc": null,
+      "era_result": "era-STABLE: 0.240 vs 0.264 (original def); 0.204 vs 0.221 (strict)",
+      "caveats": "lexicon-based verb detection always risks gaps; the strict variant fixes the audited error classes (contraction tokens carry verbs)"
+    },
+    {
+      "feature": "double_comma",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages containing ',,'",
+      "epstein_rate": 0.219,
+      "comparison_rate": 0.037,
+      "rate_ratio": 5.94,
+      "auc": 0.5909529758946045,
+      "era_result": "ERA-SPECIFIC: 0.270 (2002-08) -> 0.022 (2013-19), era RR 0.08 [0.04,0.15]; per-year rates 22-30% in 2005-08 vs 0-7% in 2013-19; OC also declines (0.041->0.015)",
+      "caveats": "era-collapse makes it unusable for 2013-19 documents; message-level AUC 0.59 is moderate"
+    },
+    {
+      "feature": "contraction_no_apostrophe",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "apostrophe-less contractions among contraction tokens (corrected: ambiguous homographs removed)",
+      "epstein_rate": 0.117,
+      "comparison_rate": 0.055,
+      "rate_ratio": 2.13,
+      "auc": 0.5469643948816324,
+      "era_result": "ERA-SPECIFIC (rises): 6.7% -> 32.6% corrected (era RR 4.9); OC unchanged (0.023->0.026); DiD +0.058 EP-specific",
+      "caveats": "within the BlackBerry era the contrast vs contemporaries is large; within the Yahoo era it is small (6.7% vs 2.3%)"
+    },
+    {
+      "feature": "question_only_messages",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages consisting entirely of short questions",
+      "epstein_rate": 0.061,
+      "comparison_rate": 0.019,
+      "rate_ratio": 3.07,
+      "auc": null,
+      "era_result": "ERA-SPECIFIC (rises): 0.037 -> 0.155; DiD +0.079 EP-specific",
+      "caveats": "tagline questions removed from both sides"
+    },
+    {
+      "feature": "space_before_comma",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages containing a space immediately before a comma",
+      "epstein_rate": 0.191,
+      "comparison_rate": 0.076,
+      "rate_ratio": 2.5,
+      "auc": 0.5574504838543555,
+      "era_result": "era-dependent: 0.210 -> 0.118 (persists in the BB era, unlike double commas); per-year 11-25% (2005-08), 2-17% (2013-19)",
+      "caveats": "pooled per-token rate overstates the per-message contrast"
+    },
+    {
+      "feature": "please_usage",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages containing 'please'",
+      "epstein_rate": 0.069,
+      "comparison_rate": 0.245,
+      "rate_ratio": 0.28,
+      "auc": null,
+      "era_result": "era-dependent: 0.081 -> 0.022; DiD +0.015 (EP-specific decline)",
+      "caveats": ""
+    },
+    {
+      "feature": "exclamation_reduction",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages containing '!'",
+      "epstein_rate": 0.072,
+      "comparison_rate": 0.373,
+      "rate_ratio": 0.19,
+      "auc": 0.6506642082118659,
+      "era_result": "era/period effect: EP 0.084 -> 0.022; OC 0.433 -> 0.062; DiD +0.311 means the OC decline is larger -- the raw early-era contrast is inflated by the tagline contamination",
+      "caveats": "direction of the bias is documented and corrected"
+    },
+    {
+      "feature": "allcaps_reduction",
+      "tier": 2,
+      "tier_label": "supported_context_dependent",
+      "definition": "messages containing an ALL-CAPS word (>=3 letters)",
+      "epstein_rate": 0.064,
+      "comparison_rate": 0.351,
+      "rate_ratio": 0.18,
+      "auc": 0.6436449615110765,
+      "era_result": "EP stable across eras (0.058 vs 0.083); OC early-era rate inflated by quoted header/proper-noun remnants",
+      "caveats": "the original's caveat about OC inflation is confirmed and extended to the message-presence level"
+    },
+    {
+      "feature": "double_period",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "definition": "messages containing exactly-two dots '..' or dot-space-dot",
+      "epstein_rate": 0.201,
+      "comparison_rate": 0.126,
+      "rate_ratio": 1.59,
+      "auc": 0.5373003345110631,
+      "era_result": "era-dependent: 0.231 -> 0.083",
+      "caveats": "the aggregate difference is largely a length/opportunity effect; not a usable per-message marker"
+    },
+    {
+      "feature": "comma_rate",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "definition": "comma frequency per 1000 tokens (pooled) and per-message density",
+      "epstein_rate": null,
+      "comparison_rate": null,
+      "rate_ratio": 1.65,
+      "auc": 0.5232060332898962,
+      "era_result": "era: median per-message density is 0 in both eras; MW between eras p=1.2e-6",
+      "caveats": "the original's p-value treated 470k tokens as independent observations; the honest per-message analysis demotes this feature"
+    },
+    {
+      "feature": "ellipsis_4plus",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "definition": "messages with runs of 4+ dots",
+      "epstein_rate": 0.048,
+      "comparison_rate": 0.073,
+      "rate_ratio": 0.66,
+      "auc": 0.5124660227216752,
+      "era_result": "period effect dominates: OC 0.187 -> 0.031",
+      "caveats": ""
+    },
+    {
+      "feature": "imperative_start",
+      "tier": 3,
+      "tier_label": "descriptively_interesting",
+      "definition": "sentences opening with a base-form imperative verb",
+      "epstein_rate": 0.05,
+      "comparison_rate": 0.029,
+      "rate_ratio": 1.72,
+      "auc": null,
+      "era_result": "era-dependent: 0.181 -> 0.087 message-presence (halves)",
+      "caveats": "per-sentence habit is real but it does not separate messages; concentrated in short messages (14.2% of sentences in <=50-char messages)"
+    },
+    {
+      "feature": "i_lowercase",
+      "tier": 4,
+      "tier_label": "insufficiently_supported",
+      "definition": "lowercase standalone 'i' among i-tokens",
+      "epstein_rate": 0.088,
+      "comparison_rate": 0.075,
+      "rate_ratio": 1.17,
+      "auc": 0.5065422213863178,
+      "era_result": "era-STABLE: 0.089 vs 0.085",
+      "caveats": "downgraded from the original 'moderate'; token-level significance does not survive message-level analysis"
+    },
+    {
+      "feature": "question_sentence_rate",
+      "tier": 4,
+      "tier_label": "insufficiently_supported",
+      "definition": "share of sentences that are questions",
+      "epstein_rate": 0.062,
+      "comparison_rate": 0.082,
+      "rate_ratio": 0.76,
+      "auc": null,
+      "era_result": "period-confounded: DiD +0.360 (the OC change dominates); within the late era there is no difference",
+      "caveats": "the original 'reduced question frequency' is an artifact of era mixing plus tagline contamination"
+    },
+    {
+      "feature": "ellipsis_3",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "definition": "messages with a 3-dot ellipsis",
+      "epstein_rate": 0.142,
+      "comparison_rate": 0.163,
+      "rate_ratio": 0.87,
+      "auc": 0.5106093071993767,
+      "era_result": "period effect: both corpora decline after 2008",
+      "caveats": ""
+    },
+    {
+      "feature": "no_terminal_punct",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "definition": "messages ending without terminal punctuation",
+      "epstein_rate": 0.75,
+      "comparison_rate": 0.712,
+      "rate_ratio": 1.05,
+      "auc": 0.5192667401068465,
+      "era_result": "both high in both eras",
+      "caveats": ""
+    },
+    {
+      "feature": "signoff_end",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "definition": "messages ending with a sign-off word",
+      "epstein_rate": 0.009,
+      "comparison_rate": 0.009,
+      "rate_ratio": 1.03,
+      "auc": 0.5,
+      "era_result": "stable, near-zero",
+      "caveats": ""
+    },
+    {
+      "feature": "sentence_length",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "definition": "median sentence length in tokens",
+      "epstein_rate": null,
+      "comparison_rate": null,
+      "rate_ratio": 1.01,
+      "auc": null,
+      "era_result": "era: 9 vs 10 tokens both eras",
+      "caveats": "the decomposition answers the research question: message assembly, not sentence length"
+    },
+    {
+      "feature": "first_person_rate",
+      "tier": 5,
+      "tier_label": "not_distinctive",
+      "definition": "first-person pronouns per 1000 tokens",
+      "epstein_rate": null,
+      "comparison_rate": null,
+      "rate_ratio": 1.05,
+      "auc": null,
+      "era_result": "stable",
+      "caveats": ""
+    }
+  ],
+  "contractions": [
+    {
+      "plain": "arent",
+      "canonical": "aren't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 2,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "cant",
+      "canonical": "can't",
+      "ambiguous": true,
+      "ep_plain": 3,
+      "ep_apostrophe": 38,
+      "ep_plain_rate": 0.07317073170731707,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 3
+    },
+    {
+      "plain": "couldnt",
+      "canonical": "couldn't",
+      "ambiguous": false,
+      "ep_plain": 3,
+      "ep_apostrophe": 3,
+      "ep_plain_rate": 0.5,
+      "oc_plain_rate": 0.041666666666666664,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 3
+    },
+    {
+      "plain": "didnt",
+      "canonical": "didn't",
+      "ambiguous": false,
+      "ep_plain": 2,
+      "ep_apostrophe": 58,
+      "ep_plain_rate": 0.03333333333333333,
+      "oc_plain_rate": 0.11904761904761904,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 2
+    },
+    {
+      "plain": "doesnt",
+      "canonical": "doesn't",
+      "ambiguous": false,
+      "ep_plain": 2,
+      "ep_apostrophe": 32,
+      "ep_plain_rate": 0.058823529411764705,
+      "oc_plain_rate": 0.13636363636363635,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 2
+    },
+    {
+      "plain": "dont",
+      "canonical": "don't",
+      "ambiguous": false,
+      "ep_plain": 2,
+      "ep_apostrophe": 146,
+      "ep_plain_rate": 0.013513513513513514,
+      "oc_plain_rate": 0.059602649006622516,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 1
+    },
+    {
+      "plain": "hadnt",
+      "canonical": "hadn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 1,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "hasnt",
+      "canonical": "hasn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 0,
+      "ep_plain_rate": null,
+      "oc_plain_rate": 0.2,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "havent",
+      "canonical": "haven't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 7,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.037037037037037035,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "hes",
+      "canonical": "he's",
+      "ambiguous": false,
+      "ep_plain": 1,
+      "ep_apostrophe": 11,
+      "ep_plain_rate": 0.08333333333333333,
+      "oc_plain_rate": 0.03333333333333333,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "id",
+      "canonical": "i'd",
+      "ambiguous": true,
+      "ep_plain": 5,
+      "ep_apostrophe": 17,
+      "ep_plain_rate": 0.22727272727272727,
+      "oc_plain_rate": 0.26666666666666666,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 4
+    },
+    {
+      "plain": "ill",
+      "canonical": "i'll",
+      "ambiguous": true,
+      "ep_plain": 4,
+      "ep_apostrophe": 40,
+      "ep_plain_rate": 0.09090909090909091,
+      "oc_plain_rate": 0.10059171597633136,
+      "jeeproject_plain": 4,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "im",
+      "canonical": "i'm",
+      "ambiguous": false,
+      "ep_plain": 32,
+      "ep_apostrophe": 117,
+      "ep_plain_rate": 0.21476510067114093,
+      "oc_plain_rate": 0.09730848861283643,
+      "jeeproject_plain": 11,
+      "jeevacation_plain": 21
+    },
+    {
+      "plain": "isnt",
+      "canonical": "isn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 7,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "ive",
+      "canonical": "i've",
+      "ambiguous": false,
+      "ep_plain": 3,
+      "ep_apostrophe": 31,
+      "ep_plain_rate": 0.08823529411764706,
+      "oc_plain_rate": 0.008771929824561403,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 2
+    },
+    {
+      "plain": "lets",
+      "canonical": "let's",
+      "ambiguous": false,
+      "ep_plain": 25,
+      "ep_apostrophe": 23,
+      "ep_plain_rate": 0.5208333333333334,
+      "oc_plain_rate": 0.21212121212121213,
+      "jeeproject_plain": 17,
+      "jeevacation_plain": 8
+    },
+    {
+      "plain": "shes",
+      "canonical": "she's",
+      "ambiguous": false,
+      "ep_plain": 1,
+      "ep_apostrophe": 5,
+      "ep_plain_rate": 0.16666666666666666,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "shouldnt",
+      "canonical": "shouldn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 8,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "thats",
+      "canonical": "that's",
+      "ambiguous": false,
+      "ep_plain": 9,
+      "ep_apostrophe": 18,
+      "ep_plain_rate": 0.3333333333333333,
+      "oc_plain_rate": 0.02666666666666667,
+      "jeeproject_plain": 6,
+      "jeevacation_plain": 3
+    },
+    {
+      "plain": "theres",
+      "canonical": "there's",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 3,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.08333333333333333,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "theyre",
+      "canonical": "they're",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 4,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "wasnt",
+      "canonical": "wasn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 10,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "werent",
+      "canonical": "weren't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 3,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "weve",
+      "canonical": "we've",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 4,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "whats",
+      "canonical": "what's",
+      "ambiguous": false,
+      "ep_plain": 1,
+      "ep_apostrophe": 5,
+      "ep_plain_rate": 0.16666666666666666,
+      "oc_plain_rate": 0.0070921985815602835,
+      "jeeproject_plain": 1,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "wont",
+      "canonical": "won't",
+      "ambiguous": true,
+      "ep_plain": 0,
+      "ep_apostrophe": 16,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.06779661016949153,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "wouldnt",
+      "canonical": "wouldn't",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 14,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "youll",
+      "canonical": "you'll",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 8,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "youre",
+      "canonical": "you're",
+      "ambiguous": false,
+      "ep_plain": 0,
+      "ep_apostrophe": 20,
+      "ep_plain_rate": 0.0,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 0
+    },
+    {
+      "plain": "youve",
+      "canonical": "you've",
+      "ambiguous": false,
+      "ep_plain": 2,
+      "ep_apostrophe": 7,
+      "ep_plain_rate": 0.2222222222222222,
+      "oc_plain_rate": 0.0,
+      "jeeproject_plain": 0,
+      "jeevacation_plain": 2
+    }
+  ],
+  "spelling_categories": [
+    [
+      "verified recurring deviation",
+      73
+    ],
+    [
+      "possible but insufficient",
+      40
+    ],
+    [
+      "legitimate / context-dependent",
+      11
+    ],
+    [
+      "false positive",
+      249
+    ],
+    [
+      "uncertain",
+      5
+    ]
+  ]
+}

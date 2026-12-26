@@ -1,0 +1,41 @@
+# Feature reference
+
+## OpenType tags in Epstein Sans
+
+| Tag | Name | Enabled by default? | How to enable in applications |
+|---|---|---|---|
+| `calt` | Contextual Alternates | Yes (shapers applying `calt`) | Usually on automatically; can be disabled in typography panels |
+| `ss01` | Stable corpus orthographic profile (sentence openings) | No | Stylistic Set 1 |
+| `ss02` | Yahoo 2002–2008 (double commas, comma spacing) | No | Stylistic Set 2 |
+| `ss03` | BlackBerry 2013–2019 (supported contractions) | No | Stylistic Set 3 |
+| `ss04` | Verified spelling deviations (73 tokens) | No | Stylistic Set 4 |
+| `ss05` | Experimental punctuation (double periods, glued commas) | No | Stylistic Set 5 |
+
+CSS example (browser playground uses this mechanism):
+
+```css
+.epstein-yahoo {
+  font-family: "Epstein Sans", sans-serif;
+  font-feature-settings: "calt" 1, "ss01" 1, "ss02" 1;
+}
+.epstein-plain {
+  font-feature-settings: "calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 0;
+}
+```
+
+`font-variant-alternates` can also expose the sets if an `@font-feature-values` block defines them.
+
+## Browser controls
+
+The showcase (`app/index.html`) exposes:
+- **Font Playground:** `calt`, `ss01`–`ss05` checkboxes, four profile presets, and a *Reveal original text* toggle. Rendering is visual only; the input field always contains the exact typed text.
+- **Transformation Playground:** profile selector, Light/Medium/Heavy intensity slider, reproducible seed, individual rule toggles for all implemented rules, highlighted diff, copy and reset. Output is actual rewritten text.
+
+## Application notes
+
+- Microsoft Word: Font → Advanced → OpenType Features → Stylistic Sets.
+- LibreOffice Writer: Format → Character → OpenType Features.
+- macOS TextEdit / Pages: Fonts panel → Typography (variable by app).
+- Browsers: `font-feature-settings` via CSS (Chrome, Safari, Firefox all support `ss01`–`ss05` on WOFF2).
+
+See `docs/distribution/browser_compatibility.md` for environment-specific limits.

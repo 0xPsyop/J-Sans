@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.subs" format="2">
+  <advance width="446"/>
+  <outline>
+    <contour>
+      <point x="236" y="-331" type="line"/>
+      <point x="236" y="427" type="line"/>
+      <point x="49" y="427" type="line"/>
+      <point x="49" y="486" type="line"/>
+      <point x="130.33333333333331" y="485.3333333333333"/>
+      <point x="183.66666666666666" y="491.1666666666667"/>
+      <point x="209.0" y="503.5" type="curve" smooth="yes"/>
+      <point x="234.33333333333334" y="515.8333333333334"/>
+      <point x="246.66666666666666" y="541.0"/>
+      <point x="246" y="579" type="curve"/>
+      <point x="300" y="579" type="line"/>
+      <point x="300" y="-331" type="line"/>
+    </contour>
+  </outline>
+</glyph>

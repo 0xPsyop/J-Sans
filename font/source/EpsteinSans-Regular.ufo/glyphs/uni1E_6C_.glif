@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E6C" format="2">
+  <advance width="1187"/>
+  <unicode hex="1E6C"/>
+  <anchor x="614" y="1446" name="uni0308"/>
+  <anchor x="614" y="1446" name="uni0307"/>
+  <anchor x="614" y="1446" name="gravecomb"/>
+  <anchor x="614" y="1446" name="acutecomb"/>
+  <anchor x="614" y="1446" name="uni030B"/>
+  <anchor x="614" y="1446" name="uni0302"/>
+  <anchor x="614" y="1446" name="uni030C"/>
+  <anchor x="614" y="1446" name="uni0306"/>
+  <anchor x="614" y="1446" name="uni030A"/>
+  <anchor x="614" y="1446" name="tildecomb"/>
+  <anchor x="614" y="1446" name="uni0304"/>
+  <anchor x="614" y="1446" name="hookabovecomb"/>
+  <anchor x="614" y="1446" name="uni030F"/>
+  <anchor x="614" y="1446" name="uni0311"/>
+  <anchor x="614" y="1446" name="uni0312"/>
+  <anchor x="614" y="3" name="dotbelowcomb"/>
+  <anchor x="614" y="3" name="uni0326"/>
+  <anchor x="614" y="3" name="uni0327"/>
+  <anchor x="614" y="1446" name="gravecomb.narrow"/>
+  <anchor x="614" y="1446" name="acutecomb.narrow"/>
+  <anchor x="614" y="1446" name="gravecomb.viet"/>
+  <anchor x="614" y="1446" name="acutecomb.viet"/>
+  <anchor x="614" y="1446" name="uni03060301"/>
+  <anchor x="614" y="1446" name="uni03060300"/>
+  <anchor x="614" y="1446" name="uni03060309"/>
+  <anchor x="614" y="1446" name="uni03060303"/>
+  <anchor x="614" y="1446" name="uni03020301"/>
+  <anchor x="614" y="1446" name="uni03020300"/>
+  <anchor x="614" y="1446" name="uni03020309"/>
+  <anchor x="614" y="1446" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="512.84375" y="0" type="line"/>
+      <point x="512.84375" y="1275.9375" type="line"/>
+      <point x="46.40625" y="1275.9375" type="line"/>
+      <point x="46.40625" y="1446" type="line"/>
+      <point x="1140.3125" y="1446" type="line"/>
+      <point x="1140.3125" y="1275.9375" type="line"/>
+      <point x="698.75" y="1275.9375" type="line"/>
+      <point x="698.75" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="520.59375" y="-356.21875" type="line"/>
+      <point x="520.59375" y="-177.4375" type="line"/>
+      <point x="708.03125" y="-177.4375" type="line"/>
+      <point x="708.03125" y="-356.21875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Epstein Sans — Corpus-Derived Experimental Smart Typeface</title>
+  <meta name="description" content="An installable, corpus-derived OpenType sans-serif and local synthetic writing transformation system built from independently validated stylometric research.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8553d'/%3E%3Ctext x='4' y='25' font-family='sans-serif' font-size='24' font-weight='700' fill='white'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-mark"></span>EPSTEIN SANS</a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#font">Font Playground</a>
+      <a href="#transform">Transform</a>
+      <a href="#specimen">Specimen</a>
+      <a href="#research">Research</a>
+      <a href="#about">About</a>
+    </nav>
+    <span class="nav-badge">OFL 1.1 · v1.000</span>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="mono-label">Corpus-derived smart typeface / experimental linguistic system</div>
+        <h1>EPSTEIN<span class="thin">SANS</span></h1>
+        <p class="dek">A complete, installable sans-serif whose OpenType rules and companion transformation engine are built from an independently validated stylometric study of 2,222 attributed emails.</p>
+        <div class="meta">
+          <span>4 STATIC WEIGHTS + VARIABLE</span>
+          <span>6 OPENTYPE FEATURES</span>
+          <span>73 VERIFIED SPELLING DEVIATIONS</span>
+          <span>100% LOCAL · NO API KEY</span>
+        </div>
+      </div>
+      <div class="hero-live">
+        <label class="mono-label" for="hero-input">Type here — the font reacts as you type</label>
+        <textarea id="hero-input" spellcheck="false">The meeting is tomorrow, we should discuss it! I'm available at noon.</textarea>
+        <div class="hint">
+          <span>Visual GSUB only · underlying text unchanged</span>
+          <span><button class="btn small" id="hero-toggle">Disable features</button></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FONT PLAYGROUND -->
+  <section class="block" id="font">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">01 / OpenType live preview</div><h2>Font Playground</h2></div>
+        <span class="chip accent">Rendering layer</span>
+      </div>
+      <p class="lede">The font applies contextual GSUB substitutions to glyphs while leaving the characters you typed intact. Copy the text and the original spelling returns. Toggle stylistic sets to compare eras and experimental punctuation; select <em>Reveal original text</em> to see plain rendering at the same size.</p>
+
+      <div class="controls" style="margin-bottom:18px">
+        <div class="mono-label">Profile</div>
+        <div class="segmented" id="font-profiles" role="group" aria-label="Font profile">
+          <button data-profile="core" class="active">Core / era-neutral</button>
+          <button data-profile="yahoo">Yahoo 2002–2008</button>
+          <button data-profile="blackberry">BlackBerry 2013–2019</button>
+          <button data-profile="experimental">Experimental combined</button>
+        </div>
+        <button class="btn" id="font-reveal">Reveal original text</button>
+      </div>
+
+      <div class="toggles" id="font-features" style="margin-bottom:20px"></div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="panel-head"><span class="mono-label">Input (plain text)</span><span class="chip">Editable</span></div>
+          <textarea id="font-input" spellcheck="false">The meeting is tomorrow, we should discuss this! I'm absolutely sure it's available. Please call me.. when free.</textarea>
+          <div class="panel-footer">Typography: <strong>Epstein Sans Regular</strong> · 21px · OpenType features applied to the right-hand rendering only.</div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><span class="mono-label" id="font-output-label">Rendered output (visual substitutions)</span><span class="chip" id="font-feature-status">calt + ss01</span></div>
+          <div class="preview smart" id="font-output" aria-live="polite"></div>
+          <div class="panel-footer">Visual substitutions are deterministic and cannot edit underlying Unicode, randomise, remember previous messages, or cross line breaks.</div>
+        </div>
+      </div>
+      <div class="note"><strong>Technical distinction:</strong> This panel demonstrates what the <em>installed font</em> does via OpenType GSUB. For actual rewritten, copyable text — including compression, greeting suppression and fragments — use the transformation playground below.</div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATION PLAYGROUND -->
+  <section class="block alt" id="transform">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">02 / Synthetic text restructuring</div><h2>Transformation Playground</h2></div>
+        <span class="chip">Actual text output</span>
+      </div>
+      <p class="lede">Type an ordinary English message and see it rewritten with measured corpus characteristics. Runs locally in your browser with the shared <code>rules/*.json</code> database. Every edit is logged with its rule, confidence tier and validated evidence; your original text is always preserved.</p>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <label for="tx-profile">Profile</label>
+          <div class="segmented" id="tx-profiles" role="group" aria-label="Transformation profile">
+            <button data-profile="core" class="active">Core</button>
+            <button data-profile="yahoo">Yahoo 2002–2008</button>
+            <button data-profile="blackberry">BlackBerry 2013–2019</button>
+            <button data-profile="experimental">Experimental</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <label for="tx-intensity">Intensity — <span id="tx-intensity-label">Medium</span></label>
+          <input type="range" id="tx-intensity" min="1" max="3" step="1" value="2">
+        </div>
+        <div class="toolbar-group">
+          <label for="tx-seed">Reproducible seed</label>
+          <input type="number" id="tx-seed" value="2008">
+        </div>
+        <div class="toolbar-group" style="flex-direction:row; align-items:flex-end; gap:8px">
+          <button class="btn primary" id="tx-copy">Copy transformed</button>
+          <button class="btn" id="tx-reset">Reset</button>
+        </div>
+      </div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="panel-head"><span class="mono-label">Original input</span><span class="chip" id="tx-orig-count">0 chars</span></div>
+          <textarea id="tx-input" spellcheck="false">Hi there, I just wanted to let you know that the meeting is tomorrow. Please call me when you have a chance, we should discuss it! I'm absolutely sure the attorney will be available. Thank you.</textarea>
+          <div class="panel-footer">Never uploaded. Protected: URLs, emails, code, numbers, dates, money, names, acronyms, negation and conditions.</div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><span class="mono-label">Transformed output</span><span class="chip accent" id="tx-out-count">0 chars</span></div>
+          <div class="preview diff" id="tx-output" aria-live="polite"></div>
+          <div class="panel-footer">Colour key: <span style="color:#3d2d70">orthographic</span> · <span style="color:#7a4210">punctuation</span> · <span style="color:#1d4a6b">structural</span></div>
+        </div>
+      </div>
+
+      <div class="rule-panel">
+        <div class="rule-list">
+          <h3>Individual feature toggles</h3>
+          <div id="tx-rule-toggles"></div>
+        </div>
+        <div class="change-log">
+          <h3>Change log &amp; evidence</h3>
+          <ul id="tx-changes"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIMEN -->
+  <section class="block" id="specimen">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">03 / Typeface specimen</div><h2>Epstein Sans Specimen</h2></div>
+        <span class="chip">Regular · Medium · Semibold · Bold</span>
+      </div>
+      <p class="lede">A restrained editorial grotesk / humanist hybrid with a moderately generous x-height, open counters and utilitarian proportions. All four static weights are genuine interpolated masters, not duplicated outlines. Stylistic sets are shown independently below.</p>
+
+      <div class="specimen-grid">
+        <div class="specimen-card specimen-weights">
+          <div class="mono-label">Weight family</div>
+          <div><span class="wlabel">400 REGULAR</span><span style="font-weight:400">The quick brown fox jumps over the lazy dog</span></div>
+          <div><span class="wlabel">500 MEDIUM</span><span style="font-weight:500">The quick brown fox jumps over the lazy dog</span></div>
+          <div><span class="wlabel">600 SEMIBOLD</span><span style="font-weight:600">The quick brown fox jumps over the lazy dog</span></div>
+          <div><span class="wlabel">700 BOLD</span><span style="font-weight:700">The quick brown fox jumps over the lazy dog</span></div>
+        </div>
+        <div class="specimen-card">
+          <div class="mono-label">Case, numerals &amp; punctuation</div>
+          <div class="specimen-big" style="font-feature-settings:'calt' 0,'ss01' 0">ABCDEFGHIJKLM<br>OPQRSTUVWXYZ</div>
+          <div class="specimen-big" style="font-feature-settings:'calt' 0,'ss01' 0">abcdefghijklm<br>nopqrstuvwxyz</div>
+          <div style="font-size:30px; margin-top:10px; font-feature-settings:'calt' 0">0123456789 &amp; $€£¥ § © ® ± × ÷ ≠ ≤ ≥ ≈ ∞</div>
+          <div style="font-size:20px; margin-top:8px; font-feature-settings:'calt' 0">“curly quotes” ‘apostrophes’ (brackets) [boxes] — en dash – em dash …</div>
+        </div>
+      </div>
+
+      <div class="specimen-card" style="margin-top:20px">
+        <div class="mono-label">Normal vs. smart rendering — identical text</div>
+        <div class="panel-grid" style="margin-top:12px">
+          <div><div class="chip" style="margin-bottom:8px">Plain (all features off)</div><div style="font-size:20px; font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.</div></div>
+          <div><div class="chip accent" style="margin-bottom:8px">Yahoo + spelling + experimental</div><div style="font-size:20px; font-feature-settings:'calt' 1,'ss01' 1,'ss02' 1,'ss03' 1,'ss04' 1,'ss05' 1">The meeting is tomorrow, we should discuss the statements! I'm absolutely sure it's available. Monday would be better.. Don't worry.</div></div>
+        </div>
+      </div>
+
+      <div class="mono-label" style="margin:34px 0 12px">OpenType stylistic sets</div>
+      <div class="set-grid">
+        <div class="set-card"><span class="mono-label">calt · core lowercase</span><div class="sample" style="font-feature-settings:'calt' 1,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow. We should talk.</div></div>
+        <div class="set-card"><span class="mono-label">ss01 · stable profile</span><div class="sample" style="font-feature-settings:'calt' 1,'ss01' 1,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 0">The meeting is tomorrow. We should talk.</div></div>
+        <div class="set-card"><span class="mono-label">ss02 · Yahoo 2002–08</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 1,'ss03' 0,'ss04' 0,'ss05' 0">no, we should discuss this. Yes, it works.</div></div>
+        <div class="set-card"><span class="mono-label">ss03 · BlackBerry 2013–19</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 1,'ss04' 0,'ss05' 0">I'm here. Don't worry. Let's meet. It's fine.</div></div>
+        <div class="set-card"><span class="mono-label">ss04 · verified spellings</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 1,'ss05' 0">absolutely available tomorrow with little addition</div></div>
+        <div class="set-card"><span class="mono-label">ss05 · experimental</span><div class="sample" style="font-feature-settings:'calt' 0,'ss01' 0,'ss02' 0,'ss03' 0,'ss04' 0,'ss05' 1">call me.. when free, we should talk</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="block" id="research">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">04 / Evidence &amp; methodology</div><h2>Research &amp; Validation</h2></div>
+        <span class="chip">Second-stage validation authoritative</span>
+      </div>
+      <p class="lede">All figures below are loaded directly from the anonymised validation datasets — no chart uses invented data. The second-stage validation reproduced the original parser byte-identically, reproduced the held-out AUC of 0.9153, and confirmed with thread-aware grouped cross-validation an AUC of 0.912 ± 0.008 (no material inflation from thread leakage).</p>
+
+      <div class="stats-row" id="research-stats"></div>
+
+      <div class="chart-grid">
+        <div class="chart-card"><h3>Confidence tiers (24 characteristics)</h3><div id="chart-tiers"></div></div>
+        <div class="chart-card"><h3>Spelling candidate classification (378 candidates)</h3><div id="chart-spelling"></div></div>
+        <div class="chart-card"><h3>Message-level rates: EP vs correspondents</h3><div id="chart-rates"></div></div>
+        <div class="chart-card"><h3>Era divergence: Yahoo vs BlackBerry</h3><div id="chart-era"></div></div>
+      </div>
+
+      <div class="note"><strong>Important interpretation:</strong> These are surface-level aggregate descriptors of a conservatively attributed historical corpus compared against same-archive correspondents — not authorship identification for any individual message. The comparison baseline is the correspondent circle, not English at large: ellipsis use, terminal punctuation omission, sign-offs, sentence length and first-person density were <em>not</em> distinctive against that baseline and are deliberately not transformed.</div>
+
+      <div class="mono-label" style="margin:34px 0 12px">Complete validated feature table (tiers 1–5)</div>
+      <div class="scroll-x">
+        <table class="data" id="feature-table">
+          <thead><tr><th>Feature</th><th>Tier</th><th>EP rate</th><th>OC rate</th><th>RR</th><th>AUC</th><th>Era behaviour</th><th>Methodological caveat</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="mono-label" style="margin:34px 0 12px">73 verified recurring spelling deviations — category 1 only</div>
+      <p class="lede" style="margin-bottom:14px">Imported verbatim from <code>spelling_deviations.csv</code>. The 249 frequency-based false positives, 40 possible-but-insufficient entries, 11 legitimate/context-dependent tokens and 5 uncertain entries are explicitly excluded from both the font and the transformer.</p>
+      <div class="scroll-x" id="spelling-table-wrap">
+        <table class="data" id="spelling-table">
+          <thead><tr><th>Deviation</th><th>Canonical</th><th>Occurrences</th><th>Distinct texts</th><th>Years</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="mono-label" style="margin:34px 0 12px">Apostrophe-less contractions — per-form support</div>
+      <p class="lede" style="margin-bottom:14px">Corrected overall rate: 11.7% EP vs 5.5% OC (RR 2.13); Yahoo 6.7% → BlackBerry 32.6%. Individual per-form support is thin except <code>im</code>, <code>lets</code> and <code>thats</code>. Homographs <code>its</code> and <code>were</code> and ambiguous forms are protected.</p>
+      <div class="scroll-x">
+        <table class="data" id="contraction-table">
+          <thead><tr><th>Plain</th><th>Canonical</th><th>Ambiguous</th><th>EP plain / apostrophe</th><th>EP plain rate</th><th>Yahoo plain</th><th>BlackBerry plain</th><th>Implemented?</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="mono-label">05 / Provenance &amp; limits</div><h2>About &amp; Disclaimer</h2></div>
+      </div>
+      <div class="disclaimer">
+        <h3>An independent experimental typography project</h3>
+        <ul>
+          <li>This project is <strong>not affiliated with, endorsed by, or associated with</strong> Jeffrey Epstein, his estate, or any related organisation.</li>
+          <li>All generated text is <strong>synthetic</strong>. Neither the font nor the transformation engine produces, reconstructs or authenticates historical correspondence.</li>
+          <li>The research measures <strong>aggregate surface-level patterns</strong> in a conservatively attributed email corpus; it cannot establish the authorship of any individual document.</li>
+          <li>The visual typeface is an <strong>original artistic direction</strong> built on Public Sans (SIL OFL 1.1). The corpus does not establish what typeface the author used.</li>
+          <li>Some stylistic choices — especially the deterministic OpenType approximations of probabilistic habits, the experimental combined profile and the compression lexicon — are <strong>artistic approximations</strong>, not statistically inferred facts.</li>
+          <li>OpenType cannot edit underlying text, randomise substitutions, remember prior messages, inspect wrapped lines, or restructure sentences. Those behaviours live exclusively in the local companion transformer.</li>
+          <li>No original raw email archive, parsed message bodies, or private intermediate datasets are distributed. Initial research files are sanitised public versions; the validation package preserves anonymised recipient labels.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Epstein Sans · SIL Open Font License 1.1 · base outlines: Public Sans (OFL 1.1, no Reserved Font Name)</span>
+    <span>Built from <code>docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md</code></span>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve" format="2">
+  <advance width="1420"/>
+  <unicode hex="0102"/>
+  <anchor x="711" y="1446" name="uni0308"/>
+  <anchor x="711" y="1446" name="uni0307"/>
+  <anchor x="711" y="1446" name="gravecomb"/>
+  <anchor x="711" y="1446" name="acutecomb"/>
+  <anchor x="711" y="1446" name="uni030B"/>
+  <anchor x="711" y="1446" name="uni0302"/>
+  <anchor x="711" y="1446" name="uni030C"/>
+  <anchor x="711" y="1446" name="uni0306"/>
+  <anchor x="711" y="1446" name="uni030A"/>
+  <anchor x="711" y="1446" name="tildecomb"/>
+  <anchor x="711" y="1446" name="uni0304"/>
+  <anchor x="711" y="1446" name="hookabovecomb"/>
+  <anchor x="711" y="1446" name="uni030F"/>
+  <anchor x="711" y="1446" name="uni0311"/>
+  <anchor x="711" y="1446" name="uni0312"/>
+  <anchor x="711" y="0" name="dotbelowcomb"/>
+  <anchor x="711" y="0" name="uni0326"/>
+  <anchor x="711" y="0" name="uni0327"/>
+  <anchor x="1319" y="19" name="uni0328"/>
+  <anchor x="711" y="1446" name="gravecomb.narrow"/>
+  <anchor x="711" y="1446" name="acutecomb.narrow"/>
+  <anchor x="711" y="1446" name="gravecomb.viet"/>
+  <anchor x="711" y="1446" name="acutecomb.viet"/>
+  <anchor x="711" y="1446" name="uni03060301"/>
+  <anchor x="711" y="1446" name="uni03060300"/>
+  <anchor x="711" y="1446" name="uni03060309"/>
+  <anchor x="711" y="1446" name="uni03060303"/>
+  <anchor x="711" y="1446" name="uni03020301"/>
+  <anchor x="711" y="1446" name="uni03020300"/>
+  <anchor x="711" y="1446" name="uni03020309"/>
+  <anchor x="711" y="1446" name="uni03020303"/>
+  <outline>
+    <contour>
+      <point x="82.5" y="0" type="line"/>
+      <point x="605.65625" y="1446" type="line"/>
+      <point x="815.3125" y="1446" type="line"/>
+      <point x="1337.8125" y="0" type="line"/>
+      <point x="1149.375" y="0" type="line"/>
+      <point x="1006.78125" y="395.5" type="line"/>
+      <point x="414.28125" y="395.5" type="line"/>
+      <point x="271" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="462.8125" y="566.0625" type="line"/>
+      <point x="956.1875" y="566.0625" type="line"/>
+      <point x="709.84375" y="1264.96875" type="line"/>
+    </contour>
+    <contour>
+      <point x="708.53125" y="1564.71875" type="curve" smooth="yes"/>
+      <point x="659.65625" y="1564.71875"/>
+      <point x="614.171875" y="1572.9791666666667"/>
+      <point x="572.078125" y="1589.5" type="curve" smooth="yes"/>
+      <point x="529.984375" y="1606.0208333333333"/>
+      <point x="494.5260416666667" y="1630.421875"/>
+      <point x="465.703125" y="1662.703125" type="curve" smooth="yes"/>
+      <point x="436.8802083333333" y="1694.984375"/>
+      <point x="417.3333333333333" y="1734.4895833333333"/>
+      <point x="407.0625" y="1781.21875" type="curve"/>
+      <point x="541.25" y="1781.21875" type="line"/>
+      <point x="552.3333333333334" y="1749.40625"/>
+      <point x="572.421875" y="1723.3229166666667"/>
+      <point x="601.515625" y="1702.96875" type="curve" smooth="yes"/>
+      <point x="630.609375" y="1682.6145833333333"/>
+      <point x="666.28125" y="1672.4375"/>
+      <point x="708.53125" y="1672.4375" type="curve" smooth="yes"/>
+      <point x="750.5520833333334" y="1672.4375"/>
+      <point x="786.7135416666666" y="1682.6145833333333"/>
+      <point x="817.015625" y="1702.96875" type="curve" smooth="yes"/>
+      <point x="847.3177083333334" y="1723.3229166666667"/>
+      <point x="868.34375" y="1749.40625"/>
+      <point x="880.09375" y="1781.21875" type="curve"/>
+      <point x="1013.28125" y="1781.21875" type="line"/>
+      <point x="1003.2395833333334" y="1735.8020833333333"/>
+      <point x="983.96875" y="1696.953125"/>
+      <point x="955.46875" y="1664.671875" type="curve" smooth="yes"/>
+      <point x="926.96875" y="1632.390625"/>
+      <point x="891.5625" y="1607.6614583333333"/>
+      <point x="849.25" y="1590.484375" type="curve" smooth="yes"/>
+      <point x="806.9375" y="1573.3072916666667"/>
+      <point x="760.03125" y="1564.71875"/>
+    </contour>
+  </outline>
+</glyph>

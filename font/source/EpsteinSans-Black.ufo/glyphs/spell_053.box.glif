@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spell_053.box" format="2">
+  <advance width="882"/>
+  <outline>
+    <contour>
+      <point x="606" y="-16" type="curve" smooth="yes"/>
+      <point x="497.33333333333337" y="-16.0"/>
+      <point x="413.5" y="-2.5"/>
+      <point x="354.5" y="24.5" type="curve" smooth="yes"/>
+      <point x="295.5" y="51.5"/>
+      <point x="254.66666666666666" y="87.66666666666667"/>
+      <point x="232.0" y="133.0" type="curve" smooth="yes"/>
+      <point x="209.33333333333334" y="178.33333333333331"/>
+      <point x="198.0" y="228.66666666666669"/>
+      <point x="198" y="284" type="curve" smooth="yes"/>
+      <point x="198" y="770" type="line"/>
+      <point x="30" y="770" type="line"/>
+      <point x="30" y="1034" type="line"/>
+      <point x="212" y="1034" type="line"/>
+      <point x="312" y="1356" type="line"/>
+      <point x="586" y="1356" type="line"/>
+      <point x="586" y="1036" type="line"/>
+      <point x="812" y="1036" type="line"/>
+      <point x="812" y="770" type="line"/>
+      <point x="586" y="770" type="line"/>
+      <point x="588" y="302" type="line" smooth="yes"/>
+      <point x="588.0" y="286.6666666666667"/>
+      <point x="590.8333333333334" y="275.0"/>
+      <point x="596.5" y="267.0" type="curve" smooth="yes"/>
+      <point x="602.1666666666666" y="259.0"/>
+      <point x="609.6666666666666" y="253.5"/>
+      <point x="619.0" y="250.5" type="curve" smooth="yes"/>
+      <point x="628.3333333333334" y="247.5"/>
+      <point x="638.6666666666666" y="246.0"/>
+      <point x="650" y="246" type="curve" smooth="yes"/>
+      <point x="812" y="246" type="line"/>
+      <point x="812" y="16" type="line"/>
+      <point x="798.0" y="9.333333333333334"/>
+      <point x="775.6666666666666" y="2.333333333333333"/>
+      <point x="745.0" y="-5.0" type="curve" smooth="yes"/>
+      <point x="714.3333333333334" y="-12.333333333333332"/>
+      <point x="668.0" y="-16.0"/>
+    </contour>
+  </outline>
+</glyph>

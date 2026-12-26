@@ -1,0 +1,4072 @@
+{
+  "source": "docs/research/validation/datasets/spelling_deviations.csv",
+  "source_assessment": "docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md",
+  "generated_utc": "2026-12-26T11:33:32+00:00",
+  "category_counts": {
+    "1_verified_recurring_deviation": 73,
+    "2_possible_but_insufficient": 40,
+    "3_legitimate_or_context_dependent": 11,
+    "4_false_positive": 249,
+    "5_uncertain": 5,
+    "total_candidates": 378
+  },
+  "notes": [
+    "Only category 1 (verified_recurring_deviation) entries are implemented.",
+    "Categories 2-5 are explicitly excluded; see exclusions.json.",
+    "Individual tokens are weak evidence; the inventory as a distribution is the signal.",
+    "Verified deviations persist across both eras and are typed errors, not export artifacts."
+  ],
+  "canonical_to_deviations": {
+    "absolutely": [
+      {
+        "token": "absolutly",
+        "intended_raw": "absolutely",
+        "canonical": "absolutely",
+        "ep_occurrences": 5,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "according": [
+      {
+        "token": "acording",
+        "intended_raw": "according",
+        "canonical": "according",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "addition": [
+      {
+        "token": "addtion",
+        "intended_raw": "addition",
+        "canonical": "addition",
+        "ep_occurrences": 4,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2,
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "approached": [
+      {
+        "token": "appraochd",
+        "intended_raw": "approached",
+        "canonical": "approached",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "attorney": [
+      {
+        "token": "attorny",
+        "intended_raw": "attorney",
+        "canonical": "attorney",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2006": 1,
+          "2002": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "available": [
+      {
+        "token": "availble",
+        "intended_raw": "available",
+        "canonical": "available",
+        "ep_occurrences": 5,
+        "raw_messages": 5,
+        "distinct_texts": 5,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2014": 1,
+          "2013": 2,
+          "2007": 1,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 3,
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 5 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "background": [
+      {
+        "token": "backround",
+        "intended_raw": "background",
+        "canonical": "background",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2002": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "believe": [
+      {
+        "token": "bellieve",
+        "intended_raw": "believe",
+        "canonical": "believe",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "better": [
+      {
+        "token": "bettter",
+        "intended_raw": "better",
+        "canonical": "better",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "business": [
+      {
+        "token": "businesss",
+        "intended_raw": "business",
+        "canonical": "business",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "caribbean": [
+      {
+        "token": "caribean",
+        "intended_raw": "caribbean",
+        "canonical": "caribbean",
+        "ep_occurrences": 9,
+        "raw_messages": 9,
+        "distinct_texts": 9,
+        "oc_occurrences": 2,
+        "ep_years": {
+          "2015": 2,
+          "2013": 1,
+          "2008": 1,
+          "2006": 3,
+          "2005": 2
+        },
+        "ep_accounts": {
+          "jeevacation": 3,
+          "jeeproject": 6
+        },
+        "rationale": "verified recurring: 9 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "caribeean",
+        "intended_raw": "caribbean",
+        "canonical": "caribbean",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 1,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "columns": [
+      {
+        "token": "colums",
+        "intended_raw": "columns",
+        "canonical": "columns",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2010": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "commission": [
+      {
+        "token": "commision",
+        "intended_raw": "commission",
+        "canonical": "commission",
+        "ep_occurrences": 5,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 4
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "comission",
+        "intended_raw": "commission",
+        "canonical": "commission",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "comparison": [
+      {
+        "token": "comparision",
+        "intended_raw": "comparison",
+        "canonical": "comparison",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "confirm": [
+      {
+        "token": "confrim",
+        "intended_raw": "confirm",
+        "canonical": "confirm",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "consistent": [
+      {
+        "token": "consistant",
+        "intended_raw": "consistent",
+        "canonical": "consistent",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "construction": [
+      {
+        "token": "contruction",
+        "intended_raw": "construction",
+        "canonical": "construction",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "credibility": [
+      {
+        "token": "credibilty",
+        "intended_raw": "credibility",
+        "canonical": "credibility",
+        "ep_occurrences": 3,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "damage": [
+      {
+        "token": "damamge",
+        "intended_raw": "damage",
+        "canonical": "damage",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "enough": [
+      {
+        "token": "enought",
+        "intended_raw": "enough",
+        "canonical": "enough",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "exercise": [
+      {
+        "token": "excercise",
+        "intended_raw": "exercise",
+        "canonical": "exercise",
+        "ep_occurrences": 6,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "exercises": [
+      {
+        "token": "excercises",
+        "intended_raw": "exercises",
+        "canonical": "exercises",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 1,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "finish": [
+      {
+        "token": "finsh",
+        "intended_raw": "finish",
+        "canonical": "finish",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "friends": [
+      {
+        "token": "frineds",
+        "intended_raw": "friends",
+        "canonical": "friends",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "friendship": [
+      {
+        "token": "freindship",
+        "intended_raw": "friendship",
+        "canonical": "friendship",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "grand": [
+      {
+        "token": "grad",
+        "intended_raw": "grand ('grad jury')",
+        "canonical": "grand",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "great": [
+      {
+        "token": "gret",
+        "intended_raw": "great",
+        "canonical": "great",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "however": [
+      {
+        "token": "howeverm",
+        "intended_raw": "however",
+        "canonical": "however",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "immediately": [
+      {
+        "token": "immediatly",
+        "intended_raw": "immediately",
+        "canonical": "immediately",
+        "ep_occurrences": 8,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "inaccurate": [
+      {
+        "token": "innacurate",
+        "intended_raw": "inaccurate",
+        "canonical": "inaccurate",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "interest": [
+      {
+        "token": "interst",
+        "intended_raw": "interest",
+        "canonical": "interest",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "investigating": [
+      {
+        "token": "investigatin",
+        "intended_raw": "investigating",
+        "canonical": "investigating",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "it possible": [
+      {
+        "token": "itpossible",
+        "intended_raw": "it possible (space deletion)",
+        "canonical": "it possible",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "knowledge": [
+      {
+        "token": "knowldge",
+        "intended_raw": "knowledge",
+        "canonical": "knowledge",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "little": [
+      {
+        "token": "litle",
+        "intended_raw": "little",
+        "canonical": "little",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "local": [
+      {
+        "token": "locak",
+        "intended_raw": "local",
+        "canonical": "local",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2019": 2,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 2,
+          "jeeproject": 1
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "minister": [
+      {
+        "token": "mininster",
+        "intended_raw": "minister",
+        "canonical": "minister",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2015": 2
+        },
+        "ep_accounts": {
+          "jeevacation": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "obviously": [
+      {
+        "token": "obvioulsy",
+        "intended_raw": "obviously",
+        "canonical": "obviously",
+        "ep_occurrences": 7,
+        "raw_messages": 4,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 4
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "part": [
+      {
+        "token": "aprt",
+        "intended_raw": "part",
+        "canonical": "part",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "personal": [
+      {
+        "token": "persoal",
+        "intended_raw": "personal",
+        "canonical": "personal",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "please": [
+      {
+        "token": "pleae",
+        "intended_raw": "please",
+        "canonical": "please",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "possession": [
+      {
+        "token": "posession",
+        "intended_raw": "possession",
+        "canonical": "possession",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "possessions": [
+      {
+        "token": "posesions",
+        "intended_raw": "possessions",
+        "canonical": "possessions",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "previously": [
+      {
+        "token": "previouly",
+        "intended_raw": "previously",
+        "canonical": "previously",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "previoulsy",
+        "intended_raw": "previously",
+        "canonical": "previously",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "proceedings": [
+      {
+        "token": "proceding",
+        "intended_raw": "proceedings",
+        "canonical": "proceedings",
+        "ep_occurrences": 5,
+        "raw_messages": 4,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "prostitution": [
+      {
+        "token": "prostituion",
+        "intended_raw": "prostitution",
+        "canonical": "prostitution",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 2,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "readily": [
+      {
+        "token": "readilly",
+        "intended_raw": "readily",
+        "canonical": "readily",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2015": 2
+        },
+        "ep_accounts": {
+          "jeevacation": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "regarding": [
+      {
+        "token": "garding",
+        "intended_raw": "regarding (split 're garding')",
+        "canonical": "regarding",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "requirement": [
+      {
+        "token": "requirment",
+        "intended_raw": "requirement",
+        "canonical": "requirement",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "response": [
+      {
+        "token": "repsonse",
+        "intended_raw": "response",
+        "canonical": "response",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "ridiculous": [
+      {
+        "token": "ridicoulous",
+        "intended_raw": "ridiculous",
+        "canonical": "ridiculous",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "schedule": [
+      {
+        "token": "scheudle",
+        "intended_raw": "schedule",
+        "canonical": "schedule",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2014": 1,
+          "2013": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "sent": [
+      {
+        "token": "sned",
+        "intended_raw": "sent",
+        "canonical": "sent",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "should": [
+      {
+        "token": "shouold",
+        "intended_raw": "should",
+        "canonical": "should",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "shoulod",
+        "intended_raw": "should",
+        "canonical": "should",
+        "ep_occurrences": 3,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "shoudl",
+        "intended_raw": "should",
+        "canonical": "should",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2015": 1,
+          "2013": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "similar": [
+      {
+        "token": "simialr",
+        "intended_raw": "similar",
+        "canonical": "similar",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "statement": [
+      {
+        "token": "statment",
+        "intended_raw": "statement",
+        "canonical": "statement",
+        "ep_occurrences": 4,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "statements": [
+      {
+        "token": "statments",
+        "intended_raw": "statements",
+        "canonical": "statements",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2018": 1,
+          "2016": 1,
+          "2015": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 3
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "thanks": [
+      {
+        "token": "thnaks",
+        "intended_raw": "thanks",
+        "canonical": "thanks",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "thnks",
+        "intended_raw": "thanks",
+        "canonical": "thanks",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 1,
+          "2006": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "three": [
+      {
+        "token": "threee",
+        "intended_raw": "three",
+        "canonical": "three",
+        "ep_occurrences": 4,
+        "raw_messages": 4,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2010": 1,
+          "2006": 3
+        },
+        "ep_accounts": {
+          "jeeproject": 4
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "tomorrow": [
+      {
+        "token": "tomorw",
+        "intended_raw": "tomorrow",
+        "canonical": "tomorrow",
+        "ep_occurrences": 8,
+        "raw_messages": 8,
+        "distinct_texts": 8,
+        "oc_occurrences": 1,
+        "ep_years": {
+          "2015": 3,
+          "2014": 2,
+          "2013": 3
+        },
+        "ep_accounts": {
+          "jeevacation": 8
+        },
+        "rationale": "verified recurring: 8 distinct texts, contexts inspected, no correspondent-side occurrence"
+      },
+      {
+        "token": "tomor",
+        "intended_raw": "tomorrow",
+        "canonical": "tomorrow",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2019": 1,
+          "2015": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "visit": [
+      {
+        "token": "vist",
+        "intended_raw": "visit",
+        "canonical": "visit",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 2
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "want": [
+      {
+        "token": "wnat",
+        "intended_raw": "want",
+        "canonical": "want",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2013": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 1,
+          "jeeproject": 1
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "what": [
+      {
+        "token": "waht",
+        "intended_raw": "what",
+        "canonical": "what",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2007": 2,
+          "2005": 1
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "will": [
+      {
+        "token": "weill",
+        "intended_raw": "will",
+        "canonical": "will",
+        "ep_occurrences": 3,
+        "raw_messages": 3,
+        "distinct_texts": 3,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2008": 1,
+          "2006": 2
+        },
+        "ep_accounts": {
+          "jeeproject": 3
+        },
+        "rationale": "verified recurring: 3 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "with": [
+      {
+        "token": "wiht",
+        "intended_raw": "with",
+        "canonical": "with",
+        "ep_occurrences": 7,
+        "raw_messages": 7,
+        "distinct_texts": 7,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2015": 1,
+          "2008": 2,
+          "2007": 1,
+          "2006": 2,
+          "2002": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 1,
+          "jeeproject": 6
+        },
+        "rationale": "verified recurring: 7 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ],
+    "would": [
+      {
+        "token": "woud",
+        "intended_raw": "would",
+        "canonical": "would",
+        "ep_occurrences": 2,
+        "raw_messages": 2,
+        "distinct_texts": 2,
+        "oc_occurrences": 0,
+        "ep_years": {
+          "2015": 1,
+          "2007": 1
+        },
+        "ep_accounts": {
+          "jeevacation": 1,
+          "jeeproject": 1
+        },
+        "rationale": "verified recurring: 2 distinct texts, contexts inspected, no correspondent-side occurrence"
+      }
+    ]
+  },
+  "verified_entries": [
+    {
+      "token": "absolutly",
+      "canonical": "absolutely",
+      "intended_raw": "absolutely",
+      "ep_occurrences": 5,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3,
+        "2005": 1
+      }
+    },
+    {
+      "token": "acording",
+      "canonical": "according",
+      "intended_raw": "according",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "addtion",
+      "canonical": "addition",
+      "intended_raw": "addition",
+      "ep_occurrences": 4,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2,
+        "2006": 2
+      }
+    },
+    {
+      "token": "appraochd",
+      "canonical": "approached",
+      "intended_raw": "approached",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "aprt",
+      "canonical": "part",
+      "intended_raw": "part",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "attorny",
+      "canonical": "attorney",
+      "intended_raw": "attorney",
+      "ep_occurrences": 3,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2006": 1,
+        "2002": 1
+      }
+    },
+    {
+      "token": "availble",
+      "canonical": "available",
+      "intended_raw": "available",
+      "ep_occurrences": 5,
+      "distinct_texts": 5,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2014": 1,
+        "2013": 2,
+        "2007": 1,
+        "2005": 1
+      }
+    },
+    {
+      "token": "backround",
+      "canonical": "background",
+      "intended_raw": "background",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2002": 1
+      }
+    },
+    {
+      "token": "bellieve",
+      "canonical": "believe",
+      "intended_raw": "believe",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2
+      }
+    },
+    {
+      "token": "bettter",
+      "canonical": "better",
+      "intended_raw": "better",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "businesss",
+      "canonical": "business",
+      "intended_raw": "business",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "caribean",
+      "canonical": "caribbean",
+      "intended_raw": "caribbean",
+      "ep_occurrences": 9,
+      "distinct_texts": 9,
+      "oc_occurrences": 2,
+      "ep_years": {
+        "2015": 2,
+        "2013": 1,
+        "2008": 1,
+        "2006": 3,
+        "2005": 2
+      }
+    },
+    {
+      "token": "caribeean",
+      "canonical": "caribbean",
+      "intended_raw": "caribbean",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 1,
+        "2005": 1
+      }
+    },
+    {
+      "token": "colums",
+      "canonical": "columns",
+      "intended_raw": "columns",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2010": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "comission",
+      "canonical": "commission",
+      "intended_raw": "commission",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2005": 1
+      }
+    },
+    {
+      "token": "commision",
+      "canonical": "commission",
+      "intended_raw": "commission",
+      "ep_occurrences": 5,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 4
+      }
+    },
+    {
+      "token": "comparision",
+      "canonical": "comparison",
+      "intended_raw": "comparison",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "confrim",
+      "canonical": "confirm",
+      "intended_raw": "confirm",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "consistant",
+      "canonical": "consistent",
+      "intended_raw": "consistent",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "contruction",
+      "canonical": "construction",
+      "intended_raw": "construction",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "credibilty",
+      "canonical": "credibility",
+      "intended_raw": "credibility",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "damamge",
+      "canonical": "damage",
+      "intended_raw": "damage",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "enought",
+      "canonical": "enough",
+      "intended_raw": "enough",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "excercise",
+      "canonical": "exercise",
+      "intended_raw": "exercise",
+      "ep_occurrences": 6,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 3
+      }
+    },
+    {
+      "token": "excercises",
+      "canonical": "exercises",
+      "intended_raw": "exercises",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 1,
+        "2005": 1
+      }
+    },
+    {
+      "token": "finsh",
+      "canonical": "finish",
+      "intended_raw": "finish",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "freindship",
+      "canonical": "friendship",
+      "intended_raw": "friendship",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "frineds",
+      "canonical": "friends",
+      "intended_raw": "friends",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "garding",
+      "canonical": "regarding",
+      "intended_raw": "regarding (split 're garding')",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "grad",
+      "canonical": "grand",
+      "intended_raw": "grand ('grad jury')",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "gret",
+      "canonical": "great",
+      "intended_raw": "great",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2
+      }
+    },
+    {
+      "token": "howeverm",
+      "canonical": "however",
+      "intended_raw": "however",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 2
+      }
+    },
+    {
+      "token": "immediatly",
+      "canonical": "immediately",
+      "intended_raw": "immediately",
+      "ep_occurrences": 8,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 3
+      }
+    },
+    {
+      "token": "innacurate",
+      "canonical": "inaccurate",
+      "intended_raw": "inaccurate",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "interst",
+      "canonical": "interest",
+      "intended_raw": "interest",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "investigatin",
+      "canonical": "investigating",
+      "intended_raw": "investigating",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "itpossible",
+      "canonical": "it possible",
+      "intended_raw": "it possible (space deletion)",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "knowldge",
+      "canonical": "knowledge",
+      "intended_raw": "knowledge",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "litle",
+      "canonical": "little",
+      "intended_raw": "little",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 2
+      }
+    },
+    {
+      "token": "locak",
+      "canonical": "local",
+      "intended_raw": "local",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2019": 2,
+        "2007": 1
+      }
+    },
+    {
+      "token": "mininster",
+      "canonical": "minister",
+      "intended_raw": "minister",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2015": 2
+      }
+    },
+    {
+      "token": "obvioulsy",
+      "canonical": "obviously",
+      "intended_raw": "obviously",
+      "ep_occurrences": 7,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 4
+      }
+    },
+    {
+      "token": "persoal",
+      "canonical": "personal",
+      "intended_raw": "personal",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "pleae",
+      "canonical": "please",
+      "intended_raw": "please",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2
+      }
+    },
+    {
+      "token": "posesions",
+      "canonical": "possessions",
+      "intended_raw": "possessions",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "posession",
+      "canonical": "possession",
+      "intended_raw": "possession",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "previoulsy",
+      "canonical": "previously",
+      "intended_raw": "previously",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "previouly",
+      "canonical": "previously",
+      "intended_raw": "previously",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "proceding",
+      "canonical": "proceedings",
+      "intended_raw": "proceedings",
+      "ep_occurrences": 5,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 3
+      }
+    },
+    {
+      "token": "prostituion",
+      "canonical": "prostitution",
+      "intended_raw": "prostitution",
+      "ep_occurrences": 3,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 2,
+        "2007": 1
+      }
+    },
+    {
+      "token": "readilly",
+      "canonical": "readily",
+      "intended_raw": "readily",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2015": 2
+      }
+    },
+    {
+      "token": "repsonse",
+      "canonical": "response",
+      "intended_raw": "response",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "requirment",
+      "canonical": "requirement",
+      "intended_raw": "requirement",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "ridicoulous",
+      "canonical": "ridiculous",
+      "intended_raw": "ridiculous",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "scheudle",
+      "canonical": "schedule",
+      "intended_raw": "schedule",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2014": 1,
+        "2013": 1
+      }
+    },
+    {
+      "token": "shoudl",
+      "canonical": "should",
+      "intended_raw": "should",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2015": 1,
+        "2013": 1
+      }
+    },
+    {
+      "token": "shoulod",
+      "canonical": "should",
+      "intended_raw": "should",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 2
+      }
+    },
+    {
+      "token": "shouold",
+      "canonical": "should",
+      "intended_raw": "should",
+      "ep_occurrences": 3,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "simialr",
+      "canonical": "similar",
+      "intended_raw": "similar",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2
+      }
+    },
+    {
+      "token": "sned",
+      "canonical": "sent",
+      "intended_raw": "sent",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "statment",
+      "canonical": "statement",
+      "intended_raw": "statement",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2006": 3
+      }
+    },
+    {
+      "token": "statments",
+      "canonical": "statements",
+      "intended_raw": "statements",
+      "ep_occurrences": 3,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2018": 1,
+        "2016": 1,
+        "2015": 1
+      }
+    },
+    {
+      "token": "thnaks",
+      "canonical": "thanks",
+      "intended_raw": "thanks",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "thnks",
+      "canonical": "thanks",
+      "intended_raw": "thanks",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 1,
+        "2006": 1
+      }
+    },
+    {
+      "token": "threee",
+      "canonical": "three",
+      "intended_raw": "three",
+      "ep_occurrences": 4,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2010": 1,
+        "2006": 3
+      }
+    },
+    {
+      "token": "tomor",
+      "canonical": "tomorrow",
+      "intended_raw": "tomorrow",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2019": 1,
+        "2015": 1
+      }
+    },
+    {
+      "token": "tomorw",
+      "canonical": "tomorrow",
+      "intended_raw": "tomorrow",
+      "ep_occurrences": 8,
+      "distinct_texts": 8,
+      "oc_occurrences": 1,
+      "ep_years": {
+        "2015": 3,
+        "2014": 2,
+        "2013": 3
+      }
+    },
+    {
+      "token": "vist",
+      "canonical": "visit",
+      "intended_raw": "visit",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "waht",
+      "canonical": "what",
+      "intended_raw": "what",
+      "ep_occurrences": 3,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2007": 2,
+        "2005": 1
+      }
+    },
+    {
+      "token": "weill",
+      "canonical": "will",
+      "intended_raw": "will",
+      "ep_occurrences": 3,
+      "distinct_texts": 3,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2008": 1,
+        "2006": 2
+      }
+    },
+    {
+      "token": "wiht",
+      "canonical": "with",
+      "intended_raw": "with",
+      "ep_occurrences": 7,
+      "distinct_texts": 7,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2015": 1,
+        "2008": 2,
+        "2007": 1,
+        "2006": 2,
+        "2002": 1
+      }
+    },
+    {
+      "token": "wnat",
+      "canonical": "want",
+      "intended_raw": "want",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2013": 1,
+        "2007": 1
+      }
+    },
+    {
+      "token": "woud",
+      "canonical": "would",
+      "intended_raw": "would",
+      "ep_occurrences": 2,
+      "distinct_texts": 2,
+      "oc_occurrences": 0,
+      "ep_years": {
+        "2015": 1,
+        "2007": 1
+      }
+    }
+  ],
+  "excluded_entries": [
+    {
+      "token": "abigails",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "possessive 'Abigail's' with dropped apostrophe; the name itself is spelled correctly"
+    },
+    {
+      "token": "abilty",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "3 occurrences in one text duplicated twice"
+    },
+    {
+      "token": "accountung",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "adamant",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "addiction",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "addresss",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "admits",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "admitting",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "alleges",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "allessi",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ally",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ammerlin",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "proper-name variant of the pilot's name; 2 texts, weak evidence"
+    },
+    {
+      "token": "amping",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "andd",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "andrews",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "proper-name variant ('Prince Andrews' for Prince Andrew); recurring across 2 texts but proper names are weak evidence"
+    },
+    {
+      "token": "appropriately",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "arabia",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "armed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ashamed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "assad",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "assited",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "avail",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "bach",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "baggins",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "bankrupty",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only 1 distinct underlying text (near-duplicate copies inflate the raw message count); insufficient support"
+    },
+    {
+      "token": "barnaby",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "betsy",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "biden",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "bilbo",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "blink",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "blurb",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "boast",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "bofc",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "quoted email-header address remnant, not authored prose"
+    },
+    {
+      "token": "bogus",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "boies",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "bough",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only 1 distinct underlying text (near-duplicate copies inflate the raw message count); insufficient support"
+    },
+    {
+      "token": "bounce",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "boyfrend",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "bradk",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "brads",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "bragging",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "btween",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "burger",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "bury",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "calif",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "telegraphic clipping of California (used in itinerary shorthand)"
+    },
+    {
+      "token": "callme",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "cant",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "contraction of can't (orthographic, handled in the contraction analysis)"
+    },
+    {
+      "token": "captial",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "carlyn",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "cartoon",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "cautious",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "celebrity",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "centric",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "centrist",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "certainty",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "cherish",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "chet",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "cirumstances",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "climbed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "clocks",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "closest",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "coercing",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "colbert",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "collective",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "colon",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "comely",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "complained",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "concede",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "confiremed",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "conflicted",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "consisted",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "convincing",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "corrects",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "couldn",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "apostrophe mangling in quoted text ('couldn't' exported as 'couldn t'); artifact of the export, not authored spelling"
+    },
+    {
+      "token": "covert",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "crowded",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "custody",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "dawn",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "defiantly",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "'defiantly refused' is contextually correct usage of a real word"
+    },
+    {
+      "token": "denial",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "dennet",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "denying",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "destroys",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "detecive",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "deutsch",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "dies",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "dilated",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "disagree",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "discontent",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "disguised",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "dismay",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "divisive",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "docl",
+      "category": 5,
+      "category_label": "uncertain",
+      "rationale": "intended word unclear (proposal/renovation context); single distinct text only; cannot be classified"
+    },
+    {
+      "token": "doomed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "effecting",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "'effecting' is a correctly spelled word (affect/effect usage confusion, not a spelling deviation)"
+    },
+    {
+      "token": "elections",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "electrrical",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "3 occurrences all in one duplicated text"
+    },
+    {
+      "token": "eventual",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "examine",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "excitedly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "fake",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "falsely",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "familial",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "families",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "faux",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "fears",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "felon",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "fewick",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "financier",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "finesse",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "firstly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "funky",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "gellman",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "generously",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "geneve",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "French spelling of Geneva (breakfast context with a French speaker); context-appropriate alternative, not a pure misspelling"
+    },
+    {
+      "token": "gilrs",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "girlfiedn",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "goin",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "informal clipping of going (email register, not a typo)"
+    },
+    {
+      "token": "gosman",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "graydon",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "greene",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "gtro",
+      "category": 5,
+      "category_label": "uncertain",
+      "rationale": "occurs inside a garbled list; unclear"
+    },
+    {
+      "token": "guermante",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "guiding",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "guilt",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hackel",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "halls",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hamad",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hans",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "headline",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hesitant",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hint",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "hostess",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ignores",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "improperly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "indict",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "indicted",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "influx",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "informative",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "inherent",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "initally",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "6 occurrences, one distinct text"
+    },
+    {
+      "token": "innocence",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "intact",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "inventions",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "invioces",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "israelis",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "janusch",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "jelnik",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "jenny",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "joslin",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "jpost",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "juries",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "jurys",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "justifiy",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "kerry",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "kicking",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "kissing",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "leahy",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "leaked",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "leap",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "lefky",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "legislatvie",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "legs",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "liar",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "liberal",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "likened",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "limiting",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "lion",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "lipd",
+      "category": 5,
+      "category_label": "uncertain",
+      "rationale": "occurs inside a garbled name/medication list; unclear"
+    },
+    {
+      "token": "loen",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "loses",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "macguire",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "mandy",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "mapp",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "margie",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "marginal",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "martins",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "meanings",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "molyneaux",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "mongolia",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "morn",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "telegraphic clipping of morning (itinerary shorthand)"
+    },
+    {
+      "token": "morons",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "motivatin",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "mouse",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "multiplie",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "muppet",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "mystery",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "nells",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "nuclear",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "nytimes",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "obliged",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "obviousy",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "same family as obvioulsy; one distinct text"
+    },
+    {
+      "token": "oddly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "offenders",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "omission",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "overpaid",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "parlor",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "participant",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pedantic",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pesner",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "phain",
+      "category": 5,
+      "category_label": "uncertain",
+      "rationale": "likely a person's name ('tell john phain'); name spelling, not a common-word deviation"
+    },
+    {
+      "token": "phrase",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pimped",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pimping",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "plam",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "pleaded",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "plotz",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "plush",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "poistion",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "practices",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "preparers",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "prides",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "probation",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "professionally",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "prosecuted",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "prosecuting",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "prosecutorial",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "prostittion",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "variant in the prostitution family; one distinct text"
+    },
+    {
+      "token": "proved",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "publisher",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pulls",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "pulty",
+      "category": 5,
+      "category_label": "uncertain",
+      "rationale": "possible proper name ('pulty the developer'); unclear"
+    },
+    {
+      "token": "punish",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "quietly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "rapid",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "readily",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "reallize",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "rebut",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "recareys",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "receieved",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "recieving",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "reciting",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "reform",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "rehab",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "relies",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "rely",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "reminds",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "rendition",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "responsiblity",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "retunred",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "rising",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "roofs",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "roots",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "rope",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "saga",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "saige",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "scathing",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "screwing",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "sequel",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "settles",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "severe",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "severely",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "shocks",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "shove",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "sifting",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "significance",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "sinks",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "situate",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "slavery",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "slaves",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "sleaze",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "solemn",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "solication",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "variant in the solicitation family; one distinct text"
+    },
+    {
+      "token": "solitciation",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "variant in the solicitation family; one distinct text"
+    },
+    {
+      "token": "stake",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "stalking",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "stark",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "startups",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "stateements",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "variant of the statement family; one distinct text"
+    },
+    {
+      "token": "strap",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "stresss",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "strippers",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "succesful",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "suggestive",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "summed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "sums",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "suppossed",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "supreme",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "surveilled",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "takers",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "tampa",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "taught",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "termed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "thinly",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "threaten",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ties",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "touts",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "tumor",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "turning",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "unaware",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "unheard",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "ususally",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "only one distinct underlying text after near-duplicate collapse; insufficient support"
+    },
+    {
+      "token": "visitor",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "voices",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "voters",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "waheed",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "watched",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "watering",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun (default); frequency-based discovery false positive"
+    },
+    {
+      "token": "weaker",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "wedge",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "windbag",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "woth",
+      "category": 2,
+      "category_label": "possible_but_insufficient",
+      "rationale": "3 occurrences, all one text"
+    },
+    {
+      "token": "yoga",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "youngest",
+      "category": 4,
+      "category_label": "false_positive",
+      "rationale": "legitimate English word or proper noun; frequency-based discovery false positive"
+    },
+    {
+      "token": "youve",
+      "category": 3,
+      "category_label": "legitimate_or_context_dependent",
+      "rationale": "contraction you've without apostrophe"
+    }
+  ]
+}

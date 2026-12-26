@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03020309" format="2">
+  <anchor x="0" y="0" name="_uni03020309"/>
+  <outline>
+    <contour>
+      <point x="9.5625" y="1155" type="line"/>
+      <point x="260.625" y="1379.71875" type="line"/>
+      <point x="393.375" y="1379.71875" type="line"/>
+      <point x="639.0625" y="1155" type="line"/>
+      <point x="464.75" y="1155" type="line"/>
+      <point x="325" y="1284.96875" type="line"/>
+      <point x="173.8125" y="1155" type="line"/>
+    </contour>
+    <contour>
+      <point x="557.5" y="1329.71875" type="curve"/>
+      <point x="503.0625" y="1413.78125" type="line"/>
+      <point x="531.875" y="1432.1770833333333"/>
+      <point x="552.078125" y="1453.5104166666667"/>
+      <point x="563.671875" y="1477.78125" type="curve" smooth="yes"/>
+      <point x="575.265625" y="1502.0520833333333"/>
+      <point x="574.0625" y="1525.3020833333333"/>
+      <point x="560.0625" y="1547.53125" type="curve" smooth="yes"/>
+      <point x="546.7708333333334" y="1569.46875"/>
+      <point x="526.046875" y="1580.2395833333333"/>
+      <point x="497.890625" y="1579.84375" type="curve" smooth="yes"/>
+      <point x="469.734375" y="1579.4479166666667"/>
+      <point x="442.1458333333333" y="1570.28125"/>
+      <point x="415.125" y="1552.34375" type="curve"/>
+      <point x="360.6875" y="1636.34375" type="line"/>
+      <point x="417.2708333333333" y="1672.65625"/>
+      <point x="472.375" y="1687.2760416666667"/>
+      <point x="526.0" y="1680.203125" type="curve" smooth="yes"/>
+      <point x="579.625" y="1673.1302083333333"/>
+      <point x="620.1458333333334" y="1648.40625"/>
+      <point x="647.5625" y="1606.03125" type="curve" smooth="yes"/>
+      <point x="680.7708333333334" y="1555.6145833333333"/>
+      <point x="688.9583333333334" y="1505.9895833333333"/>
+      <point x="672.125" y="1457.15625" type="curve" smooth="yes"/>
+      <point x="655.2916666666666" y="1408.3229166666667"/>
+      <point x="617.0833333333334" y="1365.84375"/>
+    </contour>
+  </outline>
+</glyph>

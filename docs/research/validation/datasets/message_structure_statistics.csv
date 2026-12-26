@@ -1,0 +1,40 @@
+measure,epstein,comparison,detail
+chars_mean,241.2128712871287,566.11592039801,
+chars_p10,11.0,40.0,
+chars_p25,22.0,110.0,
+chars_median,49.0,254.0,
+chars_p75,118.0,610.25,
+chars_p90,296.9000000000001,1417.1999999999998,
+chars_p95,618.8999999999996,2109.0499999999997,
+chars_p99,4399.799999999981,4200.439999999999,
+chars_share_le_20,0.23312331233123312,0.03656716417910448,
+chars_share_le_50,0.5063006300630063,0.12661691542288558,
+chars_share_le_100,0.716021602160216,0.22935323383084577,
+chars_share_ge_1500,0.028352835283528353,0.09203980099502487,
+words_median,10.0,45.0,
+words_mean,42.86588658865887,94.91940298507463,
+tokens_median,9.0,43.0,
+mw_chars_p,0.0,,rank_biserial=-0.5861194701559709
+length_auc,0.7930597350779853,,direction-agnostic
+single_rate_A,0.6395139513951396,0.17562189054726368,RR=3.641425049020483
+single_rate_B,0.6273627362736274,0.16865671641791044,RR=3.7197613566666403
+single_rate_C,0.5621062106210621,0.08656716417910448,RR=6.493295881312269
+sentence_tokens_median,9.0,10.0,
+sentence_tokens_mean,14.571518193224593,14.76848059293934,
+sentence_tokens_mw_rank_biserial,-0.028597818668064545,,p=0.00039583490866721614
+multisent_sentence_median,11.0,10.0,rb=0.05041903263593528
+decomposition_sents_per_msg,2.8694869486948695,6.376865671641791,ratio OC/EP=2.222301681679432
+decomposition_tokens_per_sent,14.571518193224593,14.76848059293934,ratio OC/EP=1.01351694429523
+verbless_original_def,0.24527452745274528,0.059203980099502486,RR=4.14287227042032
+verbless_strict,0.20747074707470747,0.04552238805970149,RR=4.557554116067345
+verbless_typology_ep,"{""question_fragment"": 31, ""noun_or_adj_phrase"": 383, ""single_word"": 126, ""standalone_response"": 5}",,
+single_word_messages,0.0576057605760576,0.006716417910447761,RR=8.576857685768577
+paired_correspondent_control,"[{""recipient"": ""R02"", ""ep_n"": 200, ""oc_n"": 562, ""ep_median"": 36.0, ""oc_median"": 625.0, ""ep_shorter"": true}, {""recipient"": ""R03"", ""ep_n"": 153, ""oc_n"": 313, ""ep_median"": 33.0, ""oc_median"": 179.0, ""ep_shorter"": true}, {""recipient"": ""R04"", ""ep_n"": 146, ""oc_n"": 274, ""ep_median"": 34.5, ""oc_median"": 522.0, ""ep_shorter"": true}, {""recipient"": ""R05"", ""ep_n"": 86, ""oc_n"": 211, ""ep_median"": 32.0, ""oc_median"": 324.0, ""ep_shorter"": true}, {""recipient"": ""R01"", ""ep_n"": 243, ""oc_n"": 25, ""ep_median"": 38.0, ""oc_median"": 134.0, ""ep_shorter"": true}, {""recipient"": ""R19"", ""ep_n"": 18, ""oc_n"": 194, ""ep_median"": 40.0, ""oc_median"": 232.0, ""ep_shorter"": true}, {""recipient"": ""R07"", ""ep_n"": 79, ""oc_n"": 105, ""ep_median"": 42.0, ""oc_median"": 187.0, ""ep_shorter"": true}, {""recipient"": ""R06"", ""ep_n"": 83, ""oc_n"": 84, ""ep_median"": 179.0, ""oc_median"": 331.5, ""ep_shorter"": true}, {""recipient"": ""R09"", ""ep_n"": 58, ""oc_n"": 104, ""ep_median"": 44.0, ""oc_median"": 416.5, ""ep_shorter"": true}, {""recipient"": ""R10"", ""ep_n"": 50, ""oc_n"": 99, ""ep_median"": 54.0, ""oc_median"": 301.0, ""ep_shorter"": true}, {""recipient"": ""R11"", ""ep_n"": 46, ""oc_n"": 75, ""ep_median"": 28.0, ""oc_median"": 115.0, ""ep_shorter"": true}, {""recipient"": ""R17"", ""ep_n"": 20, ""oc_n"": 48, ""ep_median"": 99.5, ""oc_median"": 462.0, ""ep_shorter"": true}]",,EP shorter in 18/19 pairs
+greeting_presence,0.0049504950495049506,0.12014925373134329,RR=0.041202878051780335
+greeting_in_reply_context,0.004558404558404558,0.11893386975106865,context-matched
+greeting_in_new_context,0.006423982869379015,0.23255813953488372,
+imperative_per_sentence_original,0.06148055207026349,0.03799492880826994,RR=1.618125207721976
+imperative_per_sentence_strict,0.0496,0.0289,RR=1.72; questions + ad taglines excluded
+imperative_message_presence,0.16156615661566157,0.18756218905472638,no message-level difference
+imperative_top_verbs_ep,"[[""call"", 50], [""do"", 41], [""have"", 35], [""ask"", 32], [""tell"", 28], [""get"", 25], [""send"", 17], [""take"", 15], [""check"", 15], [""let"", 14]]",,
+question_only,0.0612061206120612,0.019402985074626865,RR=3.1544692930831544

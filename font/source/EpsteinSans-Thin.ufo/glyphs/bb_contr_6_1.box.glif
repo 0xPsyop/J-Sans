@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bb_contr_6_1.box" format="2">
+  <advance width="1154"/>
+  <outline>
+    <contour>
+      <point x="220" y="0" type="line"/>
+      <point x="222" y="1446" type="line"/>
+      <point x="306" y="1446" type="line"/>
+      <point x="306" y="86" type="line"/>
+      <point x="1044" y="86" type="line"/>
+      <point x="1044" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

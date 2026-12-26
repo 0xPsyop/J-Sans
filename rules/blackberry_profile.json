@@ -1,0 +1,149 @@
+{
+  "id": "blackberry_2013_2019",
+  "title": "BlackBerry 10",
+  "subtitle": "2013–2019",
+  "source_messages": 458,
+  "source": "docs/research/validation/datasets/era_specific_statistics.csv",
+  "era_rates": {
+    "msg_initial_lowercase": {
+      "yahoo_2002_2008": 0.7998866213151927,
+      "blackberry_2013_2019": 0.5,
+      "era_stability": "era-dependent"
+    },
+    "sent_initial_lowercase_any": {
+      "yahoo_2002_2008": 0.8809523809523809,
+      "blackberry_2013_2019": 0.5895196506550219,
+      "era_stability": "era-dependent"
+    },
+    "double_comma": {
+      "yahoo_2002_2008": 0.2698412698412698,
+      "blackberry_2013_2019": 0.021834061135371178,
+      "era_stability": "era-dependent"
+    },
+    "double_period": {
+      "yahoo_2002_2008": 0.23129251700680273,
+      "blackberry_2013_2019": 0.08296943231441048,
+      "era_stability": "era-dependent"
+    },
+    "ellipsis_3": {
+      "yahoo_2002_2008": 0.15192743764172337,
+      "blackberry_2013_2019": 0.10480349344978165,
+      "era_stability": "era-dependent"
+    },
+    "ellipsis_4plus": {
+      "yahoo_2002_2008": 0.05272108843537415,
+      "blackberry_2013_2019": 0.028384279475982533,
+      "era_stability": "era-dependent"
+    },
+    "contraction_plain_msg": {
+      "yahoo_2002_2008": 0.024376417233560092,
+      "blackberry_2013_2019": 0.08951965065502183,
+      "era_stability": "era-dependent"
+    },
+    "contraction_plain_any_ambig": {
+      "yahoo_2002_2008": 0.021541950113378686,
+      "blackberry_2013_2019": 0.0851528384279476,
+      "era_stability": "era-dependent"
+    },
+    "i_lowercase_any": {
+      "yahoo_2002_2008": 0.08900226757369614,
+      "blackberry_2013_2019": 0.0851528384279476,
+      "era_stability": "stable"
+    },
+    "greeting_start": {
+      "yahoo_2002_2008": 0.00510204081632653,
+      "blackberry_2013_2019": 0.004366812227074236,
+      "era_stability": "weak drift"
+    },
+    "question_only": {
+      "yahoo_2002_2008": 0.036848072562358274,
+      "blackberry_2013_2019": 0.15502183406113537,
+      "era_stability": "era-dependent"
+    },
+    "question_sentence_any": {
+      "yahoo_2002_2008": 0.14058956916099774,
+      "blackberry_2013_2019": 0.2554585152838428,
+      "era_stability": "era-dependent"
+    },
+    "verbless_fragment": {
+      "yahoo_2002_2008": 0.24036281179138322,
+      "blackberry_2013_2019": 0.26419213973799127,
+      "era_stability": "stable"
+    },
+    "verbless_strict": {
+      "yahoo_2002_2008": 0.20408163265306123,
+      "blackberry_2013_2019": 0.2205240174672489,
+      "era_stability": "stable"
+    },
+    "imperative_any": {
+      "yahoo_2002_2008": 0.18083900226757368,
+      "blackberry_2013_2019": 0.08733624454148471,
+      "era_stability": "era-dependent"
+    },
+    "exclaim_any": {
+      "yahoo_2002_2008": 0.0844671201814059,
+      "blackberry_2013_2019": 0.021834061135371178,
+      "era_stability": "era-dependent"
+    },
+    "allcaps_any": {
+      "yahoo_2002_2008": 0.05839002267573696,
+      "blackberry_2013_2019": 0.08296943231441048,
+      "era_stability": "era-dependent(ns)"
+    },
+    "please_any": {
+      "yahoo_2002_2008": 0.0810657596371882,
+      "blackberry_2013_2019": 0.021834061135371178,
+      "era_stability": "era-dependent"
+    },
+    "space_before_comma_any": {
+      "yahoo_2002_2008": 0.21031746031746032,
+      "blackberry_2013_2019": 0.11790393013100436,
+      "era_stability": "era-dependent"
+    },
+    "no_terminal_punct": {
+      "yahoo_2002_2008": 0.7868480725623582,
+      "blackberry_2013_2019": 0.6091703056768559,
+      "era_stability": "weak drift"
+    },
+    "single_sentence": {
+      "yahoo_2002_2008": 0.6405895691609977,
+      "blackberry_2013_2019": 0.6353711790393013,
+      "era_stability": "stable"
+    },
+    "short_message_le50": {
+      "yahoo_2002_2008": 0.5079365079365079,
+      "blackberry_2013_2019": 0.5,
+      "era_stability": "stable"
+    },
+    "signoff": {
+      "yahoo_2002_2008": 0.010770975056689343,
+      "blackberry_2013_2019": 0.002183406113537118,
+      "era_stability": "era-dependent(ns)"
+    },
+    "link_in_message": {
+      "yahoo_2002_2008": 0.0873015873015873,
+      "blackberry_2013_2019": 0.021834061135371178,
+      "era_stability": "era-dependent"
+    }
+  },
+  "enabled_rule_ids": [
+    "core_lowercase_message_openings",
+    "core_lowercase_sentence_openings",
+    "struct_short_message_compression",
+    "struct_single_sentence",
+    "struct_greeting_suppression",
+    "restraint_exclamation_reduction",
+    "restraint_allcaps_reduction",
+    "ss04_verified_spelling_deviations",
+    "bb_apostropheless_contractions",
+    "bb_question_only_selection"
+  ],
+  "notes": [
+    "Message-initial lowercase 50.0%; sentence-opening lowercase (presence) 59.0%.",
+    "Apostrophe-less contractions rise to 32.6% of contraction tokens (6.7% Yahoo -> 32.6% BB; era RR 4.9).",
+    "Question-only messages 15.5% (3.7% Yahoo -> 15.5% BB).",
+    "Double commas collapse to 2.2%; double periods 8.3%; space-before-comma 11.8%.",
+    "Never apply Yahoo-era double-comma density to this profile.",
+    "Per-word contraction support is thin except im, lets and thats; homographs its/were are protected."
+  ]
+}
