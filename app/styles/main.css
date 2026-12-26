@@ -1,29 +1,29 @@
-/* Epstein Sans — editorial showcase styling.
+/* J Sans — editorial showcase styling.
    UI chrome deliberately disables smart features so labels never mutate. */
 @font-face {
-  font-family: "Epstein Sans";
-  src: url("../fonts/EpsteinSans-Regular.woff2") format("woff2");
+  font-family: "J Sans";
+  src: url("../fonts/JSans-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Epstein Sans";
-  src: url("../fonts/EpsteinSans-Medium.woff2") format("woff2");
+  font-family: "J Sans";
+  src: url("../fonts/JSans-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Epstein Sans";
-  src: url("../fonts/EpsteinSans-Semibold.woff2") format("woff2");
+  font-family: "J Sans";
+  src: url("../fonts/JSans-Semibold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Epstein Sans";
-  src: url("../fonts/EpsteinSans-Bold.woff2") format("woff2");
+  font-family: "J Sans";
+  src: url("../fonts/JSans-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -40,7 +40,7 @@
   --accent-soft: #f6e7e2;
   --blue: #2c5f7c;
   --green: #3a6b52;
-  --ui: "Epstein Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ui: "J Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 }
 
@@ -85,8 +85,9 @@ header.masthead {
   border-bottom: 1px solid var(--rule);
 }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 24px; }
-.brand { font-weight: 700; letter-spacing: -0.02em; font-size: 17px; display: flex; align-items: center; gap: 10px; }
-.brand-mark { width: 12px; height: 12px; background: var(--accent); display: inline-block; }
+  .brand { font-weight: 700; letter-spacing: -0.02em; font-size: 17px; display: flex; align-items: center; gap: 10px; }
+  .brand-mark { width: 12px; height: 12px; background: var(--accent); display: inline-block; }
+  .brand-mark-img { width: 52px; height: 30px; object-fit: contain; object-position: center; display: block; flex: 0 0 auto; }
 nav.topnav { display: flex; gap: 26px; font-size: 13px; font-weight: 500; }
 nav.topnav a { color: var(--muted); transition: color .15s; }
 nav.topnav a:hover, nav.topnav a.active { color: var(--ink); }
@@ -103,9 +104,11 @@ nav.topnav a:hover, nav.topnav a.active { color: var(--ink); }
 }
 .hero-copy { grid-area: copy; min-width: 0; }
 .hero-live { grid-area: live; min-width: 0; }
+.hero-brand { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(12px, 2vw, 24px); margin: 14px 0 22px; }
+.hero-mark { width: clamp(84px, 14vw, 150px); height: auto; max-height: 96px; object-fit: contain; object-position: left center; flex: 0 0 auto; display: block; }
 .hero h1 {
   font-size: clamp(52px, 8.4vw, 126px);
-  line-height: 0.92; letter-spacing: -0.055em; margin: 14px 0 22px;
+  line-height: 0.92; letter-spacing: -0.055em; margin: 0;
   font-weight: 700; font-feature-settings: "calt" 0, "ss01" 0;
 }
 .hero h1 .thin { display: block; font-weight: 400; letter-spacing: -0.05em; }
@@ -272,6 +275,11 @@ input[type="number"] { width: 92px; padding: 6px 8px; border: 1px solid var(--ru
 .set-card .sample { font-size: 17px; line-height: 1.35; min-height: 72px; }
 
 /* Downloads */
+.downloads-brand {
+  display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+}
+.downloads-brand img { width: 112px; height: 63px; object-fit: contain; object-position: left center; display: block; flex: 0 0 auto; }
+.downloads-brand strong { display: block; font-size: 26px; letter-spacing: -0.03em; line-height: 1.1; }
 .download-bundle {
   display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
   background: var(--surface); border: 1px solid var(--ink); border-left: 4px solid var(--accent);

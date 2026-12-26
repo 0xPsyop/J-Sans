@@ -6,9 +6,9 @@ Both formats are installable desktop font files with `fsType=0` (unrestricted em
 
 ### Windows 10/11
 
-1. Open `font/binaries/EpsteinSans-Regular.ttf` (or the desired weight/OTF).
+1. Open `font/binaries/JSans-Regular.ttf` (or the desired weight/OTF).
 2. Click **Install** (or **Install for all users**), or copy the files to `%LOCALAPPDATA%\Microsoft\Windows\Fonts` and register them via Settings → Personalization → Fonts.
-3. Select **Epstein Sans** in any application. Weight variants appear as separate faces or via the weight selector.
+3. Select **J Sans** in any application. Weight variants appear as separate faces or via the weight selector.
 
 Installation was verified in this repository's test suite using `AddFontResourceExW(FR_PRIVATE)` + GDI `CreateFontW`/`GetFontData` (`tests/font/test_installation.py`).
 
@@ -16,17 +16,17 @@ Installation was verified in this repository's test suite using `AddFontResource
 
 1. Open `font/binaries/` and double-click the desired font file(s), then click **Install Font** in Font Book.
 2. Or copy to `~/Library/Fonts` (user) or `/Library/Fonts` (system).
-3. Enable **Epstein Sans** in Font Book if it is disabled.
+3. Enable **J Sans** in Font Book if it is disabled.
 
 ### Linux
 
-1. Copy TTF/OTF files to `~/.local/share/fonts/epstein-sans/` (user) or `/usr/local/share/fonts/epstein-sans/` (system).
+1. Copy TTF/OTF files to `~/.local/share/fonts/j-sans/` (user) or `/usr/local/share/fonts/j-sans/` (system).
 2. Run `fc-cache -f -v`.
-3. Verify with `fc-list | grep -i "Epstein Sans"`.
+3. Verify with `fc-list | grep -i "J Sans"`.
 
 ### Variable font
 
-`font/binaries/EpsteinSans[wght].ttf` installs as **Epstein Sans** with a continuous `wght` axis (100–900). Applications supporting variable fonts expose a weight slider; others fall back to the default Regular (400) instance, for which the four static files are provided.
+`font/binaries/JSans[wght].ttf` installs as **J Sans** with a continuous `wght` axis (100–900). Applications supporting variable fonts expose a weight slider; others fall back to the default Regular (400) instance, for which the four static files are provided.
 
 ## Enabling the smart features in applications
 

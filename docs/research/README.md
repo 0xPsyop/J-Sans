@@ -1,6 +1,6 @@
 # Research documentation
 
-This directory mirrors the research package that informs Epstein Sans.
+This directory mirrors the research package that informs J Sans.
 
 ## Start here
 

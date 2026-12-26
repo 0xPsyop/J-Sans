@@ -1,10 +1,10 @@
-# EPSTEIN SANS
+# J Sans
 
-**A corpus-derived smart sans-serif typeface and experimental linguistic transformation system.**
+*An experimental typeface derived from stylometric analysis of the Epstein email corpus.*
 
-Epstein Sans is a complete, installable OpenType sans-serif family (Regular, Medium, Semibold, Bold + variable `wght`) whose OpenType substitutions and companion local text transformer are derived from an independently validated stylometric study of 2,222 conservatively attributed historical emails (2002–2019), compared against 4,020 same-archive correspondent messages.
+J Sans is a complete, installable OpenType sans-serif family (Regular, Medium, Semibold, Bold + variable `wght`) whose OpenType substitutions and companion local text transformer are derived from an independently validated stylometric study of 2,222 conservatively attributed historical emails (2002–2019), compared against 4,020 same-archive correspondent messages.
 
-> **Independent experimental project.** Not affiliated with, endorsed by, or associated with Jeffrey Epstein, his estate, or any related organisation. All output is synthetic. The research describes aggregate surface-level patterns only and does not establish the authorship of any individual message. The typeface design is an original artistic direction; the corpus does not establish what typeface the author used.
+> **Independent experimental project.** Not affiliated with, endorsed by, or associated with Jeffrey Epstein, his estate, any related organisation, Jmail, or the J-Suite team. J Sans is an independent experimental project inspired by the J-Suite naming and visual language. All output is synthetic. The research describes aggregate surface-level patterns only and does not establish the authorship of any individual message. The typeface design is an original artistic direction; the corpus does not establish what typeface the author used.
 
 ---
 
@@ -16,11 +16,11 @@ Install any of the following from `font/binaries/`:
 
 | Family | TTF | OTF | WOFF2 |
 |---|---|---|---|
-| Epstein Sans Regular (400) | `EpsteinSans-Regular.ttf` | `EpsteinSans-Regular.otf` | `EpsteinSans-Regular.woff2` |
-| Epstein Sans Medium (500) | `EpsteinSans-Medium.ttf` | `EpsteinSans-Medium.otf` | `EpsteinSans-Medium.woff2` |
-| Epstein Sans Semibold (600) | `EpsteinSans-Semibold.ttf` | `EpsteinSans-Semibold.otf` | `EpsteinSans-Semibold.woff2` |
-| Epstein Sans Bold (700) | `EpsteinSans-Bold.ttf` | `EpsteinSans-Bold.otf` | `EpsteinSans-Bold.woff2` |
-| Variable (100–900) | `EpsteinSans[wght].ttf` | — | — |
+| J Sans Regular (400) | `JSans-Regular.ttf` | `JSans-Regular.otf` | `JSans-Regular.woff2` |
+| J Sans Medium (500) | `JSans-Medium.ttf` | `JSans-Medium.otf` | `JSans-Medium.woff2` |
+| J Sans Semibold (600) | `JSans-Semibold.ttf` | `JSans-Semibold.otf` | `JSans-Semibold.woff2` |
+| J Sans Bold (700) | `JSans-Bold.ttf` | `JSans-Bold.otf` | `JSans-Bold.woff2` |
+| Variable (100–900) | `JSans[wght].ttf` | — | — |
 
 See `docs/distribution/installation.md` for Windows/macOS/Linux steps and `docs/distribution/browser_compatibility.md` for feature-enablement differences.
 

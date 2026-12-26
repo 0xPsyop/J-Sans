@@ -1,6 +1,6 @@
 # Feature reference
 
-## OpenType tags in Epstein Sans
+## OpenType tags in J Sans
 
 | Tag | Name | Enabled by default? | How to enable in applications |
 |---|---|---|---|
@@ -14,11 +14,11 @@
 CSS example (browser playground uses this mechanism):
 
 ```css
-.epstein-yahoo {
-  font-family: "Epstein Sans", sans-serif;
+.j-sans-yahoo {
+  font-family: "J Sans", sans-serif;
   font-feature-settings: "calt" 1, "ss01" 1, "ss02" 1;
 }
-.epstein-plain {
+.j-sans-plain {
   font-feature-settings: "calt" 0, "ss01" 0, "ss02" 0, "ss03" 0, "ss04" 0, "ss05" 0;
 }
 ```

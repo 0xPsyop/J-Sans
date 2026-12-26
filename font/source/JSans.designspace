@@ -11,33 +11,33 @@
     </axis>
   </axes>
   <sources>
-    <source filename="EpsteinSans-Thin.ufo" name="EpsteinSans-Thin" familyname="Epstein Sans" stylename="Thin">
+    <source filename="JSans-Thin.ufo" name="JSans-Thin" familyname="J Sans" stylename="Thin">
       <location><dimension name="Weight" xvalue="100"/></location>
     </source>
-    <source filename="EpsteinSans-Regular.ufo" name="EpsteinSans-Regular" familyname="Epstein Sans" stylename="Regular">
+    <source filename="JSans-Regular.ufo" name="JSans-Regular" familyname="J Sans" stylename="Regular">
       <location><dimension name="Weight" xvalue="400"/></location>
     </source>
-    <source filename="EpsteinSans-Black.ufo" name="EpsteinSans-Black" familyname="Epstein Sans" stylename="Black">
+    <source filename="JSans-Black.ufo" name="JSans-Black" familyname="J Sans" stylename="Black">
       <location><dimension name="Weight" xvalue="900"/></location>
     </source>
   </sources>
   <instances>
-    <instance filename="EpsteinSans-Regular.ufo" name="Epstein Sans Regular" familyname="Epstein Sans" stylename="Regular" postScriptFontName="EpsteinSans-Regular" styleMapStyleName="regular">
+    <instance filename="JSans-Regular.ufo" name="J Sans Regular" familyname="J Sans" stylename="Regular" postScriptFontName="JSans-Regular" styleMapStyleName="regular">
       <location><dimension name="Weight" xvalue="400"/></location>
       <kerning/>
       <info/>
     </instance>
-    <instance filename="EpsteinSans-Medium.ufo" name="Epstein Sans Medium" familyname="Epstein Sans" stylename="Medium" postScriptFontName="EpsteinSans-Medium" styleMapStyleName="regular">
+    <instance filename="JSans-Medium.ufo" name="J Sans Medium" familyname="J Sans" stylename="Medium" postScriptFontName="JSans-Medium" styleMapStyleName="regular">
       <location><dimension name="Weight" xvalue="500"/></location>
       <kerning/>
       <info/>
     </instance>
-    <instance filename="EpsteinSans-Semibold.ufo" name="Epstein Sans Semibold" familyname="Epstein Sans" stylename="Semibold" postScriptFontName="EpsteinSans-Semibold" styleMapStyleName="regular">
+    <instance filename="JSans-Semibold.ufo" name="J Sans Semibold" familyname="J Sans" stylename="Semibold" postScriptFontName="JSans-Semibold" styleMapStyleName="regular">
       <location><dimension name="Weight" xvalue="600"/></location>
       <kerning/>
       <info/>
     </instance>
-    <instance filename="EpsteinSans-Bold.ufo" name="Epstein Sans Bold" familyname="Epstein Sans" stylename="Bold" postScriptFontName="EpsteinSans-Bold" styleMapStyleName="bold">
+    <instance filename="JSans-Bold.ufo" name="J Sans Bold" familyname="J Sans" stylename="Bold" postScriptFontName="JSans-Bold" styleMapStyleName="bold">
       <location><dimension name="Weight" xvalue="700"/></location>
       <kerning/>
       <info/>

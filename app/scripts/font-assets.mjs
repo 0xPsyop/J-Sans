@@ -18,19 +18,19 @@ export const FONT_EXTENSIONS = new Set([".ttf", ".otf", ".woff2", ".woff"]);
 
 /** Files that must exist in every production build. */
 export const REQUIRED_FONT_BINARIES = [
-  "EpsteinSans-Regular.ttf",
-  "EpsteinSans-Regular.otf",
-  "EpsteinSans-Regular.woff2",
-  "EpsteinSans-Medium.ttf",
-  "EpsteinSans-Medium.otf",
-  "EpsteinSans-Medium.woff2",
-  "EpsteinSans-Semibold.ttf",
-  "EpsteinSans-Semibold.otf",
-  "EpsteinSans-Semibold.woff2",
-  "EpsteinSans-Bold.ttf",
-  "EpsteinSans-Bold.otf",
-  "EpsteinSans-Bold.woff2",
-  "EpsteinSans[wght].ttf",
+  "JSans-Regular.ttf",
+  "JSans-Regular.otf",
+  "JSans-Regular.woff2",
+  "JSans-Medium.ttf",
+  "JSans-Medium.otf",
+  "JSans-Medium.woff2",
+  "JSans-Semibold.ttf",
+  "JSans-Semibold.otf",
+  "JSans-Semibold.woff2",
+  "JSans-Bold.ttf",
+  "JSans-Bold.otf",
+  "JSans-Bold.woff2",
+  "JSans[wght].ttf",
 ];
 
 export function displayPath(absolutePath) {

@@ -1,6 +1,6 @@
 # Research Consistency Report — Aggregate Synthetic Evaluation
 
-**Date:** 2026-12-26T11:53:44+00:00
+**Date:** 2026-12-26T13:53:02+00:00
 **Sample:** 180 synthetic test sentences (`tests/fixtures/sentences.json`) × 5 reproducible seeds = 900 synthetic messages per profile.
 **Purpose:** verify that aggregate features of transformed output move toward the validated corpus distributions.
 

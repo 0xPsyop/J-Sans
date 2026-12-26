@@ -23,7 +23,7 @@
 - Proper-noun protection in GSUB uses structural guards plus a curated generic list; an unusual proper name or email account name at the start of a run may be lowercased. Use *Reveal original text* / disable `calt` when exact casing matters, or use the companion transformer which preserves proper names and protected spans.
 - Stylistic sets are not automatically enabled by operating systems; users must opt in through their application or the browser playground.
 - The font cannot change the underlying text: copying from an application copies what was typed. Use **Copy transformed** in the transformation playground for actual rewritten text.
-- Variation-aware shaping (`wght` axis + GSUB) is preserved in `EpsteinSans[wght].ttf`; some older applications ignore variable GSUB features, in which case use the four static TTF/OTF files.
+- Variation-aware shaping (`wght` axis + GSUB) is preserved in `JSans[wght].ttf`; some older applications ignore variable GSUB features, in which case use the four static TTF/OTF files.
 
 ## Data privacy in the browser
 

@@ -1,4 +1,4 @@
-# Contributing to Epstein Sans
+# Contributing to J Sans
 
 ## Principles
 
@@ -18,7 +18,7 @@ node tests/transformations/compare_engines.mjs
 python scripts/generate_validation_report.py
 ```
 
-When changing the font's feature syntax: edit `src/opentype/feature_generator.py` (and `rule_index.py` if helper glyphs change), then rebuild — never edit `font/features/EpsteinSans.fea` or binaries by hand.
+When changing the font's feature syntax: edit `src/opentype/feature_generator.py` (and `rule_index.py` if helper glyphs change), then rebuild — never edit `font/features/JSans.fea` or binaries by hand.
 
 When changing transformation behaviour: update **both** `src/transformation_engine/engine.py` and `app/engine.js`, regenerate `python_outputs.json` via `tests/transformations/dump_python.py`, and confirm 0 mismatches.
 
@@ -31,4 +31,4 @@ When changing transformation behaviour: update **both** `src/transformation_engi
 
 ## Licensing of contributions
 
-Contributions are accepted under the SIL Open Font License 1.1 (see `LICENSE`). Do not introduce fonts or code with incompatible licences, and do not use any Reserved Font Name in the Epstein Sans family name.
+Contributions are accepted under the SIL Open Font License 1.1 (see `LICENSE`). Do not introduce fonts or code with incompatible licences, and do not use any Reserved Font Name in the J Sans family name.

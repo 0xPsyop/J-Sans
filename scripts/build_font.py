@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build all Epstein Sans binaries from the editable UFO source + designspace.
+"""Build all J Sans binaries from the editable UFO source + designspace.
 
 Pipeline:
   1. Generate Adobe feature source from rules/*.json (src/opentype/feature_generator.py)
@@ -23,23 +23,23 @@ ROOT = Path(__file__).resolve().parent.parent
 BIN = ROOT / "font" / "binaries"
 BUILD = BIN / "build"
 SOURCE = ROOT / "font" / "source"
-DESIGNSPACE = SOURCE / "EpsteinSans.designspace"
+DESIGNSPACE = SOURCE / "JSans.designspace"
 OFL = ROOT / "font" / "LICENSE"
 
 VERSION = "1.000"
 COPYRIGHT = (
     "Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); "
-    "Copyright 2026 Epstein Sans contributors. Licensed under the SIL Open Font License, Version 1.1."
+    "Copyright 2026 J Sans contributors. Licensed under the SIL Open Font License, Version 1.1."
 )
 LICENSE_TEXT = "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007"
 LICENSE_URL = "https://openfontlicense.org/"
-DESIGNER = "Epstein Sans Project (base outlines: Public Sans / Libre Franklin lineage)"
+DESIGNER = "J Sans Project (base outlines: Public Sans / Libre Franklin lineage)"
 
 STYLES = {
-    "Regular": (400, "Regular", "EpsteinSans-Regular", "regular"),
-    "Medium": (500, "Medium", "EpsteinSans-Medium", "regular"),
-    "Semibold": (600, "SemiBold", "EpsteinSans-Semibold", "regular"),
-    "Bold": (700, "Bold", "EpsteinSans-Bold", "bold"),
+    "Regular": (400, "Regular", "JSans-Regular", "regular"),
+    "Medium": (500, "Medium", "JSans-Medium", "regular"),
+    "Semibold": (600, "SemiBold", "JSans-Semibold", "regular"),
+    "Bold": (700, "Bold", "JSans-Bold", "bold"),
 }
 
 
@@ -58,11 +58,11 @@ def run(cmd):
 
 def set_metadata(path: Path, style: str, weight: int, ps_name: str, variable: bool = False):
     font = TTFont(path)
-    family = "Epstein Sans"
+    family = "J Sans"
     subfamily = ("SemiBold" if style == "Semibold" else style) if not variable else "Regular"
     full = f"{family} {style}" if not variable else f"{family} Variable"
-    ps = ps_name if not variable else "EpsteinSans[wght]"
-    unique = f"{VERSION};EPBS;{ps}"
+    ps = ps_name if not variable else "JSans-Variable"
+    unique = f"{VERSION};JSNS;{ps}"
     records = {
         0: COPYRIGHT,
         1: family,
@@ -88,7 +88,7 @@ def set_metadata(path: Path, style: str, weight: int, ps_name: str, variable: bo
 
     os2 = font["OS/2"]
     os2.fsType = 0  # installable / unrestricted embedding
-    os2.achVendID = "EPBS"
+    os2.achVendID = "JSNS"
     if not variable:
         os2.usWeightClass = weight
         os2.fsSelection = (0x0040 if weight >= 600 else 0) | (0x0020 if weight == 400 else 0)
@@ -124,7 +124,7 @@ def main():
     run([sys.executable, "-m", "fontmake", "-m", str(DESIGNSPACE), "-i",
          "-o", "ttf", "otf", "--output-dir", str(BUILD)])
     run([sys.executable, "-m", "fontmake", "-m", str(DESIGNSPACE), "-o", "variable",
-         "--output-path", str(BIN / "EpsteinSans[wght].ttf")])
+         "--output-path", str(BIN / "JSans[wght].ttf")])
 
     for style, (weight, _, ps_name, _) in STYLES.items():
         for ext in ("ttf", "otf"):
@@ -133,7 +133,7 @@ def main():
             shutil.copyfile(src, dst)
             set_metadata(dst, style, weight, ps_name)
 
-    set_metadata(BIN / "EpsteinSans[wght].ttf", "Variable", 400, "EpsteinSans[wght]", variable=True)
+    set_metadata(BIN / "JSans[wght].ttf", "Variable", 400, "JSans-Variable", variable=True)
     shutil.copyfile(ROOT / "font" / "source" / "upstream" / "PublicSans-OFL.txt", OFL)
     shutil.rmtree(BUILD)
     print("\nAll binaries built in", BIN.relative_to(ROOT))

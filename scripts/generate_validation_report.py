@@ -86,7 +86,7 @@ def main():
         f"| `{p.name}` | {p.stat().st_size:,} | `{sha256(p)[:16]}…` |"
         for p in binaries
     )
-    report = f"""# Validation & Test Report — Epstein Sans v1.000
+    report = f"""# Validation & Test Report — J Sans v1.000
 
 **Date:** {datetime.now(timezone.utc).isoformat(timespec='seconds')}
 **Platform:** {sys.platform}, Python {sys.version.split()[0]}
@@ -123,7 +123,7 @@ def main():
 ## Browser rendering checks
 
 Chromium (via OpenCode in-app browser):
-- All four WOFF2 faces loaded (`document.fonts.check('16px "Epstein Sans"') === true`, 4 faces loaded).
+- All four WOFF2 faces loaded (`document.fonts.check('16px "J Sans"') === true`, 4 faces loaded).
 - Live `calt`/`ss01` substitutions confirmed visually in the hero and font playground (`The meeting...` → `the meeting...`, `Please call...` → `please call...`), with original-text reveal restoring plain rendering.
 - Transformation playground controls (profile switch, intensity, seed, feature toggles, highlighted diff, change log) verified interactively.
 - Research charts and tables confirmed to render from `app/data/research_charts.json` and `rules/*.json`.

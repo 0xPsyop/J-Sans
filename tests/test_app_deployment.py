@@ -18,25 +18,25 @@ APP = ROOT / "app"
 CANONICAL_FONTS = ROOT / "font" / "binaries"
 
 REQUIRED_FONT_BINARIES = [
-    "EpsteinSans-Regular.ttf",
-    "EpsteinSans-Regular.otf",
-    "EpsteinSans-Regular.woff2",
-    "EpsteinSans-Medium.ttf",
-    "EpsteinSans-Medium.otf",
-    "EpsteinSans-Medium.woff2",
-    "EpsteinSans-Semibold.ttf",
-    "EpsteinSans-Semibold.otf",
-    "EpsteinSans-Semibold.woff2",
-    "EpsteinSans-Bold.ttf",
-    "EpsteinSans-Bold.otf",
-    "EpsteinSans-Bold.woff2",
-    "EpsteinSans[wght].ttf",
+    "JSans-Regular.ttf",
+    "JSans-Regular.otf",
+    "JSans-Regular.woff2",
+    "JSans-Medium.ttf",
+    "JSans-Medium.otf",
+    "JSans-Medium.woff2",
+    "JSans-Semibold.ttf",
+    "JSans-Semibold.otf",
+    "JSans-Semibold.woff2",
+    "JSans-Bold.ttf",
+    "JSans-Bold.otf",
+    "JSans-Bold.woff2",
+    "JSans[wght].ttf",
 ]
 
 GENERATED_ASSETS_READY = (
     (APP / "fonts").is_dir()
     and (APP / "data" / "downloads.json").is_file()
-    and (APP / "downloads" / "epstein-sans-fonts.zip").is_file()
+    and (APP / "downloads" / "j-sans-fonts.zip").is_file()
 )
 
 
@@ -51,6 +51,7 @@ def test_required_runtime_files_exist_inside_app():
         "engine.js",
         "styles/main.css",
         "assets/epstein.png",
+        "assets/logo.png",
         "data/research_charts.json",
         "rules/style_rules.json",
         "rules/spelling_deviations.json",
@@ -105,7 +106,7 @@ def test_generated_font_copies_match_canonical_sources():
 @pytest.mark.skipif(not GENERATED_ASSETS_READY, reason="run `npm run build` in app/ first")
 def test_download_manifest_files_exist_with_recorded_sizes():
     manifest = json.loads((APP / "data/downloads.json").read_text(encoding="utf-8"))
-    assert manifest["family"] == "Epstein Sans"
+    assert manifest["family"] == "J Sans"
     assert len(manifest["variations"]) == 5
     seen_formats = set()
     catalogued = set()
@@ -128,8 +129,8 @@ def test_download_manifest_files_exist_with_recorded_sizes():
     with zipfile.ZipFile(bundle) as archive:
         assert archive.testzip() is None
         names = set(archive.namelist())
-        assert "EpsteinSans/INSTALL.txt" in names
-        assert "EpsteinSans/LICENSE.txt" in names
+        assert "JSans/INSTALL.txt" in names
+        assert "JSans/LICENSE.txt" in names
         for variation in manifest["variations"]:
             for entry in variation["files"]:
-                assert f"EpsteinSans/{entry['filename']}" in names
+                assert f"JSans/{entry['filename']}" in names

@@ -1,10 +1,10 @@
-# Epstein Sans — Release 1.000
+# J Sans — Release 1.000
 
 **Date:** 2026-12-26 · **Licence:** SIL OFL 1.1
 
 ## Contents
 
-- **Installable font binaries:** `font/binaries/EpsteinSans-{Regular,Medium,Semibold,Bold}.{ttf,otf}`, WOFF2 for all four weights, plus `EpsteinSans[wght].ttf` variable.
+- **Installable font binaries:** `font/binaries/JSans-{Regular,Medium,Semibold,Bold}.{ttf,otf}`, WOFF2 for all four weights, plus `JSans[wght].ttf` variable.
 - **Editable source:** UFO3 masters + designspace + generated Adobe feature syntax (`font/source/`, `font/features/`).
 - **Shared rule database:** `rules/*.json` generated from anonymised validation CSVs.
 - **Interactive local showcase:** `app/index.html` (serve with `python scripts/serve_app.py`).

@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency production build for the Epstein Sans showcase.
+ * Zero-dependency production build for the J Sans showcase.
  *
  * The app's generated output is a static site that is self-contained inside app/:
  *   - rules/*.json           runtime rule database (copied from the repo's canonical rules/)
  *   - fonts/*                generated copies of the canonical ../font/binaries
  *   - data/research_charts.json
  *   - assets/epstein.png     hero portrait
+ *   - assets/logo.png        J-with-hat brand mark used by nav, hero, Downloads, favicon, and social metadata
  *
  * Fonts are synchronized by scripts/sync-fonts.mjs during the automatic
  * prebuild step. This script validates the runtime files, generates
@@ -46,6 +47,7 @@ requireFile("app.js");
 requireFile("engine.js");
 requireFile("styles/main.css");
 requireFile("assets/epstein.png");
+requireFile("assets/logo.png");
 requireFile("data/research_charts.json");
 requireFile("fonts/LICENSE.txt");
 for (const name of REQUIRED_FONT_BINARIES) {
@@ -98,8 +100,8 @@ for (const filename of fontFiles) {
   const fmt = FONT_MIME[ext];
   const stem = filename.slice(0, -ext.length);
   let style;
-  if (/^EpsteinSans\[wght\]$/i.test(stem)) style = "Variable";
-  else if (/^EpsteinSans-/i.test(stem)) style = stem.replace(/^EpsteinSans-/i, "");
+  if (/^JSans\[wght\]$/i.test(stem)) style = "Variable";
+  else if (/^JSans-/i.test(stem)) style = stem.replace(/^JSans-/i, "");
   else style = stem;
 
   const meta = STYLE_META[style] || { weight: "—", weightNumber: 999, note: "Additional font binary", order: 99 };
@@ -107,7 +109,7 @@ for (const filename of fontFiles) {
   if (!variationsById.has(id)) {
     variationsById.set(id, {
       id,
-      family: "Epstein Sans",
+      family: "J Sans",
       style,
       weight: meta.weight,
       weight_number: meta.weightNumber,
@@ -222,20 +224,21 @@ function createZip(entries) {
   return Buffer.concat([...localParts, ...centralParts, end]);
 }
 
-const INSTALL_TEXT = `EPSTEIN SANS — FONT PACKAGE
-==============================
+const INSTALL_TEXT = `J Sans — FONT PACKAGE
+=====================
 
-Epstein Sans is a corpus-derived OpenType family. This archive contains every
-shipped font binary plus the SIL Open Font License and these installation notes.
+J Sans is an experimental typeface derived from stylometric analysis of the
+Epstein email corpus. This archive contains every shipped font binary plus the
+SIL Open Font License and these installation notes.
 
 CONTENTS
 --------
 Static weights (400 Regular, 500 Medium, 600 Semibold, 700 Bold):
-  - EpsteinSans-{Regular,Medium,Semibold,Bold}.ttf
-  - EpsteinSans-{Regular,Medium,Semibold,Bold}.otf
-  - EpsteinSans-{Regular,Medium,Semibold,Bold}.woff2
+  - JSans-{Regular,Medium,Semibold,Bold}.ttf
+  - JSans-{Regular,Medium,Semibold,Bold}.otf
+  - JSans-{Regular,Medium,Semibold,Bold}.woff2
 Variable weight (wght axis 100–900):
-  - EpsteinSans[wght].ttf
+  - JSans[wght].ttf
 
 FORMAT GUIDE
 ------------
@@ -270,33 +273,35 @@ Base outlines derive from Public Sans (OFL 1.1, no Reserved Font Name).
 DISCLAIMER
 ----------
 This is an independent experimental typography project. It is not affiliated
-with, endorsed by, or associated with Jeffrey Epstein, his estate, or any
-related organisation. All generated text is synthetic. The research describes
+with, endorsed by, or associated with Jeffrey Epstein, his estate, any related
+organisation, Jmail, or the J-Suite team. It is inspired by the J-Suite naming
+and visual language. All generated text is synthetic. The research describes
 aggregate surface-level patterns only and does not establish the authorship of
 any individual message.
 `;
 
 const bundleEntries = [
-  { name: "EpsteinSans/LICENSE.txt", data: fs.readFileSync(path.join(APP_ROOT, "fonts/LICENSE.txt")) },
-  { name: "EpsteinSans/INSTALL.txt", data: Buffer.from(INSTALL_TEXT, "utf8") },
+  { name: "JSans/LICENSE.txt", data: fs.readFileSync(path.join(APP_ROOT, "fonts/LICENSE.txt")) },
+  { name: "JSans/INSTALL.txt", data: Buffer.from(INSTALL_TEXT, "utf8") },
   ...fontFiles.map((filename) => ({
-    name: `EpsteinSans/${filename}`,
+    name: `JSans/${filename}`,
     data: fs.readFileSync(path.join(APP_ROOT, FONT_DIR, filename)),
   })),
 ];
 const zipBuffer = createZip(bundleEntries);
-const zipRel = "downloads/epstein-sans-fonts.zip";
+const zipRel = "downloads/j-sans-fonts.zip";
+fs.rmSync(path.join(APP_ROOT, "downloads"), { recursive: true, force: true });
 fs.mkdirSync(path.join(APP_ROOT, "downloads"), { recursive: true });
 fs.writeFileSync(path.join(APP_ROOT, zipRel), zipBuffer);
 
 // --- 4. Write the manifest consumed by the UI -----------------------------------
 const manifest = {
-  family: "Epstein Sans",
+  family: "J Sans",
   license: "SIL Open Font License 1.1",
   bundle: {
     format: "ZIP",
     file: zipRel,
-    filename: "epstein-sans-fonts.zip",
+    filename: "j-sans-fonts.zip",
     mime: "application/zip",
     size_bytes: zipBuffer.length,
     size_label: labelBytes(zipBuffer.length),

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate all Epstein Sans font binaries (FontTools + HarfBuzz + installation).
+"""Validate all J Sans font binaries (FontTools + HarfBuzz + installation).
 
 Usage: python scripts/validate_font.py
 """

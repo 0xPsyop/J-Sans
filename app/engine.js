@@ -1,5 +1,5 @@
 /**
- * Epstein Sans — browser-side rule-driven transformation engine.
+ * J Sans — browser-side rule-driven transformation engine.
  *
  * Local-only, no API key, no network calls after loading the shared rules JSON.
  * Mirrors src/transformation_engine/engine.py (cross-checked by automated tests).

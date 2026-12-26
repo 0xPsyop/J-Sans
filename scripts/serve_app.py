@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serve the Epstein Sans showcase locally (no external network calls).
+"""Serve the J Sans showcase locally (no external network calls).
 
 Before starting, regenerate the app's ignored font copies from the canonical
 font/binaries directory and rebuild the download catalogue/ZIP. This preserves
@@ -48,7 +48,7 @@ def main():
         prepare_app()
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
     with socketserver.TCPServer(("127.0.0.1", args.port), handler) as httpd:
-        print(f"Epstein Sans showcase: http://127.0.0.1:{args.port}/app/index.html")
+        print(f"J Sans showcase: http://127.0.0.1:{args.port}/app/index.html")
         httpd.serve_forever()
 
 

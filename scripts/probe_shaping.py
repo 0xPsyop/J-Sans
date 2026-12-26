@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Quick HarfBuzz shaping probe for built Epstein Sans binaries."""
+"""Quick HarfBuzz shaping probe for built J Sans binaries."""
 import sys
 from pathlib import Path
 
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 
-path = Path(sys.argv[1] if len(sys.argv) > 1 else "font/binaries/EpsteinSans-Regular.ttf")
+path = Path(sys.argv[1] if len(sys.argv) > 1 else "font/binaries/JSans-Regular.ttf")
 raw = path.read_bytes()
 f = TTFont(path)
 face = hb.Face(raw)

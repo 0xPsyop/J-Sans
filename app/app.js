@@ -269,7 +269,7 @@ async function initDownloads() {
         <h3>All ${manifest.variations.length} variations, one archive</h3>
         <p>${esc(b.description || "")} Includes the SIL OFL licence and installation notes.</p>
       </div>
-      <a class="btn accent download-btn" href="${esc(urlFor(b.file))}" download="${esc(b.filename || "epstein-sans-fonts.zip")}" type="${esc(b.mime || "application/zip")}">
+      <a class="btn accent download-btn" href="${esc(urlFor(b.file))}" download="${esc(b.filename || "j-sans-fonts.zip")}" type="${esc(b.mime || "application/zip")}">
         Download ${esc(b.format || "ZIP")} · ${esc(b.size_label || sizeLabel(b.size_bytes))}
       </a>`;
   }
@@ -281,7 +281,7 @@ async function initDownloads() {
       <article class="download-card">
         <div class="download-card-head">
           <div>
-            <div class="mono-label">${esc(v.family || "Epstein Sans")} · weight ${esc(v.weight || "—")}</div>
+            <div class="mono-label">${esc(v.family || "J Sans")} · weight ${esc(v.weight || "—")}</div>
             <h3>${esc(v.style || "Font")}</h3>
           </div>
           <span class="chip accent">${esc(v.weight || "")}</span>

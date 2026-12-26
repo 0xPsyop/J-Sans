@@ -1,8 +1,8 @@
 # Licensing
 
-## Epstein Sans
+## J Sans
 
-Epstein Sans is distributed under the **SIL Open Font License, Version 1.1** (`LICENSE` and `font/LICENSE`). You may use, study, modify and redistribute the font and its source, including bundling with software, subject to the OFL conditions (no sale of the font by itself, retain copyright and licence notices, rename modified versions if Reserved Font Names apply, and do not use reserved names for derived families).
+J Sans is distributed under the **SIL Open Font License, Version 1.1** (`LICENSE` and `font/LICENSE`). You may use, study, modify and redistribute the font and its source, including bundling with software, subject to the OFL conditions (no sale of the font by itself, retain copyright and licence notices, rename modified versions if Reserved Font Names apply, and do not use reserved names for derived families).
 
 ## Upstream base font audit
 
@@ -25,7 +25,7 @@ Other candidates considered and rejected due to Reserved Font Name restrictions:
 
 ## Family naming
 
-Derived family name **Epstein Sans** / PostScript prefix `EpsteinSans` does not contain any Reserved Font Name from the upstream font or any other OFL font.
+Derived family name **J Sans** / PostScript prefix `JSans` does not contain any Reserved Font Name from the upstream font or any other OFL font.
 
 ## Research and code
 

@@ -1,6 +1,6 @@
-# Validation & Test Report — Epstein Sans v1.000
+# Validation & Test Report — J Sans v1.000
 
-**Date:** 2026-12-26T11:53:44+00:00
+**Date:** 2026-12-26T13:53:02+00:00
 **Platform:** win32, Python 3.12.5
 
 ## Validated research headline figures (source: FINAL_RESEARCH_ASSESSMENT.md)
@@ -13,9 +13,9 @@
 ## Automated suite
 
 ```
-........................................................................ [ 67%]
-...................................                                      [100%]
-107 passed in 15.66s
+........................................................................ [ 63%]
+.........................................                                [100%]
+113 passed in 16.54s
 ```
 
 **Python ↔ browser JS engine parity:**
@@ -37,7 +37,7 @@ Checked 4728 cases, 0 mismatches.
 ## Browser rendering checks
 
 Chromium (via OpenCode in-app browser):
-- All four WOFF2 faces loaded (`document.fonts.check('16px "Epstein Sans"') === true`, 4 faces loaded).
+- All four WOFF2 faces loaded (`document.fonts.check('16px "J Sans"') === true`, 4 faces loaded).
 - Live `calt`/`ss01` substitutions confirmed visually in the hero and font playground (`The meeting...` → `the meeting...`, `Please call...` → `please call...`), with original-text reveal restoring plain rendering.
 - Transformation playground controls (profile switch, intensity, seed, feature toggles, highlighted diff, change log) verified interactively.
 - Research charts and tables confirmed to render from `app/data/research_charts.json` and `rules/*.json`.
@@ -48,19 +48,19 @@ Specimen screenshots are in `releases/screenshots/`. See `docs/distribution/brow
 
 | File | Bytes | SHA-256 (prefix) |
 |---|---:|---|
-| `EpsteinSans-Bold.otf` | 82,228 | `5fd51aae48b962c0…` |
-| `EpsteinSans-Bold.ttf` | 139,048 | `d9095b41bb1f38ad…` |
-| `EpsteinSans-Bold.woff2` | 36,384 | `41d75544dd1f86a5…` |
-| `EpsteinSans-Medium.otf` | 82,804 | `76b52719eea7b061…` |
-| `EpsteinSans-Medium.ttf` | 137,872 | `2ea8f3811fd00cd6…` |
-| `EpsteinSans-Medium.woff2` | 36,532 | `9464a35f81862d83…` |
-| `EpsteinSans-Regular.otf` | 83,812 | `d2b0bf7364bf64c4…` |
-| `EpsteinSans-Regular.ttf` | 137,704 | `258d104d1c08cf76…` |
-| `EpsteinSans-Regular.woff2` | 36,908 | `64a22cee7adb9242…` |
-| `EpsteinSans-Semibold.otf` | 83,636 | `b0b134e45184af28…` |
-| `EpsteinSans-Semibold.ttf` | 138,600 | `15701eb978af792a…` |
-| `EpsteinSans-Semibold.woff2` | 36,748 | `4f938cf666d5de96…` |
-| `EpsteinSans[wght].ttf` | 292,104 | `00f53d9ccf68ba8e…` |
+| `JSans-Bold.otf` | 82,192 | `ebed814245f48df1…` |
+| `JSans-Bold.ttf` | 139,036 | `c2ee3cc51f21156c…` |
+| `JSans-Bold.woff2` | 36,508 | `1f63ac1ed23ba682…` |
+| `JSans-Medium.otf` | 82,768 | `b5d3831e9f6e4f6c…` |
+| `JSans-Medium.ttf` | 137,860 | `0c3c534750083a5a…` |
+| `JSans-Medium.woff2` | 36,612 | `c55f507fd8471452…` |
+| `JSans-Regular.otf` | 83,776 | `26f11697a8c5694f…` |
+| `JSans-Regular.ttf` | 137,692 | `2d8f7e001358ff46…` |
+| `JSans-Regular.woff2` | 36,796 | `072a5b51462b6186…` |
+| `JSans-Semibold.otf` | 83,600 | `0cd6f7533a5d9bb3…` |
+| `JSans-Semibold.ttf` | 138,588 | `3c562eedd6442e5d…` |
+| `JSans-Semibold.woff2` | 36,808 | `380f5abd0a5592e3…` |
+| `JSans[wght].ttf` | 292,108 | `85f5c01825a2ede5…` |
 
 ## Known limitations
 

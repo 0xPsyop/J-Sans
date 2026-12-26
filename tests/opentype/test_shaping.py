@@ -13,10 +13,10 @@ BIN = ROOT / "font" / "binaries"
 RULES = ROOT / "rules"
 
 FORMATS = [
-    "EpsteinSans-Regular.ttf",
-    "EpsteinSans-Regular.otf",
-    "EpsteinSans-Regular.woff2",
-    "EpsteinSans-Bold.ttf",
+    "JSans-Regular.ttf",
+    "JSans-Regular.otf",
+    "JSans-Regular.woff2",
+    "JSans-Bold.ttf",
 ]
 
 _cache = {}
@@ -154,7 +154,7 @@ def test_ss05_experimental_punctuation(fmt):
 
 
 def test_unaffected_text_and_determinism():
-    p = BIN / "EpsteinSans-Regular.ttf"
+    p = BIN / "JSans-Regular.ttf"
     all_on = {"calt": 1, "ss01": 1, "ss02": 1, "ss03": 1, "ss04": 1, "ss05": 1}
     plain = "0123456789 $€£¥ +-×÷=()[]{} ©®™ — – … •"
     assert visual(p, plain, all_on) == plain
@@ -163,7 +163,7 @@ def test_unaffected_text_and_determinism():
 
 
 def test_variable_font_shaping():
-    p = BIN / "EpsteinSans[wght].ttf"
+    p = BIN / "JSans[wght].ttf"
     f = TTFont(p)
     font = hb.Font(hb.Face(p.read_bytes()))
     font.set_variations({"wght": 700})

@@ -2,7 +2,7 @@
 
 ## Visual direction
 
-Epstein Sans is a restrained editorial grotesk / humanist sans-serif hybrid designed for ordinary email and document environments:
+J Sans is a restrained editorial grotesk / humanist sans-serif hybrid designed for ordinary email and document environments:
 
 - Clearly sans-serif, clean, modern, functional; compact without being condensed.
 - Moderately generous x-height and open counters for small-size readability.
@@ -10,7 +10,7 @@ Epstein Sans is a restrained editorial grotesk / humanist sans-serif hybrid desi
 - Readable punctuation, conventional metrics and kerning.
 - No decorative serifs, handwritten traits, geometric exaggeration, distress or intentionally broken letterforms.
 
-The linguistic personality is carried by **OpenType substitutions and the companion transformation engine**, not by distorting the letterforms. With all stylistic features disabled, Epstein Sans is an ordinary, professional sans-serif.
+The linguistic personality is carried by **OpenType substitutions and the companion transformation engine**, not by distorting the letterforms. With all stylistic features disabled, J Sans is an ordinary, professional sans-serif.
 
 **Important distinction:** The email corpus does not establish the actual typeface the author used. This visual design is an original artistic direction for the project; no historical typography claim is made.
 
@@ -30,7 +30,7 @@ Public Sans (derived from the Libre Franklin lineage, USWDS) provides a variable
 Upstream notice retained in `font/LICENSE` and `LICENSE`:
 > Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans) — SIL Open Font License, Version 1.1.
 
-The derived family is named **Epstein Sans** (`EpsteinSans-Regular` etc.), does not use any reserved name, and includes the required copyright and licence notices in its `name` table.
+The derived family is named **J Sans** (`JSans-Regular` etc.), does not use any reserved name, and includes the required copyright and licence notices in its `name` table.
 
 ## Modifications made
 
@@ -38,7 +38,7 @@ The derived family is named **Epstein Sans** (`EpsteinSans-Regular` etc.), does 
 - Reconstructed UFO anchors from upstream GPOS `mark`/`mkmk` tables so diacritic positioning survives the UFO round-trip.
 - Added directional arrows (U+2190–2193) with identical point structures across masters.
 - Added hidden (non-cmap) helper glyphs for GSUB: lowercase display glyphs `*.lc`, whole-word collectors `*.box`, and `eps.zwspace`.
-- Authored Adobe feature syntax (`font/features/EpsteinSans.fea`) implementing the six smart-font features.
+- Authored Adobe feature syntax (`font/features/JSans.fea`) implementing the six smart-font features.
 - Proper SFNT metadata: family, subfamily, full name, PostScript name, version 1.000, designer/project attribution, copyright, OFL licence reference, unique ID, `fsType=0`.
 
 All master generation and binary compilation is reproducible via `scripts/build_font.py`.

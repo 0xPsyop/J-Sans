@@ -16,15 +16,18 @@ GSUB_TAGS = {"calt", "ss01", "ss02", "ss03", "ss04", "ss05"}
 @pytest.mark.parametrize("style,weight", list(WEIGHTS.items()))
 @pytest.mark.parametrize("ext", ["ttf", "otf"])
 def test_static_binaries_valid_and_named(style, weight, ext):
-    path = BIN / f"EpsteinSans-{style}.{ext}"
+    path = BIN / f"JSans-{style}.{ext}"
     assert path.exists() and path.stat().st_size > 10_000
     f = TTFont(path)
     assert {"cmap", "head", "hhea", "hmtx", "OS/2", "name", "GSUB", "GPOS"}.issubset(f.keys())
-    assert f["name"].getDebugName(1) == "Epstein Sans"
+    assert f["name"].getDebugName(1) == "J Sans"
     assert f["name"].getDebugName(2) == ("SemiBold" if style == "Semibold" else style)
-    assert f["name"].getDebugName(6) == f"EpsteinSans-{style}"
+    assert f["name"].getDebugName(4) == f"J Sans {style}"
+    assert f["name"].getDebugName(6) == f"JSans-{style}"
+    assert f["name"].getDebugName(16) == "J Sans"
+    assert f["name"].getDebugName(17) == ("SemiBold" if style == "Semibold" else style)
     assert f["name"].getDebugName(13).startswith("SIL OPEN FONT LICENSE")
-    assert "Epstein Sans" in f["name"].getDebugName(0)
+    assert "J Sans" in f["name"].getDebugName(0)
     assert f["OS/2"].usWeightClass == weight
     assert f["OS/2"].fsType == 0  # unrestricted installable embedding
     tags = {r.FeatureTag for r in f["GSUB"].table.FeatureList.FeatureRecord}
@@ -35,22 +38,26 @@ def test_static_binaries_valid_and_named(style, weight, ext):
 
 def test_woff2_browser_binary():
     for style in WEIGHTS:
-        path = BIN / f"EpsteinSans-{style}.woff2"
+        path = BIN / f"JSans-{style}.woff2"
         assert path.exists() and path.stat().st_size < 3_000_000
         f = TTFont(path)
         assert f.flavor == "woff2"
         tags = {r.FeatureTag for r in f["GSUB"].table.FeatureList.FeatureRecord}
         assert GSUB_TAGS.issubset(tags)
-    f = TTFont(BIN / "EpsteinSans-Regular.woff2")
-    t = TTFont(BIN / "EpsteinSans-Regular.ttf")
+    f = TTFont(BIN / "JSans-Regular.woff2")
+    t = TTFont(BIN / "JSans-Regular.ttf")
     assert set(f.getBestCmap()) == set(t.getBestCmap())
 
 
 def test_variable_font():
-    path = BIN / "EpsteinSans[wght].ttf"
+    path = BIN / "JSans[wght].ttf"
     assert path.exists()
     f = TTFont(path)
     assert "fvar" in f and "gvar" in f
+    assert f["name"].getDebugName(1) == "J Sans"
+    assert f["name"].getDebugName(2) == "Regular"
+    assert f["name"].getDebugName(4) == "J Sans Variable"
+    assert f["name"].getDebugName(6) == "JSans-Variable"
     axes = {a.axisTag: (a.minValue, a.defaultValue, a.maxValue) for a in f["fvar"].axes}
     assert axes["wght"] == (100.0, 400.0, 900.0)
     tags = {r.FeatureTag for r in f["GSUB"].table.FeatureList.FeatureRecord}
@@ -58,7 +65,7 @@ def test_variable_font():
 
 
 def test_comprehensive_latin_coverage():
-    f = TTFont(BIN / "EpsteinSans-Regular.ttf")
+    f = TTFont(BIN / "JSans-Regular.ttf")
     cmap = f.getBestCmap()
     required = (
         [ord(c) for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"]
@@ -77,7 +84,7 @@ def test_comprehensive_latin_coverage():
 def test_vertical_metrics_and_kerning_consistency():
     metrics = []
     for style in WEIGHTS:
-        f = TTFont(BIN / f"EpsteinSans-{style}.ttf")
+        f = TTFont(BIN / f"JSans-{style}.ttf")
         metrics.append((f["hhea"].ascent, f["hhea"].descent,
                         f["OS/2"].sTypoAscender, f["OS/2"].sTypoDescender,
                         f["OS/2"].usWinAscent, f["OS/2"].usWinDescent))
@@ -97,15 +104,15 @@ def test_vertical_metrics_and_kerning_consistency():
 def test_weight_masters_are_distinct():
     outlines = {}
     for style in WEIGHTS:
-        f = TTFont(BIN / f"EpsteinSans-{style}.ttf")
+        f = TTFont(BIN / f"JSans-{style}.ttf")
         glyf = f["glyf"]
         outlines[style] = (glyf["a"].compile(glyf)[:80], f["hmtx"]["a"])
     assert len({v[0] for v in outlines.values()}) == 4, "outlines are duplicated across weights"
 
 
 def test_diacritic_positioning():
-    f = TTFont(BIN / "EpsteinSans-Regular.ttf")
-    font = hb.Font(hb.Face((BIN / "EpsteinSans-Regular.ttf").read_bytes()))
+    f = TTFont(BIN / "JSans-Regular.ttf")
+    font = hb.Font(hb.Face((BIN / "JSans-Regular.ttf").read_bytes()))
     # Precomposed composition where available.
     b = hb.Buffer()
     b.add_str("e\u0301")
@@ -123,9 +130,9 @@ def test_diacritic_positioning():
 
 
 def test_editable_ufo_sources():
-    assert (SOURCE / "EpsteinSans.designspace").exists()
+    assert (SOURCE / "JSans.designspace").exists()
     for name in ("Thin", "Regular", "Black"):
-        ufo = SOURCE / f"EpsteinSans-{name}.ufo"
+        ufo = SOURCE / f"JSans-{name}.ufo"
         assert ufo.is_dir()
         assert (ufo / "features.fea").exists()
         assert len(list((ufo / "glyphs").glob("*.glif"))) > 700

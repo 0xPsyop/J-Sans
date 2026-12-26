@@ -17,20 +17,20 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 BIN = ROOT / "font" / "binaries"
 
 
-@pytest.mark.parametrize("filename", ["EpsteinSans-Regular.ttf", "EpsteinSans-Regular.otf", "EpsteinSans-Bold.ttf"])
+@pytest.mark.parametrize("filename", ["JSans-Regular.ttf", "JSans-Regular.otf", "JSans-Bold.ttf"])
 def test_installable_desktop_font(filename):
     path = BIN / filename
     assert path.exists()
     f = TTFont(path)
     assert f["OS/2"].fsType == 0
-    assert f["name"].getDebugName(1) == "Epstein Sans"
+    assert f["name"].getDebugName(1) == "J Sans"
 
 
 @pytest.mark.skipif(not hasattr(ctypes, "WinDLL"), reason="Windows GDI installation check")
 def test_windows_private_install_and_gdi_load():
     gdi32 = ctypes.WinDLL("gdi32", use_last_error=True)
     user32 = ctypes.WinDLL("user32", use_last_error=True)
-    path = str((BIN / "EpsteinSans-Regular.ttf").resolve())
+    path = str((BIN / "JSans-Regular.ttf").resolve())
 
     gdi32.AddFontResourceExW.argtypes = [wintypes.LPCWSTR, wintypes.DWORD, ctypes.c_void_p]
     gdi32.AddFontResourceExW.restype = ctypes.c_int
@@ -52,12 +52,12 @@ def test_windows_private_install_and_gdi_load():
     assert added == 1, "AddFontResourceExW failed"
     try:
         hdc = user32.GetDC(None)
-        hfont = gdi32.CreateFontW(0, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 0, 0, "Epstein Sans")
-        assert hfont, "CreateFontW failed to match Epstein Sans"
+        hfont = gdi32.CreateFontW(0, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 0, 0, "J Sans")
+        assert hfont, "CreateFontW failed to match J Sans"
         old = gdi32.SelectObject(hdc, hfont)
         try:
             size = gdi32.GetFontData(hdc, 0, 0, 0, None)
-            assert size > 1000, f"GDI returned no font data for Epstein Sans ({size})"
+            assert size > 1000, f"GDI returned no font data for J Sans ({size})"
         finally:
             gdi32.SelectObject(hdc, old)
             gdi32.DeleteObject(hfont)

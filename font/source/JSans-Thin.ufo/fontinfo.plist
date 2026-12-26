@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>1446</integer>
     <key>copyright</key>
-    <string>Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); Copyright 2026 Epstein Sans contributors. Licensed under the SIL Open Font License, Version 1.1.</string>
+    <string>Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); Copyright 2026 J Sans contributors. Licensed under the SIL Open Font License, Version 1.1.</string>
     <key>descender</key>
     <integer>-450</integer>
     <key>familyName</key>
-    <string>Epstein Sans</string>
+    <string>J Sans</string>
     <key>guidelines</key>
     <array/>
     <key>openTypeHheaAscender</key>
@@ -21,15 +21,15 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDescription</key>
-    <string>A corpus-derived experimental sans-serif with OpenType stylistic profiles. Base outlines from Public Sans (OFL-1.1).</string>
+    <string>J Sans: an experimental typeface derived from stylometric analysis of a conservatively attributed historical email corpus. Base outlines from Public Sans (OFL-1.1).</string>
     <key>openTypeNameDesigner</key>
-    <string>Epstein Sans Project (base design: Public Sans / Libre Franklin lineage)</string>
+    <string>J Sans Project (base design: Public Sans / Libre Franklin lineage)</string>
     <key>openTypeNameLicense</key>
     <string>SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007</string>
     <key>openTypeNameLicenseURL</key>
     <string>https://openfontlicense.org/</string>
     <key>openTypeNameUniqueID</key>
-    <string>1.000;EPBS;EpsteinSans-Thin</string>
+    <string>1.000;JSNS;JSans-Thin</string>
     <key>openTypeOS2Selection</key>
     <array/>
     <key>openTypeOS2Type</key>

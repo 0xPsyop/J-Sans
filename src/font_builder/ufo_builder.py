@@ -24,22 +24,22 @@ from rule_index import helper_glyph_specs
 ROOT = Path(__file__).resolve().parent.parent.parent
 UPSTREAM = ROOT / "font" / "source" / "upstream" / "PublicSans-wght.ttf"
 SOURCE = ROOT / "font" / "source"
-FEATURES = ROOT / "font" / "features" / "EpsteinSans.fea"
+FEATURES = ROOT / "font" / "features" / "JSans.fea"
 
-FAMILY = "Epstein Sans"
-POSTSCRIPT_PREFIX = "EpsteinSans"
+FAMILY = "J Sans"
+POSTSCRIPT_PREFIX = "JSans"
 
 # Master weights span the full upstream axis; static instances are interpolated.
 MASTERS = {
-    100: ("EpsteinSans-Thin.ufo", "Thin"),
-    400: ("EpsteinSans-Regular.ufo", "Regular"),
-    900: ("EpsteinSans-Black.ufo", "Black"),
+    100: ("JSans-Thin.ufo", "Thin"),
+    400: ("JSans-Regular.ufo", "Regular"),
+    900: ("JSans-Black.ufo", "Black"),
 }
 INSTANCES = {
-    400: ("Regular", "Regular", "EpsteinSans-Regular"),
-    500: ("Medium", "Medium", "EpsteinSans-Medium"),
-    600: ("Semibold", "SemiBold", "EpsteinSans-Semibold"),
-    700: ("Bold", "Bold", "EpsteinSans-Bold"),
+    400: ("Regular", "Regular", "JSans-Regular"),
+    500: ("Medium", "Medium", "JSans-Medium"),
+    600: ("Semibold", "SemiBold", "JSans-Semibold"),
+    700: ("Bold", "Bold", "JSans-Bold"),
 }
 
 
@@ -95,13 +95,13 @@ def ttf_to_ufo(ttf: TTFont, ufo_path: Path, weight: int, style_name: str, ps_nam
     font.info.versionMinor = 0
     font.info.copyright = (
         "Copyright 2015-2020 The Public Sans Project Authors (https://github.com/uswds/public-sans); "
-        "Copyright 2026 Epstein Sans contributors. Licensed under the SIL Open Font License, Version 1.1."
+        "Copyright 2026 J Sans contributors. Licensed under the SIL Open Font License, Version 1.1."
     )
     font.info.trademark = ""
-    font.info.openTypeNameDesigner = "Epstein Sans Project (base design: Public Sans / Libre Franklin lineage)"
+    font.info.openTypeNameDesigner = "J Sans Project (base design: Public Sans / Libre Franklin lineage)"
     font.info.openTypeNameDescription = (
-        "A corpus-derived experimental sans-serif with OpenType stylistic profiles. "
-        "Base outlines from Public Sans (OFL-1.1)."
+        "J Sans: an experimental typeface derived from stylometric analysis of a "
+        "conservatively attributed historical email corpus. Base outlines from Public Sans (OFL-1.1)."
     )
     font.info.openTypeOS2WeightClass = weight
     font.info.openTypeOS2WidthClass = 5
@@ -117,7 +117,7 @@ def ttf_to_ufo(ttf: TTFont, ufo_path: Path, weight: int, style_name: str, ps_nam
     font.info.openTypeOS2Selection = []
     font.info.openTypeVheaVertTypoAscender = ttf["hhea"].ascent
     font.info.openTypeVheaVertTypoDescender = ttf["hhea"].descent
-    font.info.openTypeNameUniqueID = f"1.000;EPBS;{ps_name}"
+    font.info.openTypeNameUniqueID = f"1.000;JSNS;{ps_name}"
     font.info.openTypeNameLicense = "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007"
     font.info.openTypeNameLicenseURL = "https://openfontlicense.org/"
 
@@ -287,13 +287,13 @@ def write_designspace():
     </axis>
   </axes>
   <sources>
-    <source filename="EpsteinSans-Thin.ufo" name="EpsteinSans-Thin" familyname="{FAMILY}" stylename="Thin">
+    <source filename="JSans-Thin.ufo" name="JSans-Thin" familyname="{FAMILY}" stylename="Thin">
       <location><dimension name="Weight" xvalue="100"/></location>
     </source>
-    <source filename="EpsteinSans-Regular.ufo" name="EpsteinSans-Regular" familyname="{FAMILY}" stylename="Regular">
+    <source filename="JSans-Regular.ufo" name="JSans-Regular" familyname="{FAMILY}" stylename="Regular">
       <location><dimension name="Weight" xvalue="400"/></location>
     </source>
-    <source filename="EpsteinSans-Black.ufo" name="EpsteinSans-Black" familyname="{FAMILY}" stylename="Black">
+    <source filename="JSans-Black.ufo" name="JSans-Black" familyname="{FAMILY}" stylename="Black">
       <location><dimension name="Weight" xvalue="900"/></location>
     </source>
   </sources>
@@ -307,7 +307,7 @@ def write_designspace():
     </instance>
 '''
     text += "  </instances>\n</designspace>\n"
-    (SOURCE / "EpsteinSans.designspace").write_text(text, encoding="utf-8")
+    (SOURCE / "JSans.designspace").write_text(text, encoding="utf-8")
 
 
 def main():
@@ -318,7 +318,7 @@ def main():
         ttf_to_ufo(inst, ufo, weight, style_name, f"{POSTSCRIPT_PREFIX}-{style_name}")
         print("wrote", ufo)
     write_designspace()
-    print("wrote", SOURCE / "EpsteinSans.designspace")
+    print("wrote", SOURCE / "JSans.designspace")
 
 
 if __name__ == "__main__":
