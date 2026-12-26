@@ -1,5 +1,9 @@
 # J Sans
 
+<p align="center">
+  <img src="launch-film/j-sans-launch.gif" alt="J Sans launch film — Type Like Epstein" width="960">
+</p>
+
 *An experimental typeface derived from stylometric analysis of the Epstein email corpus.*
 
 J Sans is a complete, installable OpenType sans-serif family (Regular, Medium, Semibold, Bold + variable `wght`) whose OpenType substitutions and companion local text transformer are derived from an independently validated stylometric study of 2,222 conservatively attributed historical emails (2002–2019), compared against 4,020 same-archive correspondent messages.
