@@ -105,7 +105,11 @@ nav.topnav a:hover, nav.topnav a.active { color: var(--ink); }
 .hero-copy { grid-area: copy; min-width: 0; }
 .hero-live { grid-area: live; min-width: 0; }
 .hero-brand { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(12px, 2vw, 24px); margin: 14px 0 22px; }
-.hero-mark { width: clamp(84px, 14vw, 150px); height: auto; max-height: 96px; object-fit: contain; object-position: left center; flex: 0 0 auto; display: block; }
+.hero-wordmark { margin: 0; line-height: 0; }
+.hero-mark {
+  width: clamp(220px, 34vw, 440px); max-width: 100%; height: auto;
+  object-fit: contain; object-position: left center; display: block;
+}
 .hero h1 {
   font-size: clamp(52px, 8.4vw, 126px);
   line-height: 0.92; letter-spacing: -0.055em; margin: 0;
@@ -279,7 +283,6 @@ input[type="number"] { width: 92px; padding: 6px 8px; border: 1px solid var(--ru
   display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
 }
 .downloads-brand img { width: 112px; height: 63px; object-fit: contain; object-position: left center; display: block; flex: 0 0 auto; }
-.downloads-brand strong { display: block; font-size: 26px; letter-spacing: -0.03em; line-height: 1.1; }
 .download-bundle {
   display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
   background: var(--surface); border: 1px solid var(--ink); border-left: 4px solid var(--accent);
