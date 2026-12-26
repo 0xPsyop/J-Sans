@@ -29,7 +29,7 @@ It is **not** authorship identification for any individual document, and it does
 
 - The visual typeface is an original artistic direction; the corpus does not reveal what typeface the author used.
 - Deterministic OpenType rules and the seeded transformer are **artistic approximations** of probabilistic habits, not statistically inferred individual behaviours.
-- The experimental combined profile knowingly mixes two eras and is not historically accurate for any single period.
+- The epsteinmaxx profile knowingly mixes two eras and is not historically accurate for any single period.
 - Synthetic output resembles *aggregate surface statistics* only; it is not a reconstruction of any person's voice, and must not be presented as authentic correspondence.
 
 ## Privacy

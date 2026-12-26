@@ -55,7 +55,7 @@ def main():
 
 > **Disclosure:** Stylistic similarity is **not** historical authenticity. These numbers measure whether our synthetic transformation engine shifts aggregate surface statistics in the direction documented by `docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md`. They do not establish authorship of any message.
 
-| Aggregate feature | Validated EP | Validated OC | Original fixtures | Core (heavy) | Yahoo (medium) | BlackBerry (medium) | Experimental (heavy) |
+| Aggregate feature | Validated EP | Validated OC | Original fixtures | Core (heavy) | Yahoo (medium) | BlackBerry (medium) | epsteinmaxx (heavy) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Lowercase message starts | 0.738 (Yahoo 0.800 / BB 0.500) | 0.127 | — | {fmt(core['msg_lower'])} | {fmt(yahoo['msg_lower'])} | {fmt(bb['msg_lower'])} | {fmt(exp['msg_lower'])} |
 | Lowercase sentence starts | 0.513 | 0.095 | — | {fmt(core['sent_lower'])} | {fmt(yahoo['sent_lower'])} | {fmt(bb['sent_lower'])} | {fmt(exp['sent_lower'])} |

@@ -1,6 +1,6 @@
 # Validation & Test Report — J Sans v1.000
 
-**Date:** 2026-12-26T13:53:02+00:00
+**Date:** 2026-12-26T14:55:52+00:00
 **Platform:** win32, Python 3.12.5
 
 ## Validated research headline figures (source: FINAL_RESEARCH_ASSESSMENT.md)
@@ -15,7 +15,7 @@
 ```
 ........................................................................ [ 63%]
 .........................................                                [100%]
-113 passed in 16.54s
+113 passed in 16.19s
 ```
 
 **Python ↔ browser JS engine parity:**

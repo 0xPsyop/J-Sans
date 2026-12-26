@@ -11,7 +11,7 @@ All smart substitutions are compiled into the `GSUB` table from `font/features/J
 | `ss02` | `yahoo_dc_ctx`, `yahoo_space_before_ctx` | Yahoo-era double commas and space-before-comma |
 | `ss03` | `bb_contr_{i}_{j}_ctx/exp` | BlackBerry-era supported apostrophe-less contractions |
 | `ss04` | `spell_{i}_ctx/exp` (66 canonicals / 73 verified deviations) | Verified recurring spelling deviations |
-| `ss05` | `exp_dp_ctx`, `exp_glue_ctx` | Experimental double periods and comma glued to following word |
+| `ss05` | `exp_dp_ctx`, `exp_glue_ctx` | epsteinmaxx double periods and comma glued to following word |
 
 `ccmp`, `liga`, `locl`, `kern`, `mark`, `mkmk` and other standard features remain intact from the upstream design.
 

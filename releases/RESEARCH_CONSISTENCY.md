@@ -1,12 +1,12 @@
 # Research Consistency Report — Aggregate Synthetic Evaluation
 
-**Date:** 2026-12-26T13:53:02+00:00
+**Date:** 2026-12-26T14:55:52+00:00
 **Sample:** 180 synthetic test sentences (`tests/fixtures/sentences.json`) × 5 reproducible seeds = 900 synthetic messages per profile.
 **Purpose:** verify that aggregate features of transformed output move toward the validated corpus distributions.
 
 > **Disclosure:** Stylistic similarity is **not** historical authenticity. These numbers measure whether our synthetic transformation engine shifts aggregate surface statistics in the direction documented by `docs/research/validation/FINAL_RESEARCH_ASSESSMENT.md`. They do not establish authorship of any message.
 
-| Aggregate feature | Validated EP | Validated OC | Original fixtures | Core (heavy) | Yahoo (medium) | BlackBerry (medium) | Experimental (heavy) |
+| Aggregate feature | Validated EP | Validated OC | Original fixtures | Core (heavy) | Yahoo (medium) | BlackBerry (medium) | epsteinmaxx (heavy) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Lowercase message starts | 0.738 (Yahoo 0.800 / BB 0.500) | 0.127 | — | 0.832 | 0.838 | 0.432 | 0.825 |
 | Lowercase sentence starts | 0.513 | 0.095 | — | 0.673 | 0.673 | 0.354 | 0.667 |

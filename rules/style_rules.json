@@ -586,7 +586,7 @@
         "negation",
         "no_message_level_effect"
       ],
-      "description": "Low-priority experimental option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%).",
+      "description": "Low-priority epsteinmaxx option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%).",
       "validated_finding": "weaker than reported: the original detector counts interrogatives ('do you have photos...?' without a question mark) and surviving Yahoo ad taglines ('Check out ... on Yahoo!'); strict detector (questions and ad remnants excluded): 4.96% vs 2.89% per sentence (RR 1.72); message-presence 16.2% vs 18.8% -- NO message-level difference"
     },
     {

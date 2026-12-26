@@ -1186,7 +1186,7 @@ lookup spell_065_exp {
   sub spell_065.box by w i h t;
 } spell_065_exp;
 
-# ss05: Tier 3 experimental punctuation — double periods, comma glued to next word.
+# ss05: Tier 3 epsteinmaxx punctuation — double periods, comma glued to next word.
 lookup exp_dp_mult {
   sub period by period period;
 } exp_dp_mult;

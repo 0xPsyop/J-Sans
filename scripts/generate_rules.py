@@ -243,7 +243,7 @@ FEATURE_SPEC = {
         "id": "experimental_imperative_openings", "group": "structural",
         "era": "yahoo_2002_2008", "tier": 3, "implementation": "transformer_only",
         "opentype_feature": None, "enabled_by_default": False, "intensity": "heavy",
-        "description": "Low-priority experimental option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%).",
+        "description": "Low-priority epsteinmaxx option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%).",
         "exceptions": ["descriptive_statements", "questions", "negation", "no_message_level_effect"],
     },
     "i_lowercase": {
@@ -493,7 +493,7 @@ def main():
         "yahoo_2002_2008", "Yahoo Webmail", "2002–2008", 1764, yahoo_ids, [
             "Message-initial lowercase 80.0%; sentence-opening lowercase (presence) 88.1%.",
             "Double commas 27.0% (900 runs, 79% exactly two attached to preceding word, 67% in word,,word position).",
-            "Double periods 23.1% (tier 3, optional experimental only).",
+            "Double periods 23.1% (tier 3, optional epsteinmaxx only).",
             "Space-before-comma 21.0%; apostrophe-less contractions only 6.7% of contraction tokens.",
             "Question-only messages 3.7%.",
             "Structural core (short, single-sentence, verbless, greeting-less, spelling inventory) stable across eras.",

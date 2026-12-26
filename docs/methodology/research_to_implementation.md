@@ -23,7 +23,7 @@
 
 ## Where each finding lives
 
-- **Font (visual GSUB):** lowercase message/sentence openings (`calt`, `ss01`), Yahoo double commas & comma spacing (`ss02`), supported BB contractions (`ss03`), 73 verified spelling deviations (`ss04`), experimental double periods & glued commas (`ss05`).
+- **Font (visual GSUB):** lowercase message/sentence openings (`calt`, `ss01`), Yahoo double commas & comma spacing (`ss02`), supported BB contractions (`ss03`), 73 verified spelling deviations (`ss04`), epsteinmaxx double periods & glued commas (`ss05`).
 - **Companion transformer (actual text):** all of the above plus short-message compression, single-sentence assembly, greeting suppression, verbless fragments, restrained exclamation/ALL-CAPS/please, imperative openings, question-only selection.
 - **Documentation only / excluded:** comma frequency, four-plus-dot runs, lowercase standalone `i`, per-sentence question rate, three-dot ellipsis, missing terminal punctuation, sign-offs, sentence length, first-person pronoun density.
 

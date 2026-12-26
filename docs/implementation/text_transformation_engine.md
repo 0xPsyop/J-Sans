@@ -12,7 +12,7 @@ Both load `rules/style_rules.json`, `rules/spelling_deviations.json` and `rules/
 1. **Tokenizer** (`tokenize`): partitions the input into contiguous atoms classified as `fence`, `inline`, `url`, `email`, `path`, `datetime`, `money`, `number`, `word`, `space` or `punct`. Capitalised words in protected positions, acronyms, titles and a generic proper-noun list are marked `proper`. Only `word`/`space`/`punct` atoms are eligible for editing.
 2. **Segment list**: editable atoms plus provenance (`rule`); replacements record before/after snippets and the rule's validated evidence.
 3. **Seeded PRNG**: Mulberry32 with a user-visible integer seed (default 2008). Determinism is reproducible; controlled variation approximates measured probabilities. The font itself cannot randomise.
-4. **Ordered rule passes** (15 passes): greeting suppression → lowercase message opening → lowercase sentence openings → contractions → verified spelling deviations → Yahoo double comma → Yahoo space-before-comma → experimental double period → exclamation restraint → ALL-CAPS restraint → generic "please" reduction → short-message compression → single-sentence composition → verbless fragments → imperative openings → question-only selection.
+4. **Ordered rule passes** (15 passes): greeting suppression → lowercase message opening → lowercase sentence openings → contractions → verified spelling deviations → Yahoo double comma → Yahoo space-before-comma → epsteinmaxx double period → exclamation restraint → ALL-CAPS restraint → generic "please" reduction → short-message compression → single-sentence composition → verbless fragments → imperative openings → question-only selection.
 5. **Output**: `{original, transformed, profile, intensity, seed, changes, enabled_rules, stats}`. The UI renders a word-level LCS diff coloured by rule category plus the full evidence log.
 
 ## Profiles and intensity
@@ -22,7 +22,7 @@ Both load `rules/style_rules.json`, `rules/spelling_deviations.json` and `rules/
 | `core` | Era-neutral stable core; no era-specific punctuation or contractions |
 | `yahoo` | Adds contextual double commas (27% target) and comma spacing (21% target) |
 | `blackberry` | Adds supported contractions (32.6% target) and question-only selection; suppresses Yahoo punctuation |
-| `experimental` | Playful combination of both eras plus Tier-3 options; **not** historically accurate for a single period |
+| `epsteinmaxx` (profile key `experimental`) | Playful combination of both eras plus Tier-3 options; **not** historically accurate for a single period |
 
 Intensity `light` / `medium` / `heavy` scales filler removal, sentence joining, spelling-deviation frequency (0.08 / 0.18 / 0.32) and fragment construction. Every feature can be independently toggled in the browser.
 

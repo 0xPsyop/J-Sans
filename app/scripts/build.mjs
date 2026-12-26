@@ -261,7 +261,7 @@ OPENTYPE FEATURES
   ss02   Yahoo-era double commas and comma spacing
   ss03   BlackBerry-era supported apostrophe-less contractions
   ss04   73 verified recurring spelling deviations
-  ss05   Experimental double periods / comma spacing
+  ss05   epsteinmaxx double periods / comma spacing
 
 LICENSE
 -------

@@ -141,7 +141,7 @@
   "notes": [
     "Message-initial lowercase 80.0%; sentence-opening lowercase (presence) 88.1%.",
     "Double commas 27.0% (900 runs, 79% exactly two attached to preceding word, 67% in word,,word position).",
-    "Double periods 23.1% (tier 3, optional experimental only).",
+    "Double periods 23.1% (tier 3, optional epsteinmaxx only).",
     "Space-before-comma 21.0%; apostrophe-less contractions only 6.7% of contraction tokens.",
     "Question-only messages 3.7%.",
     "Structural core (short, single-sentence, verbless, greeting-less, spelling inventory) stable across eras."

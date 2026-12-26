@@ -370,7 +370,7 @@ export function transform(text, db, options = {}) {
     }
   }
 
-  // 8. Experimental double period (longer messages only)
+  // 8. epsteinmaxx double period (longer messages only)
   if (on("experimental_double_period") && full().length > 50) {
     const pMsg = rates.double_period * (0.6 + 0.2 * level);
     if (rng.random() < pMsg) {

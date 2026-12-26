@@ -23,7 +23,7 @@
       "id": "experimental_imperative_openings",
       "feature": "imperative_start",
       "tier": 3,
-      "reason": "Low-priority experimental option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%)."
+      "reason": "Low-priority epsteinmaxx option; real per-sentence habit (4.96% vs 2.89%) but no message-level separation (16.2% vs 18.8%)."
     },
     {
       "id": "excluded_lowercase_standalone_i",

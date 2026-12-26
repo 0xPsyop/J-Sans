@@ -8,7 +8,7 @@ Feature organisation (all tags documented in docs/implementation/feature_referen
   ss02  - Yahoo / 2002-2008 profile (double commas, space-before-comma).
   ss03  - BlackBerry / 2013-2019 profile (supported apostrophe-less contractions).
   ss04  - 73 verified recurring spelling deviations (imported from CSV).
-  ss05  - Experimental punctuation (double periods, comma glued to following word).
+  ss05  - epsteinmaxx punctuation (double periods, comma glued to following word).
 
 All substitutions are visual only. Underlying Unicode text is never edited by OpenType.
 A font cannot randomise, remember context beyond a shaping run, or cross line breaks.
@@ -180,7 +180,7 @@ def build_feature_file(cmap: dict[int, str], all_glyphs: list[str]) -> str:
         a(f"}} {tag}_exp;")
     a("")
 
-    a("# ss05: Tier 3 experimental punctuation — double periods, comma glued to next word.")
+    a("# ss05: Tier 3 epsteinmaxx punctuation — double periods, comma glued to next word.")
     a("lookup exp_dp_mult {")
     a("  sub period by period period;")
     a("} exp_dp_mult;")

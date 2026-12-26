@@ -35,7 +35,7 @@ const FEATURE_UI = [
   { tag: "ss02", label: "Yahoo double comma + comma spacing", rule: "yahoo_double_comma" },
   { tag: "ss03", label: "BlackBerry contractions", rule: "bb_apostropheless_contractions" },
   { tag: "ss04", label: "73 verified spelling deviations", rule: "ss04_verified_spelling_deviations" },
-  { tag: "ss05", label: "experimental punctuation", rule: "experimental_double_period" },
+  { tag: "ss05", label: "epsteinmaxx", rule: "experimental_double_period" },
 ];
 
 const FONT_PROFILE_FEATURES = {
@@ -145,9 +145,9 @@ const RULE_LABELS = {
   yahoo_space_before_comma: "Yahoo-era comma spacing",
   bb_apostropheless_contractions: "BlackBerry apostrophe-less contractions",
   bb_question_only_selection: "BlackBerry question-only selection",
-  experimental_double_period: "Experimental double periods",
+  experimental_double_period: "epsteinmaxx double periods",
   struct_verbless_fragments: "Verbless fragments (heavy)",
-  experimental_imperative_openings: "Experimental imperative openings",
+  experimental_imperative_openings: "epsteinmaxx imperative openings",
   restraint_please_reduction: "Reduced 'please'",
 };
 

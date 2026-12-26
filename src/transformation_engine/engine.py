@@ -12,7 +12,7 @@ Design principles:
   * Transparent: every edit is logged with its rule ID, category and validated
     corpus evidence; the original text is always retained separately.
   * Era-matched: Yahoo 2002-2008 and BlackBerry 2013-2019 rules never mix in
-    the default profiles; the experimental combined profile is explicitly playful.
+    the default profiles; the epsteinmaxx combined profile is explicitly playful.
 """
 from __future__ import annotations
 
@@ -425,7 +425,7 @@ class Transformer:
                             replace_span(i, i + 1, " ,", "yahoo_space_before_comma")
                             break
 
-        # 8. Experimental double periods (tier 3, opt-in, longer messages only)
+        # 8. epsteinmaxx double periods (tier 3, opt-in, longer messages only)
         if self.on("experimental_double_period") and len(full()) > 50:
             p_msg = self.rates["double_period"] * (0.6 + 0.2 * self.level)
             if self.rng.random() < p_msg:

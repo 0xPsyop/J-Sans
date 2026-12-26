@@ -91,7 +91,7 @@ python scripts/generate_validation_report.py # full suite + reports
 | `ss02` | Yahoo 2002–2008: contextual double commas and space-before-comma | 27.0% double commas, 21.0% space-before (Tier 2, Yahoo-only) |
 | `ss03` | BlackBerry 2013–2019: supported apostrophe-less contractions (`Im`, `lets`, `thats`…); homographs `its`/`were` protected | 32.6% vs 2.6% of contraction tokens (Tier 2, BB-only) |
 | `ss04` | 73 category-1 verified recurring spelling deviations imported verbatim from CSV | 73 verified / 378 candidates; era-persistent; typed errors |
-| `ss05` | Experimental mid-sentence double periods and comma glued to following word | Tier 3 — opt-in, not a default |
+| `ss05` | epsteinmaxx mid-sentence double periods and comma glued to following word | Tier 3 — opt-in, not a default |
 
 OpenType substitutions are **visual only**: underlying typed text never changes, the font cannot randomise, remember previous messages, inspect wrapped lines, or restructure sentences.
 
@@ -104,7 +104,7 @@ The local engine (`app/engine.js` and `src/transformation_engine/engine.py`, bot
 - **Restraint:** reduced exclamation marks, ALL-CAPS and generic "please".
 - **Guardrails:** preserves URLs, emails, code, numbers, money, dates, proper names, acronyms, negation and conditions; keeps the original text in a separate field; logs every edit with rule ID and validated evidence; reproducible integer seed.
 
-The two eras are deliberately distinct; the **Experimental** profile combines both eras playfully and is not historically accurate for any single period.
+The two eras are deliberately distinct; the **epsteinmaxx** profile combines both eras playfully and is not historically accurate for any single period.
 
 ---
 
